@@ -1,0 +1,12 @@
+{
+  "typ": "zahlen",
+  "titel": "Der Einschnitt in vier Zahlen",
+  "werte": [
+    {"wert": "6 Wochen", "label": "Verschiebung des Vortrainings", "detail": "von November auf Januar, Verlängerung im Januar möglich"},
+    {"wert": "100+", "label": "zusätzliche Beschäftigte in Sicherheitsarbeit", "detail": "nach zuvor schon Dutzenden aus RL, Pretraining und Inferenz"},
+    {"wert": "18.000", "label": "gefundene und geschlossene Sicherheitslücken", "detail": "Selbstauskunft von Anthropic, ohne Prüfung von außen"},
+    {"wert": "14 Tage", "label": "Sperre für Fähigkeitsforschung je neuem Modell", "detail": "im Gesetzentwurf fordert Amodei 60 bis 90 Tage"}
+  ],
+  "quelle": "Dario Amodei, We Must Pace the Frontier, Part 2 (November 2026)",
+  "quelle_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+}

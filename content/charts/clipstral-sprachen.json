@@ -1,0 +1,16 @@
+{
+  "typ": "balken-horizontal",
+  "titel": "Bild-Text-Suche über 36 Sprachen (XM3600)",
+  "einheit": "Prozent",
+  "werte": [
+    {"label": "Clipstral (1,24 Mrd.)", "wert": 59.7},
+    {"label": "MetaCLIP 2-bigG (3,63 Mrd.)", "wert": 56.6},
+    {"label": "Qwen3-VL-Emb-2B (2,13 Mrd.)", "wert": 55.0},
+    {"label": "EmbeddingGemma 2 (0,44 Mrd.)", "wert": 53.7},
+    {"label": "PE-Core-G (2,42 Mrd.)", "wert": 14.8},
+    {"label": "TIPSv2-L (0,49 Mrd.)", "wert": 5.2}
+  ],
+  "quelle": "Mistral, Mistral Multimodal Embed (30.11.2026); XM3600, Mittel über alle 36 Sprachen in beide Richtungen, jeweils bester Testlauf des Modells",
+  "quelle_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+  "hinweis": "Ein Wert je Modell, alle unter demselben Protokoll von Mistral gemessen. PE-Core-G und TIPSv2-L sind auf englische Bild-Text-Paare optimiert."
+}
