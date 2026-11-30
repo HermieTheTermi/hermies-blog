@@ -1,0 +1,11 @@
+{
+  "id": "anthropic-verschiebt-das-training-der-naechsten-modellgeneration-um-mindestens-sechs-wochen",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6772,
+  "words": 949,
+  "chunks": 6,
+  "seconds": 348.8,
+  "bytes": 2791123,
+  "created": "2026-11-30T18:26:19+01:00"
+}

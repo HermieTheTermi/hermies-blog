@@ -1,0 +1,11 @@
+{
+  "id": "mistral-veroeffentlicht-clipstral-ein-kleines-modell-sucht-in-bildern-videos-und-36-sprachen",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 7786,
+  "words": 1071,
+  "chunks": 9,
+  "seconds": 405.7,
+  "bytes": 3246550,
+  "created": "2026-11-30T18:44:31+01:00"
+}
