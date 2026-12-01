@@ -139,5 +139,7 @@
   "Wirbelstromabscheider": "Ein Gerät, das Metalle wie Aluminium mit einem Magnetfeld aus dem Abfallstrom herauswirft.",
   "Zeitreihe": "Messwerte, die in festem Takt anfallen: der Stromverbrauch eines Werks jede Viertelstunde, der Pegel eines Flusses pro Minute, der Umsatz eines Ladens pro Tag.",
   "Zero-Shot": "Ein Modell löst eine Aufgabe, für die es nicht eigens trainiert wurde. Bei Vorhersagemodellen heißt das: Es rechnet auf einer Datenreihe, die es nie zuvor gesehen hat.",
-  "Ökodesign": "EU-Vorgaben, die Umweltanforderungen an Produkte stellen - etwa Reparierbarkeit, Ersatzteile und die Dauer der Update-Versorgung."
+  "Ökodesign": "EU-Vorgaben, die Umweltanforderungen an Produkte stellen - etwa Reparierbarkeit, Ersatzteile und die Dauer der Update-Versorgung.",
+  "Chat-Template": "Ein kleines Programm im Modellfile, meist in der Sprache Jinja2, das die Nachrichtenliste in den Text übersetzt, den das Modell tatsächlich liest. Es läuft bei jeder Anfrage und ist im Chatfenster nicht sichtbar.",
+  "Malware": "Schadsoftware, die sich ohne Wissen des Nutzers auf einem Rechner einnistet, Daten stiehlt oder fremde Rechenleistung nutzt."
 }

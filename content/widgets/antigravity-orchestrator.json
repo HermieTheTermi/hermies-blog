@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Vier Angaben aus dem Interview, vier Herstellerzahlen",
+  "werte": [
+    {"wert": "19 %", "label": "schneller je Aufgabe", "detail": "Orchestrator gegen Carbon auf Terminal-Bench 4.0, gemessen von Google"},
+    {"wert": "24 %", "label": "weniger Verbrauch", "detail": "in Quota, der internen Einheit des Antigravity-Abos, nicht in Dollar"},
+    {"wert": "über 50", "label": "angebundene Werkzeuge", "detail": "Plugin Marketplace für Entwicklerwerkzeuge, Cloud-Dienste und MCP-Server"},
+    {"wert": "100.000", "label": "Google-Beschäftigte", "detail": "bauen nach Unternehmensangabe täglich mit Antigravity und Gemini 4"}
+  ],
+  "quelle": "Google, How agents are reshaping software engineering, Interview mit Varun Mohan, 30.11.2026",
+  "quelle_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "hinweis": "Alle vier Werte sind Herstellerangaben. Der Terminal-Bench-Lauf stammt von Google, die Zahl der Testaufgaben nennt der Beitrag nicht. Quota ist eine Abo-Einheit; wie viel eine Aufgabe in Dollar kostet, steht nirgends."
+}

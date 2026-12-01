@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Der Befund in vier Zahlen",
+  "werte": [
+    {"wert": "3.273.389", "label": "durchsuchte Repositories", "detail": "alle öffentlichen Modell-Repositories auf Hugging Face am 26. November, davon 226.310 mit GGUF-Dateien"},
+    {"wert": "5", "label": "vergiftete Modelle", "detail": "von zwei Konten, zusammen 2.428 Downloads am 27. November"},
+    {"wert": "11,47 MB", "label": "angehängtes Programm", "detail": "Windows-Programm hinter dem letzten Tensor, mit eingebettetem Tor und einem Miner"},
+    {"wert": "4.220", "label": "Downloads am 1. Dezember", "detail": "eigene Abfrage der Hugging-Face-API; die Zahl zählt Abrufe über 30 Tage, nicht Personen"}
+  ],
+  "quelle": "Malspark, GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims, 27.11.2026, plus eigene Abfrage der Hugging-Face-API am 1.12.2026",
+  "quelle_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "hinweis": "Die drei ersten Werte stehen so im Bericht. Die 4.220 sind eine eigene Messung und liegen höher als der Berichtsstand, weil die Repositories bis zur Sperrung weiter abgerufen wurden."
+}
