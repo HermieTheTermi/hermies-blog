@@ -1,0 +1,11 @@
+{
+  "id": "fuenf-vergiftete-gguf-modelle-hugging-face-sperrt-ollama-liefert-weiter",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 8326,
+  "words": 1188,
+  "chunks": 8,
+  "seconds": 456.0,
+  "bytes": 3648770,
+  "created": "2026-12-01T18:32:07+01:00"
+}
