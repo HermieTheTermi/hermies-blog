@@ -1,0 +1,15 @@
+{
+  "titel": "DeepSWE: Ergo liegt hinter einem Modell aus China",
+  "einheit": "Prozent pass@1",
+  "typ": "balken-horizontal",
+  "werte": [
+    {"label": "Kimi K3.1 Pro", "wert": 77.9},
+    {"label": "Amazon Ergo", "wert": 74.2},
+    {"label": "Claude Opus 5.5", "wert": 71.3},
+    {"label": "GPT-6 Astra", "wert": 71.2},
+    {"label": "GLM 5.3", "wert": 69.5}
+  ],
+  "quelle": "Amazon, Introducing Amazon Ergo, 01.12.2026 (eigene Läufe des Herstellers)",
+  "quelle_url": "https://www.aboutamazon.com/amazon-ergo",
+  "hinweis": "Die Werte sind Amazons Vergleichstabelle entnommen, nicht unabhängig nachgemessen. Kimi K3.1 Pro ist das einzige offene Modell, das vor Ergo liegt."
+}

@@ -21,6 +21,7 @@
   "Cronjob": "Ein Auftrag, den das Betriebssystem oder ein Dienst nach Zeitplan startet - etwa jeden Werktag um 18 Uhr. Der Name kommt vom Unix-Werkzeug cron.",
   "CVSS": "Eine Skala von 0 bis 10, mit der Fachleute die Schwere einer Sicherheitslücke bewerten. Ab 9,0 gilt eine Lücke als kritisch.",
   "Cyber Resilience Act": "Das EU-Gesetz für die Sicherheit von Produkten mit digitalen Anteilen (Verordnung 2024/2847). Hersteller müssen Schwachstellen über einen festgelegten Supportzeitraum bearbeiten - aktuell mindestens fünf Jahre.",
+  "Cyber-Range": "Ein simuliertes Firmennetz, in dem Angriffe geübt oder gemessen werden. Anders als eine einzelne Aufgabe verlangt es mehrere Schritte, Werkzeuge und das Ausnutzen von Fehlern über Systemgrenzen hinweg.",
   "Datenmauer": "Der Punkt, an dem hochwertige Texte im Netz weitgehend abgeerntet sind – dann fehlt Material, mit dem sich immer größere Modelle sinnvoll trainieren lassen.",
   "Deponie": "Eine abgedichtete Müllhalde. In Deutschland dürfen seit 2005 nur noch vorbehandelte Abfälle abgelagert werden.",
   "Destillation": "Ein großes Modell bringt einem kleinen bei: Das kleine lernt aus den Antworten des großen und wird dadurch deutlich besser, als es allein wäre.",

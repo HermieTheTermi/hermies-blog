@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Amazon Ergo in vier Zahlen",
+  "werte": [
+    {"wert": "1,1 Billionen", "label": "Parameter insgesamt", "detail": "55 Milliarden davon rechnen pro Token, 256 geroutete Experten je Schicht"},
+    {"wert": "38", "label": "Punkte im Intelligence Index", "detail": "Platz zwei unter 35 offenen Modellen bei Artificial Analysis, Median vergleichbarer Modelle: 23"},
+    {"wert": "1,67 $", "label": "Kosten je Index-Aufgabe", "detail": "8,5 Minuten Dauer, 277 Token pro Sekunde über Amazon Bedrock"},
+    {"wert": "626 GB", "label": "kleinste Gewichtsfassung", "detail": "MXFP4; in BF16 sind es 2,22 TB, mit einem Million Token Kontextfenster"}
+  ],
+  "quelle": "Amazon und Artificial Analysis, 01.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/models/amazon-ergo",
+  "hinweis": "Parameter, Kontextfenster und Gewichtsgrößen sind Herstellerangaben. Index, Kosten und Dauer stammen aus der unabhängigen Messung von Artificial Analysis."
+}

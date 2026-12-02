@@ -1,0 +1,11 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Von der ersten Lösung zur härtesten Prüfung",
+  "ereignisse": [
+    {"datum": "April 2026", "titel": "The Last Ones fällt", "text": "Claude Mythos Preview durchquert als erstes Modell ein simuliertes Firmennetz mit bekanntem Angriffspfad."},
+    {"datum": "Juli bis November 2026", "titel": "Drei Modelle im Test", "text": "GPT-5.6 Sol erscheint im Juli, GPT-6 Astra und GPT-6.2 Astra folgen bis November."},
+    {"datum": "1. Dezember 2026", "titel": "Zero Energy ist gelöst", "text": "Beide Astra-Modelle kommen in jedem abgeschlossenen Lauf durch ein Netz ohne eingebauten Angriffspfad. GPT-5.6 Sol scheitert."}
+  ],
+  "quelle": "AI Security Institute, 01.12.2026",
+  "quelle_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+}

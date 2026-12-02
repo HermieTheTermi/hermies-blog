@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Zero Energy in vier Zahlen",
+  "werte": [
+    {"wert": "12 von 12", "label": "Läufe von GPT-6.2 Astra", "detail": "GPT-6 Astra löste elf von elf abgeschlossenen Läufen, GPT-5.6 Sol keinen einzigen"},
+    {"wert": "5:18 h", "label": "schnellster Durchlauf", "detail": "geschätzte Kosten 50 Dollar, gerechnet mit den Preisen des Anbieters"},
+    {"wert": "168 $", "label": "Median-Kosten je Lauf", "detail": "15,4 Stunden und 73,1 Millionen Token; GPT-6 Astra brauchte im Median 42,6 Stunden und 429 Dollar"},
+    {"wert": "5 Monate", "label": "Bauzeit des Netzes", "detail": "entworfen mit dem NCSC, ohne eingebauten Angriffspfad, beim ersten Einsatz gelöst"}
+  ],
+  "quelle": "AI Security Institute, Cyber Testing of GPT-6.2 Astra and GPT-6 Astra, 01.12.2026",
+  "quelle_url": "https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra",
+  "hinweis": "Alle Läufe ohne Schutzmechanismen und ohne Internetzugang. Die Kosten sind Schätzungen von AISI auf Basis der API-Preise."
+}
