@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "MiniMax M4 in vier Zahlen",
+  "werte": [
+    {"wert": "2,74 Billionen", "label": "Parameter insgesamt", "detail": "66 Milliarden davon rechnen pro Token"},
+    {"wert": "1 Mio.", "label": "Token Kontextfenster", "detail": "Eingabe aus Text und Bildern"},
+    {"wert": "0,80 $", "label": "je Million Eingabe-Token", "detail": "Ausgabe 3,10 $, Cache-Lesen 0,05 $"},
+    {"wert": "1.589", "label": "Token pro Sekunde und Chip", "detail": "auf Huawei Ascend 950DT, bei 100 Token/s je Nutzer"}
+  ],
+  "quelle": "MiniMax, Technical Report und Preisliste, 03.12.2026",
+  "quelle_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "hinweis": "Durchsatz und Hardwarevergleich sind Herstellerangaben; die Nvidia-Vergleichswerte stammen aus SemiAnalysis InferenceX."
+}

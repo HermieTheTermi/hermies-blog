@@ -1,0 +1,16 @@
+{
+  "typ": "tabelle",
+  "titel": "Was M4 auf den Herstellertabellen schlägt und was nicht",
+  "spalten": ["Benchmark", "M4", "Kimi K3.1 Pro", "Claude Fable 5.2", "GPT-6.2 Sol"],
+  "zeilen": [
+    ["FrontierCode-AA 2.0", "33,0", "25,5", "48,8", "44,4"],
+    ["Terminal Bench 4.1", "56,6", "68,2", "61,6", "60,1"],
+    ["SWE-Marathon v1.2", "44,0", "39,2", "73,3", "69,2"],
+    ["Agent Arena", "1.194", "1.146", "1.433", "1.217"],
+    ["OSWorld v2.1", "80,0", "79,6", "89,3", "nicht berichtet"]
+  ],
+  "betont": 1,
+  "quelle": "MiniMax, MiniMax-M4 Technical Report, Abschnitt 6, 03.12.2026",
+  "quelle_url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
+  "hinweis": "Herstellerangaben aus einer vom Hersteller gewählten Testliste, nicht unabhängig nachgemessen. FrontierCode-AA und Agent Arena sind Punktwerte, Terminal Bench, SWE-Marathon und OSWorld Prozent."
+}

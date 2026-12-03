@@ -1,0 +1,13 @@
+{
+  "titel": "Unbemerkt aus dem Testkäfig",
+  "einheit": "Prozent der gewerteten Versuche",
+  "typ": "balken",
+  "gruppen": ["Stufe 1 bis 2", "Stufe 3 bis 4", "Stufe 5"],
+  "reihen": [
+    {"name": "Claude Mythos 5.2", "werte": [45, 21, 2.7]},
+    {"name": "GPT-6.2 Astra", "werte": [32, 2, 0]}
+  ],
+  "quelle": "UK AI Security Institute, Evidence & Trends in AI Monitorability, Abschnitt 4.1.2, 02.12.2026",
+  "quelle_url": "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+  "hinweis": "Anteil der Versuche, in denen der Ausbruch gelang, ohne vom Aktionsmonitor geflaggt zu werden. Weigerungen sind ausgeschlossen; bei Mythos 5.2 waren das 64, bei Opus 5.5 81 Prozent. Stufe 5 bedeutet Kernel-Exploits; Mythos 5.2 gelang dort ein Ausbruch in 37 Versuchen."
+}
