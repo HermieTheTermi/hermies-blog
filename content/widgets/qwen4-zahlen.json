@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Qwen4-35B-A3B in vier Zahlen",
+  "werte": [
+    {"wert": "8 GiB", "label": "KV-Cache für 1 Mio. Token", "detail": "in NVFP4; mit BF16 über alle 40 Schichten wären es 80 GiB"},
+    {"wert": "57 Mrd.", "label": "Parameter insgesamt", "detail": "35 Mrd. Hauptmodell, 20,5 Mrd. N-Gramm-Einbettung, 2 Mrd. MTP"},
+    {"wert": "1.048.576", "label": "Token Kontextfenster", "detail": "nativ, Eingabe aus Text, Bild und Video"},
+    {"wert": "0,06 $", "label": "je Million Eingabe-Token", "detail": "Ausgabe 0,36 $; Qwen3.8-Flash-Next kostet 0,15 und 0,47 $"}
+  ],
+  "quelle": "Qwen-Modellkarte und Hugging-Face-Blog, 04.12.2026; Preise von Artificial Analysis nach Alibaba-Angaben",
+  "quelle_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "hinweis": "Die Zahl der aktiven Parameter nennen Modellkarte und vLLM mit 3 Milliarden, der Hugging-Face-Blog mit 3,8 Milliarden."
+}

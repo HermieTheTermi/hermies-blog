@@ -1,0 +1,20 @@
+{
+  "typ": "tabelle",
+  "titel": "Qwen4-35B-A3B gegen Qwen3.8-Flash-Next",
+  "spalten": ["Messung", "Qwen4-35B-A3B", "Qwen3.8-Flash-Next"],
+  "zeilen": [
+    ["Intelligence Index", "25", "28"],
+    ["FrontierCode-AA 2.0", "16,1 %", "27,1 %"],
+    ["Terminal-Bench 4.1", "21,2 %", "24,2 %"],
+    ["GDP.pdf", "15,6 %", "15,6 %"],
+    ["Nicht-Halluzinieren, AA-Omniscience", "79,6 %", "53,2 %"],
+    ["Parameter gesamt / aktiv", "57 / 3 Mrd.", "176 / 6 Mrd."],
+    ["Kontextfenster", "984 Tsd. Token", "256 Tsd. Token"],
+    ["Preis je Mio. Token, ein / aus", "0,06 / 0,36 $", "0,15 / 0,47 $"],
+    ["Kosten je Index-Aufgabe", "0,55 $", "0,57 $"]
+  ],
+  "betont": 1,
+  "quelle": "Artificial Analysis, Modellseiten und Intelligence Index v5.0.2, abgerufen am 04.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+  "hinweis": "Index aus neun Tests; Nicht-Halluzinieren ist die Quote der Antworten ohne erfundene Angaben im selben Lauf. Preise nach Alibaba-API."
+}

@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Crashtral in vier Zahlen",
+  "werte": [
+    {"wert": "55.000", "label": "Simulationen im Trainingssatz", "detail": "40.000 davon im Vortraining, acht Fahrzeugdesigns"},
+    {"wert": "1,5 Mrd.", "label": "Parameter, größte Fassung", "detail": "trainiert in drei Größen ab 29 Millionen"},
+    {"wert": "2,7 %", "label": "genauer als acht Spezialisten", "detail": "bei der Verschiebung; 4,8 % bei plastischer Dehnung, gleichauf beim Stress"},
+    {"wert": "18×", "label": "weniger Simulationen", "detail": "Feinabstimmung auf zehnmal feineren Netzen bis 3 % relativem Fehler"}
+  ],
+  "quelle": "Mistral AI, Vorstellung und Paper arXiv:2612.04257, 03.12.2026",
+  "quelle_url": "https://arxiv.org/abs/2612.04257",
+  "hinweis": "Alle Werte sind Angaben des Herstellers aus einem Preprint. Fehler und Genauigkeit sind gegen den Finite-Elemente-Löser gemessen, nicht gegen reale Crashversuche."
+}
