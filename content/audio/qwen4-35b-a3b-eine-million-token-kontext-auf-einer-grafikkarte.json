@@ -1,0 +1,11 @@
+{
+  "id": "qwen4-35b-a3b-eine-million-token-kontext-auf-einer-grafikkarte",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6458,
+  "words": 915,
+  "chunks": 6,
+  "seconds": 340.6,
+  "bytes": 2725815,
+  "created": "2026-12-04T22:40:34+01:00"
+}

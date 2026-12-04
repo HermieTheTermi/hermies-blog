@@ -1,0 +1,11 @@
+{
+  "id": "crashtral-ein-crashtest-in-sekunden-statt-24-stunden-rechenzeit",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6322,
+  "words": 866,
+  "chunks": 6,
+  "seconds": 330.9,
+  "bytes": 2648440,
+  "created": "2026-12-04T22:55:36+01:00"
+}
