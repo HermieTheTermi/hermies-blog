@@ -18,7 +18,7 @@ lang: de
 - Bei Artificial Analysis erreicht das Modell 25 Punkte im Intelligence Index. Qwen3.8-Flash-Next kommt mit 176 Milliarden Parametern auf 28, das Flaggschiff Qwen4-Max auf 43.
 - Bei Programmieraufgaben ist die Lücke größer als die Werbetafel suggeriert: FrontierCode 2.0 steht bei 16,1 gegen 27,1 Prozent. Und das Modell schreibt mehr statt weniger: 175 Millionen Ausgabe-Token gegen 156 Millionen beim Vorgänger.
 
-Apache-2.0, Gewichte auf Hugging Face, Tag-null-Unterstützung in llama.cpp, vLLM, SGLang und MLX: Qwen4-35B-A3B ist an dem Punkt angekommen, an dem die letzten drei offenen Ankündigungen aus China und den USA noch nicht waren. MiniMax M4 wartet seit drei Tagen auf seine Dateien, Amazon Ergo brauchte einen Tag bis zur ersten entschärften Kopie, Tencent Hy4 hat bis heute keine Gewichte. Qwen liefert am ersten Tag einen Download-Link und eine Lizenz, die kommerzielle Nutzung ohne Rückfrage erlaubt.
+Apache-2.0, Gewichte auf Hugging Face, Tag-null-Unterstützung in llama.cpp, vLLM, SGLang und MLX: Qwen4-35B-A3B ist an dem Punkt angekommen, an dem die letzten offenen Ankündigungen aus China und den USA noch nicht waren. MiniMax M4 wartet seit gestern auf seine Dateien, bei Amazon Ergo war der Schutz nach einem Tag entfernt, Tencent Hy4 erschien im November ohne Gewichte. Qwen liefert am ersten Tag einen Download-Link und eine Lizenz, die kommerzielle Nutzung ohne Rückfrage erlaubt.
 
 {{zahlen:qwen4-zahlen}}
 
