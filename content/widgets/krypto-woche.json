@@ -1,0 +1,33 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Eine Woche, fünf Schritte",
+  "ereignisse": [
+    {
+      "datum": "30.11.2026",
+      "titel": "Anthropic veröffentlicht vier Gitter-Papiere",
+      "text": "Hauptpapier 283 Seiten, 132 Hauptsätze in Lean 4 formalisiert, gefunden von einem internen Forschungsmodell. Die Ergebnisse sind asymptotisch, für die Parameter von ML-KEM und ML-DSA laut Anthropic nicht praktisch."
+    },
+    {
+      "datum": "02.12.2026",
+      "titel": "Regierung und NSA warnen",
+      "text": "ONCD, NSA und CISA verweisen auf Entdeckungen amerikanischer KI-Firmen; die NSA rät nationalen Sicherheitssystemen zur sofortigen Umstellung auf Post-Quanten-Kryptografie. Acht Konzerne schließen sich an."
+    },
+    {
+      "datum": "03.12.2026",
+      "titel": "Chrome setzt P-256 ein Datum",
+      "text": "Ab 15. März 2027 will Chrome keine Zertifizierungsstellen-Schlüssel auf ECDSA P-256 mehr vertrauen. Einen technischen Grund nennt der Beitrag nicht."
+    },
+    {
+      "datum": "04.12.2026",
+      "titel": "Goldwasser schreibt gegen die Panik",
+      "text": "Die Turing-Preisträgerin erklärt in Fortune, die Mathematik zerbreche nicht, und trennt die vertraulichen Befunde ausdrücklich von den veröffentlichten Gitter-Papieren."
+    },
+    {
+      "datum": "05.12.2026",
+      "titel": "OpenAI und Anthropic erklären gemeinsam",
+      "text": "Beide Labore melden unabhängig gefundene Schwachstellen, nennen aber keinen Algorithmus, keine Methode und kein Funddatum. Ihre eigene Migration ziehen sie auf die erste Hälfte 2027 vor."
+    }
+  ],
+  "quelle": "Firmenangaben, Behördenmitteilungen und Presseberichte, Stand 7.12.2026",
+  "quelle_url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+}

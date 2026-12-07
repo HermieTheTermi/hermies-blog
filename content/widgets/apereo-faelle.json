@@ -1,0 +1,14 @@
+{
+  "typ": "tabelle",
+  "titel": "Drei Einbrüche, ein Akteur",
+  "spalten": ["Fall", "Ziel", "Datum", "Dauer", "Was gelang"],
+  "zeilen": [
+    ["1", "US-Logistiker", "4. Oktober", "rund 3 Stunden", "LDAP ausgelesen, vier Passwörter überschrieben, SSO-Tickets für sechs Anwendungen"],
+    ["2", "Multinationaler Versicherer", "5. Oktober", "69 Minuten", "9.000 TOTP-Seeds, Kerberos-Keytabs, SAML-Schlüssel, SSH-Persistenz"],
+    ["3", "US-Versicherer", "9. Oktober", "74 Minuten", "Verschlüsselung in 6 Minuten analysiert, Active Directory, sechs Dienstkonten, TLS-Schlüssel"]
+  ],
+  "betont": 3,
+  "quelle": "CrowdStrike Counter Adversary Operations, 7. Dezember 2026",
+  "quelle_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+  "hinweis": "Dauer der beobachteten Aktivität in UTC; im dritten Fall ohne Gegenkanal und ohne Persistenz."
+}
