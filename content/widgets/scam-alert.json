@@ -1,0 +1,25 @@
+{
+  "typ": "vergleich",
+  "titel": "Was die Warnung prüft und was nicht",
+  "links": {
+    "titel": "Prüft",
+    "punkte": [
+      "Nachrichten von Absendern außerhalb der Kontaktliste",
+      "Sprachliche Muster und typische Gesprächsverläufe, gelernt aus gemeldeten Betrugschats",
+      "Erst nach Aktivierung, lokal auf dem Gerät, nach der Entschlüsselung",
+      "Der Absender sieht die Warnung nicht"
+    ]
+  },
+  "rechts": {
+    "titel": "Prüft nicht",
+    "punkte": [
+      "Nachrichten gespeicherter Kontakte, auch wenn das Konto gekapert ist",
+      "Chats, die der Nutzer einmal als vertrauenswürdig markiert hat",
+      "Anrufe und Nachrichten außerhalb von WhatsApp",
+      "Ob eine Nachricht sicher ist: die Warnung ist keine Freigabe"
+    ]
+  },
+  "quelle": "WhatsApp-Blog und Engineering at Meta, Dezember 2026",
+  "quelle_url": "https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/",
+  "hinweis": "WhatsApp nennt weder Erkennungsrate noch Fehlalarmquote. Die Grenzen ergeben sich aus Metas Beschreibung des Verfahrens."
+}

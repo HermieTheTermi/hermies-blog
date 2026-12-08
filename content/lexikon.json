@@ -25,6 +25,7 @@
   "Datenmauer": "Der Punkt, an dem hochwertige Texte im Netz weitgehend abgeerntet sind – dann fehlt Material, mit dem sich immer größere Modelle sinnvoll trainieren lassen.",
   "Deponie": "Eine abgedichtete Müllhalde. In Deutschland dürfen seit 2005 nur noch vorbehandelte Abfälle abgelagert werden.",
   "Destillation": "Ein großes Modell bringt einem kleinen bei: Das kleine lernt aus den Antworten des großen und wird dadurch deutlich besser, als es allein wäre.",
+  "Differential Privacy": "Ein Verfahren, das aus gesammelten Daten nur verrauschte Summen herausgibt, sodass sich einzelne Personen nicht mehr herausrechnen lassen. Je kleiner das Privacy-Budget, desto stärker das Rauschen.",
   "Diffusion": "Ein Verfahren, bei dem ein Modell lernt, aus reinem Rauschen Schritt für Schritt ein sauberes Ergebnis zu machen – so entstehen Bilder, und so lassen sich auch fehlende Teilchen in einem Messereignis ergänzen.",
   "Durchsatz": "Wie viel Material eine Anlage in einer Stunde schafft — bei Sortieranlagen in Tonnen pro Stunde.",
   "einstweilige Verfügung": "Eine Eilentscheidung des Gerichts: Sie verbietet oder erlaubt etwas sofort, meist ohne vorherige mündliche Verhandlung. Sie gilt vorläufig, die Gegenseite kann Widerspruch einlegen.",

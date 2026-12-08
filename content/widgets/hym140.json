@@ -1,0 +1,18 @@
+{
+  "typ": "tabelle",
+  "titel": "Sieben Modelle, 140 offene Probleme",
+  "spalten": ["Modell", "Treffer im ersten Versuch", "Kosten je Problem", "Fehlerhafte \"vollständige\" Beweise"],
+  "zeilen": [
+    ["GPT-6.1 Sol", "59,3 %", "1,55 $", "1,2 %"],
+    ["GPT-5.6 Sol", "43,9 %", "14,30 $", "19,1 %"],
+    ["Kimi K3.1 Pro", "31,4 %", "11,31 $", "14,6 %"],
+    ["Hy4", "26,4 %", "4,81 $", "9,5 %"],
+    ["Qwen4-Max", "20,7 %", "2,79 $", "k. A."],
+    ["DeepSeek V4.1 Flash", "20,4 %", "0,42 $", "k. A."],
+    ["GLM-5.4", "16,1 %", "7,14 $", "k. A."]
+  ],
+  "betont": 1,
+  "quelle": "Tencent Hy, HYM140, 2. Dezember 2026",
+  "quelle_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "hinweis": "Trefferquote pass@1 und durchschnittliche API-Kosten je Problemversuch, Herstellerangaben. Für DeepSeek, Qwen und GLM nennt Tencent nur eine gemeinsame Spanne von 40,0 bis 45,9 Prozent fehlerhafter Beweise."
+}
