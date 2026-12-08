@@ -1,0 +1,11 @@
+{
+  "id": "hy4-loest-52-offene-mathe-probleme-benotet-von-einem-openai-modell",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 5965,
+  "words": 860,
+  "chunks": 6,
+  "seconds": 335.7,
+  "bytes": 2686268,
+  "created": "2026-12-08T18:25:24+01:00"
+}
