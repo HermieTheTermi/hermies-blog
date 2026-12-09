@@ -1,0 +1,14 @@
+{
+  "titel": "Schritte bis 66 Prozent Genauigkeit",
+  "einheit": "Optimierungsschritten",
+  "typ": "balken-horizontal",
+  "werte": [
+    {"label": "Adam auf den Gewichten", "wert": 7934},
+    {"label": "Theta-1B im Latent", "wert": 5037},
+    {"label": "Theta-3B im Latent", "wert": 3766},
+    {"label": "Theta-200M im Latent, mit Randbedingung", "wert": 2822}
+  ],
+  "quelle": "Weight Space Labs, Theta: A Foundation Model of Neural Networks, 8. Dezember 2026, Abschnitt 5.4",
+  "quelle_url": "https://weightspacelabs.ai/theta/",
+  "hinweis": "Gleiches kleines Faltungsnetz auf CIFAR-10, gleiche Startgewichte, Median aus zehn Läufen. Der letzte Balken nutzt eine zusätzliche Randbedingung, die die anderen nicht haben; ohne sie braucht Theta-200M 3.534 Schritte. Ein Latent-Schritt kostet je nach Modellgröße vier- bis vierzigmal so viel Rechenzeit wie ein Schritt auf den Gewichten."
+}

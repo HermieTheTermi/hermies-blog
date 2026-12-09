@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Ein Jahr Plattformverkehr in vier Zahlen",
+  "werte": [
+    {"wert": "3,13 Billiarden", "label": "Token", "detail": "aus 209 Milliarden Anfragen, Dezember 2025 bis November 2026"},
+    {"wert": "25-fach", "label": "mehr Token als im Vorjahr", "detail": "127 Billionen Token im Jahr davor"},
+    {"wert": "79 Prozent", "label": "der Token von Agenten", "detail": "im November 2026, im Dezember 2025 waren es 19 Prozent"},
+    {"wert": "0,14 Dollar", "label": "pro Million Token", "detail": "Anfang Januar noch 0,88 Dollar, ein Rückgang um 84 Prozent"}
+  ],
+  "quelle": "OpenRouter, State of AI 2026, 8. Dezember 2026",
+  "quelle_url": "https://openrouter.ai/state-of-ai/2026",
+  "hinweis": "Eigene Plattformdaten des Vermittlers, keine Stichprobe des Gesamtmarktes. Bezahlter Verkehr ohne kostenlose Modelle, eigene Schlüssel und Wiederverkäufer."
+}

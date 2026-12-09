@@ -1,0 +1,14 @@
+{
+  "titel": "Agenten schicken die Token, zahlen aber weniger",
+  "einheit": "Prozent",
+  "typ": "balken",
+  "werte": [
+    {"label": "Token, Dez. 2025", "wert": 19},
+    {"label": "Ausgaben, Dez. 2025", "wert": 20},
+    {"label": "Token, Nov. 2026", "wert": 79},
+    {"label": "Ausgaben, Nov. 2026", "wert": 54}
+  ],
+  "quelle": "OpenRouter, State of AI 2026, Abschnitt III.3",
+  "quelle_url": "https://openrouter.ai/state-of-ai/2026",
+  "hinweis": "Anteil der Schlüssel, die ein Klassifikator mit sieben Signalen als agentisch einstuft (Werkzeugaufrufe, Abstände zwischen Anfragen, Runden je Auftrag). Dezember 2025 rund ein Fünftel, im Bericht als etwa 20 Prozent ausgewiesen."
+}

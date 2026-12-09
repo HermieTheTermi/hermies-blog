@@ -8,6 +8,7 @@
   "Anomalie-Erkennung": "Verfahren, bei dem ein Modell aus vielen normalen Messwerten lernt, was 'normal' ist, und dann seltene Abweichungen meldet – ohne zu wissen, wonach es sucht.",
   "API": "Die Schnittstelle, über die ein Programm ein anderes Programm aufruft. Bei KI-Diensten schickt die eigene Software eine Anfrage an das Modell und bekommt eine Antwort zurück, ohne dass ein Mensch im Chat mitliest.",
   "Attack Success Rate": "Der Anteil der Angriffsversuche, bei denen ein Modell die verbotene Antwort tatsächlich gibt. Die übliche Maßeinheit der Jailbreak-Forschung, kurz ASR.",
+  "Autoencoder": "Ein Netz, das seine Eingabe erst auf einen kurzen Zahlenvektor zusammenpresst und daraus wieder herstellt. Es lernt dabei, das Wesentliche zu behalten und den Rest zu verlieren, ähnlich wie ein ZIP-Archiv, das nur die groben Umrisse speichert.",
   "Benchmark": "Ein standardisierter Test, mit dem sich Modelle vergleichen lassen, zum Beispiel Multiple-Choice-Aufgaben oder Programmierübungen.",
   "Beweisassistent": "Ein Programm, in dem man mathematische Beweise so aufschreibt, dass ein Rechner jeden Schritt prüfen kann. Lean und Rocq sind solche Werkzeuge.",
   "Bindungskonstante": "Die Stärke, mit der ein Protein an ein Zielmolekül bindet, angegeben als KD. Je kleiner der Wert, desto fester die Bindung: Nanomol bedeutet milliardenfach stärker als Mikromol.",

@@ -1,0 +1,14 @@
+{
+  "titel": "Woher der Preisrückgang kommt",
+  "einheit": "Prozentpunkten von 84",
+  "typ": "balken-horizontal",
+  "werte": [
+    {"label": "mehr Prompt-Caching", "wert": 33},
+    {"label": "Wechsel zu offenen Gewichten", "wert": 28},
+    {"label": "mehr Eingabe je Ausgabe", "wert": 16},
+    {"label": "günstigere Nachfolgemodelle", "wert": 3}
+  ],
+  "quelle": "OpenRouter, State of AI 2026, Abschnitt V.2 (Shapley-Zerlegung)",
+  "quelle_url": "https://openrouter.ai/state-of-ai/2026",
+  "hinweis": "Die vier Treiber erklären 80 der 84 Prozentpunkte; der Rest entfällt auf die Differenz zwischen Listen- und abgerechneten Preisen. Caching heißt: wiederholter Kontext wird aus dem Zwischenspeicher gelesen und kostet einen Bruchteil."
+}

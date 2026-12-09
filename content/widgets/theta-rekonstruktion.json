@@ -1,0 +1,16 @@
+{
+  "typ": "tabelle",
+  "titel": "Ein Netz durch Theta und zurück",
+  "spalten": ["Netz", "Original", "rekonstruiert", "nach 10 Schritten"],
+  "zeilen": [
+    ["ResNet-18, CIFAR-10, nie gesehen", "86,3", "83,0", "84,4"],
+    ["ViT-S, CIFAR-10, nie gesehen", "85,1", "73,3", "81,8"],
+    ["ResNet-50, ImageNet", "76,3", "60,4", "67,4"],
+    ["ViT-S, ImageNet", "79,4", "0,8", "30,6"],
+    ["GPT-2 klein, LM1B, Verlust", "4,75", "6,49", "5,75"]
+  ],
+  "betont": 3,
+  "quelle": "Weight Space Labs, Modellkarte Theta-3B auf Hugging Face, 8. Dezember 2026",
+  "quelle_url": "https://huggingface.co/weightspacelabs/theta-3B",
+  "hinweis": "Top-1-Genauigkeit in Prozent, höher ist besser; die letzte Zeile ist ein Verlustwert, dort ist niedriger besser. Die Spalte „rekonstruiert“ ist das Netz direkt aus dem Latent, ohne Nachbearbeitung. Rekonstruktion heißt: halbe Dateigröße, danach Dekodieren."
+}
