@@ -1,0 +1,11 @@
+{
+  "id": "theta-rekonstruiert-fremde-netze-im-schnitt-zu-65-prozent",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6852,
+  "words": 929,
+  "chunks": 7,
+  "seconds": 355.8,
+  "bytes": 2847538,
+  "created": "2026-12-09T22:39:42+01:00"
+}
