@@ -46,7 +46,7 @@ Noch deutlicher wird der Abstand zwischen {{Benchmark}} und Alltag an einem Einz
 
 Modelle werden außerdem schneller ausgetauscht, als die meisten Berichte vermuten lassen. 82 Prozent der Token gingen im Oktober an Modelle, die jünger als drei Monate waren. Vierzehn verschiedene Modelle führten mindestens eine Woche lang bei Programmier-Token. Bei den Ausgaben fürs Programmieren lag Anthropic in 44 von 52 Wochen vorn, aber der Anteil des Spitzenmodells fiel von 74 auf 17 Prozent.
 
-Für Firmen ist der Bericht auch eine Messung der eigenen Disziplin. Von 2.734 Unternehmen, die im Juni mindestens 100 Dollar ausgaben und im November noch dabei waren, schickten 57 Prozent mehr Token pro Tag. Bei 31 Prozent dieser wachsenden Konten blieb die Rechnung gleich oder sank. Im Schnitt nutzte ein bezahltes Konto im November 4,6 Modelle statt 3,2 im Januar; die oberen zehn Prozent der Start-ups routeten über 19 Modelle in einem Monat.
+Für Firmen ist der Bericht auch eine Messung der eigenen Disziplin. Von 2.734 Unternehmen, die im Juni mindestens 100 Dollar ausgaben, im November noch dabei waren und deren Tagesvolumen sich um mindestens zehn Prozent verschoben hatte, schickten 57 Prozent mehr Token pro Tag. Bei 31 Prozent dieser wachsenden Konten blieb die Rechnung gleich oder sank. Im Schnitt nutzte ein bezahltes Konto im November 4,6 Modelle statt 3,2 im Januar; die oberen zehn Prozent der Start-ups routeten über 19 Modelle in einem Monat.
 
 ## Was heißt das praktisch
 
