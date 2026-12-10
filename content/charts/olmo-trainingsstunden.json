@@ -1,0 +1,13 @@
+{
+  "titel": "Wohin die 422 Stunden des Trainingslaufs gingen",
+  "einheit": "Stunden",
+  "typ": "balken",
+  "werte": [
+    {"label": "Trainingsschritte", "wert": 406.5},
+    {"label": "Neustarts", "wert": 8.4},
+    {"label": "Checkpointing und Tests", "wert": 7.0}
+  ],
+  "quelle": "Ai2, Training the next Olmo with Google Cloud TPUs, 10.12.2026",
+  "quelle_url": "https://allenai.org/blog/google-cloud-neurips",
+  "hinweis": "Summe 421,9 von 422 Stunden Wanduhr. Die Restzeit entfällt auf Aufbau und Abschluss. Ai2 nennt die Werte selbst, unabhängig geprüft sind sie nicht."
+}

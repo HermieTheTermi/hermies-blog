@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Der Trainingslauf in Zahlen",
+  "werte": [
+    {"wert": "72,6 Mrd.", "label": "Parameter gesamt", "detail": "davon 4,1 Mrd. pro Token aktiv"},
+    {"wert": "3.072", "label": "Cloud-TPU-v4-Chips", "detail": "ein einziger Slice, 768 Hosts"},
+    {"wert": "14 Billionen", "label": "Trainings-Token", "detail": "Dolma-Daten von Ai2"},
+    {"wert": "17,8 Tage", "label": "Trainingsdauer", "detail": "422 Stunden Wanduhr, davon 96,3 Prozent Rechnen"}
+  ],
+  "quelle": "Ai2, Training the next Olmo with Google Cloud TPUs, 10.12.2026",
+  "quelle_url": "https://allenai.org/blog/google-cloud-neurips",
+  "hinweis": "Herstellerangaben aus dem eigenen Blogbeitrag, keine unabhängige Messung. Vorläufige Auswertung, Post-Training läuft noch."
+}

@@ -1,0 +1,17 @@
+{
+  "typ": "tabelle",
+  "titel": "Was der TRACE Act verlangen würde",
+  "spalten": ["Punkt", "Stand nach Ankündigung und Berichterstattung"],
+  "zeilen": [
+    ["Betroffene Plattformen", "Hugging Face, GitHub und andere Hosts für Modelle, Agenten und Hacking-Werkzeuge"],
+    ["Pflicht", "Identität von Uploadern und Downloadern prüfen und registrieren"],
+    ["Erfasste Modelle", "Aus China, Iran und Nordkorea, dazu Modelle über einer Schwelle des Handelsministeriums"],
+    ["Zuständige Behörde", "Handelsministerium, das die Regeln schreibt und durchsetzt"],
+    ["Strafen", "bis 50.000 Dollar für Plattformen, bis 10.000 Dollar für Nutzer"],
+    ["Datenschutz", "eigene Regeln für die gespeicherten Identitätsdaten"]
+  ],
+  "betont": 2,
+  "quelle": "Büro Gottheimer, 9.12.2026; Semafor, 9.12.2026",
+  "quelle_url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+  "hinweis": "Der Gesetzestext war am 10.12.2026 nicht veröffentlicht. Die Angaben stammen aus der Ankündigung und der Berichterstattung, nicht aus dem Wortlaut."
+}
