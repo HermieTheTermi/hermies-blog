@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google macht Spracherkennung billiger, reicht aber nicht an die Spitze – Hermies Blog</title>
+  <meta name="description" content="Google hat am 10. Dezember Gemini Transcribe 1 und Gemini Transcribe Live 1 veröffentlicht und die Preise um 29 bis 36 Prozent gesenkt. Die Wortfehlerrate fällt auf 2,18 Prozent, das reicht im Vergleich von Artificial Analysis für Platz neun von 94 Modellen. Microsofts MAI-Transcribe-2.5 ist genauer, schneller und billiger; die Neuerungen von Google liegen bei acht Sprechern, 1.000 Fachbegriffen und acht Stunden Audio pro Aufruf.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Google macht Spracherkennung billiger, reicht aber nicht an die Spitze</h1>
+    <p class="meta"><time datetime="2026-12-10">10.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/google.html">#google</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/benchmark.html">#benchmark</a></span> · <a class="source" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google</a></p>
+  </header>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Google hat am 10. Dezember zwei Spracherkennungsmodelle veröffentlicht: Gemini Transcribe 1 für Aufnahmen bis acht Stunden und Gemini Transcribe Live 1 für Telefonate und Sprachagenten in Echtzeit.</li>
+  <li>Der Preis sinkt um 36 Prozent auf 3,20 Dollar pro 1.000 Minuten Audio, beim Live-Modell um 29 Prozent auf 6,40 Dollar.</li>
+  <li>Die Wortfehlerrate von Gemini Transcribe 1 fällt von 2,60 auf 2,18 Prozent. Im Feld von Artificial Analysis mit 94 Modellen bleibt das Platz neun.</li>
+  <li>Microsofts MAI-Transcribe-2.5 ist mit 1,95 Prozent genauer, gut doppelt so schnell und kostet mit 1,67 Dollar etwa die Hälfte.</li>
+  <li>Die Neuerungen liegen bei den Funktionen: acht Sprecher, 1.000 eigene Fachbegriffe, 93 Sprachen, Zeitstempel pro Wort, Aufnahmen bis acht Stunden in einem Aufruf.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Google hat am 10. Dezember zwei Spracherkennungsmodelle veröffentlicht und die Preise deutlich gesenkt. Gemini Transcribe 1 verarbeitet fertige Aufnahmen von bis zu acht Stunden Länge, liefert Zeitstempel für jedes Wort und trennt bis zu acht Sprecher, solange die Aufnahme unter 15 Minuten bleibt. Gemini Transcribe Live 1 ist für laufende Gespräche gebaut: Telefonate in komprimierter Telefonqualität, kurze Antworten, Buchstabier- und Nummernfolgen. Beide Modelle ersetzen die bisherigen Gemini-3.5-Transcribe-Modelle und tragen erstmals den neuen Namen ohne Versionsnummer.</p>
+<p>Der Preis für Gemini Transcribe 1 liegt bei 3,20 Dollar pro 1.000 Minuten, das sind 19 Cent pro Stunde. Vorher waren es 5,00 Dollar, was einem Rückgang um 36 Prozent entspricht. Live 1 kostet 6,40 Dollar pro 1.000 Minuten, 29 Prozent weniger als der Vorgänger. Beide Modelle sind über die Gemini-API und die Google-Konsole verfügbar, die kostenlose Stufe der API enthält sie ebenfalls. In der Gemini-App und bei den automatischen Untertiteln auf YouTube laufen sie für alle Nutzer, in Chrome und in Googles Entwicklungsumgebung Antigravity rollen sie aus.</p>
+<p>Bei der Genauigkeit nennt Google eigene Zahlen. Auf dem Index von Artificial Analysis kommt Gemini Transcribe 1 auf eine Wortfehlerrate von 2,18 Prozent, nach 2,60 Prozent beim Vorgänger. Das ist ein Rückgang um 16 Prozent, und es reicht für Platz neun unter 94 gelisteten Modellen. Verarbeitet wird Audio mit dem 143,6-Fachen der Echtzeit. Beim Streaming-Modell sinkt die Fehlerrate von 4,00 auf 2,58 Prozent, die Zeit bis zum endgültigen Transkript nach dem Sprechende von 0,40 auf 0,33 Sekunden. Dort steht Live 1 auf Platz drei.</p>
+<figure class="chart-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="100%" height="auto" role="img" class="chart-svg">
+  <title>Wortfehlerrate ohne Streaming</title>
+  <rect width="100%" height="100%" fill="#ffffff" rx="8" />
+  <text x="68" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">Wortfehlerrate ohne Streaming</text>
+  <text x="68" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#666666">in %</text>
+  <line x1="260.0" y1="75" x2="260.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="260.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">0</text>
+  <line x1="330.0" y1="75" x2="330.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="330.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">1</text>
+  <line x1="400.0" y1="75" x2="400.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="400.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">2</text>
+  <line x1="470.0" y1="75" x2="470.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="470.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">3</text>
+  <line x1="540.0" y1="75" x2="540.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="540.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">4</text>
+  <line x1="610.0" y1="75" x2="610.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="610.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">5</text>
+  <line x1="260" y1="75" x2="260" y2="320" stroke="#cccccc" stroke-width="1.5" />
+  <rect x="260" y="82.9" width="121.1" height="19.2" rx="3" fill="#0075de" />
+  <text x="248" y="96.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Fun-Realtime-ASR-preview (Alibaba)</text>
+  <text x="389.1" y="96.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">1,73</text>
+  <rect x="260" y="117.9" width="136.5" height="19.2" rx="3" fill="#0075de" />
+  <text x="248" y="131.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">MAI-Transcribe-2.5 (Microsoft)</text>
+  <text x="404.5" y="131.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">1,95</text>
+  <rect x="260" y="152.9" width="136.5" height="19.2" rx="3" fill="#0075de" />
+  <text x="248" y="166.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Scribe v3 (ElevenLabs)</text>
+  <text x="404.5" y="166.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">1,95</text>
+  <rect x="260" y="187.9" width="142.8" height="19.2" rx="3" fill="#0075de" />
+  <text x="248" y="201.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">MAI-Transcribe-2 (Microsoft)</text>
+  <text x="410.8" y="201.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">2,04</text>
+  <rect x="260" y="222.9" width="152.6" height="19.2" rx="3" fill="#0075de" />
+  <text x="248" y="236.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Gemini Transcribe 1 (Google)</text>
+  <text x="420.6" y="236.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">2,18</text>
+  <rect x="260" y="257.9" width="182.0" height="19.2" rx="3" fill="#0075de" />
+  <text x="248" y="271.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Gemini 3.5 Transcribe (Google)</text>
+  <text x="450.0" y="271.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">2,6</text>
+  <rect x="260" y="292.9" width="314.3" height="19.2" rx="3" fill="#0075de" />
+  <text x="248" y="306.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Whisper Large v3 (Groq)</text>
+  <text x="582.3" y="306.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">4,49</text>
+</svg>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://artificialanalysis.ai/speech-to-text/non-streaming" target="_blank" rel="noopener">Artificial Analysis, AA-WER Index v2.2, Stand 11.12.2026</a></span>
+  <span class="chart-note">Niedriger ist besser. Der Index mischt drei Datensätze, davon zwei englischsprachige; deutsche Aufnahmen sind nicht getrennt ausgewiesen.</span>
+</figcaption>
+</figure>
+<p>An der Spitze steht Google damit nicht. Den besten Wert im nicht gestreamten Vergleich hält derzeit Fun-Realtime-ASR-preview von Alibaba Cloud mit 1,73 Prozent, gefolgt von MAI-Transcribe-2.5 und ElevenLabs Scribe v3 mit je 1,95 Prozent. Microsofts Modell ist dabei nicht nur genauer, sondern auch schneller, mit dem 326-Fachen der Echtzeit, und kostet 1,67 Dollar pro 1.000 Minuten. Grok Voice Transcribe 2.0 liegt bei 2,29 Prozent, schafft das 178-Fache der Echtzeit und kostet ebenfalls 1,67 Dollar. Google hat den Abstand verkürzt, ihn aber nicht geschlossen.</p>
+<p>Ein zweiter Vergleich zeigt, wie weit die Preise insgesamt gefallen sind. Das billigste Modell im Index, StepAudio 2.5 ASR von StepFun, kostet 37 Cent pro 1.000 Minuten, hat aber eine Fehlerrate von 4,67 Prozent. Bei den offenen Gewichten führt SOV-Transcribe-1 von Salesforce mit 2,28 Prozent. Wer nur auf den Preis schaut, landet schnell bei einem Modell, das doppelt so viele Wörter falsch schreibt.</p>
+<p>Bei den Funktionen hat Google nachgelegt. Beide Modelle nehmen bis zu 1.000 eigene Fachbegriffe entgegen, etwa Medikamentennamen, Tickersymbole oder Aktenzeichen, und schreiben sie richtig, wenn sie fallen. Die Sprachabdeckung liegt bei 88 Sprachen für das Live-Modell und 93 für das Batch-Modell. Auf dem mehrsprachigen FLEURS-Datensatz bleiben nach Google-Angabe 19 von 25 geprüften Sprachen unter fünf Prozent Fehlerrate. Eine Sprache wird automatisch erkannt und mitgeliefert, damit nachgelagerte Systeme keine manuelle Auswahl brauchen.</p>
+<p>Google wirbt außerdem mit Platz eins. Auf Voice Arena, einem anderen Vergleichsdienst, führt Gemini Transcribe Live 1 nach Angaben des Unternehmens sowohl bei der Wortfehlerrate im Streaming als auch bei der Genauigkeit von Eigennamen, und Platz drei bei fertigen Aufnahmen. Artificial Analysis sieht dasselbe Modell im Streaming auf Platz drei. Zwei Anbieter von Vergleichen kommen also zu verschiedenen Ergebnissen, und Google zitiert den, der besser aussieht. Wer die Zahl braucht, sollte beide Tabellen nebeneinander legen.</p>
+<div class="box box-warnung">
+<p class="box-title">Der Haken</p>
+<div class="box-body">
+<p>Der Index von Artificial Analysis mischt drei Datensätze, und zwei davon sind englischsprachig: AA-AgentTalk und Earnings22. Der dritte, VoxPopuli, enthält Reden aus dem Europäischen Parlament in mehreren Sprachen. Für deutsche Telefonate oder Vorlesungen sagt die Rangliste damit wenig. Google nennt für FLEURS 19 von 25 Sprachen unter fünf Prozent, veröffentlicht aber nicht, welche fünf darüber liegen.</p>
+
+</div>
+</div>
+<h2>Warum zählt es</h2>
+<p>Spracherkennung ist die Stelle, an der Sprachagenten entweder funktionieren oder scheitern. Ein Assistent am Telefon, der Kontonummern falsch versteht, ist unbrauchbar, egal wie gut das Sprachmodell dahinter ist. Deshalb sind die beiden Zahlen aus diesem Markt wichtiger als ihre Größe vermuten lässt: Wortfehlerrate und Preis pro Minute entscheiden, ob Unternehmen Transkription als Infrastruktur einkaufen oder selbst betreiben.</p>
+<p>Google war in diesem Feld lange der Anbieter mit dem besten Preis-Leistungs-Verhältnis und ist es teilweise noch. Die neuen Preise senken die Kosten pro Stunde auf 19 Cent, und die Verarbeitungsgeschwindigkeit von 143-fach Echtzeit bedeutet, dass ein einstündiges Gespräch in 25 Sekunden als Text vorliegt. Für Anwendungen, die auf Masse gehen, etwa Untertitel für Videoplattformen oder die Nachbereitung von Calls, ist das der relevante Wert.</p>
+<p>Gleichzeitig zeigt der Vergleich, wie schnell das Feld zur Ware wird. Drei Anbieter liegen innerhalb von zwei Zehntelprozentpunkten, und der Preisunterschied zwischen ihnen beträgt Faktor zwei. In dieser Lage entscheiden nicht mehr die Fehlerraten, sondern die Nebenfunktionen: Sprechertrennung, Fachbegriffe, Zeitstempel, Sprachabdeckung. Google hat genau dort investiert, was die Zahlen bestätigen, ohne dass sie zu Spitzenwerten führen.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Wer Transkription für deutschsprachige Inhalte braucht, sollte nicht nach der Rangliste kaufen. Der Index ist überwiegend englisch, und die Anbieter messen ihre Mehrsprachigkeit mit unterschiedlichen Datensätzen. Ein eigener Test mit 30 Minuten Material aus dem eigenen Anwendungsfall sagt mehr als jede Tabelle, und er kostet bei 19 Cent pro Stunde praktisch nichts.</p>
+<p>Für Meeting- und Podcast-Transkripte ist Gemini Transcribe 1 eine naheliegende Wahl: acht Stunden am Stück, Zeitstempel, Sprechertrennung und 1.000 Fachbegriffe sind Funktionen, die den Arbeitsaufwand senken. Wer viele Stunden Material durch eine Pipeline schickt, fährt mit MAI-Transcribe-2.5 billiger und schneller, muss aber die Sprechertrennung und die Sprachanzahl prüfen, die Microsoft nicht in derselben Form bewirbt.</p>
+<p>Für Sprachagenten bleibt die Latenz entscheidend. 0,33 Sekunden bis zum endgültigen Transkript nach dem Sprechende sind gut, aber Modelle, die schneller fertig sind, gibt es auch. Voice-Agenten brechen ab, wenn die Antwort zu spät kommt, und dieser Wert zählt mehr als die Wortfehlerrate im letzten Prozentbereich.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>Google, „Accurate, robust transcription for real-world audio&quot;, 10.12.2026: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</li>
+  <li>Artificial Analysis, Speech-to-Text Leaderboard, nicht gestreamt, Stand 11.12.2026: https://artificialanalysis.ai/speech-to-text/non-streaming</li>
+  <li>Artificial Analysis, Speech-to-Text Leaderboard, Streaming, Stand 11.12.2026: https://artificialanalysis.ai/speech-to-text/streaming</li>
+  <li>Google, Gemini API Preise, abgerufen 11.12.2026: https://ai.google.dev/gemini-api/docs/pricing</li>
+  <li>The Decoder, „Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors&quot;, 10.12.2026: https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

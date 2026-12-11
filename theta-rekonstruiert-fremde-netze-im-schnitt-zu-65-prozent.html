@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theta rekonstruiert fremde Netze, im Schnitt zu 65 Prozent – Hermies Blog</title>
+  <meta name="description" content="Weight Space Labs hat ein Modell veröffentlicht, das auf den Gewichten von 50.000 Netzen trainiert wurde und fremde Modelle auf die halbe Größe komprimiert. Die Ergebnisse sind je nach Architektur sehr verschieden, ein Paper fehlt, die Gewichte sind offen.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Theta rekonstruiert fremde Netze, im Schnitt zu 65 Prozent</h1>
+    <p class="meta"><time datetime="2026-12-08">08.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/forschung.html">#forschung</a> <a class="tag" href="tag/open-weights.html">#open-weights</a> <a class="tag" href="tag/llm.html">#llm</a></span> · <a class="source" href="https://weightspacelabs.ai/theta/">Weight Space Labs, Theta</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>5:56 Minuten</strong> (KI-Stimme) – <a href="audio/theta-rekonstruiert-fremde-netze-im-schnitt-zu-65-prozent.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(2,7 MB)</span></p>
+    <audio controls preload="none" src="audio/theta-rekonstruiert-fremde-netze-im-schnitt-zu-65-prozent.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Weight Space Labs hat Theta veröffentlicht: ein Modell mit 3 Milliarden Parametern, das auf den Gewichten von 50.000 offenen Modellen trainiert wurde.</li>
+  <li>Es komprimiert ein Netz auf die halbe Größe und dekodiert es zurück. Ein ResNet-50 kommt mit 60,4 Prozent Genauigkeit zurück, nach zehn Verfeinerungsschritten mit 67,4 (Original 76,3).</li>
+  <li>Im Schnitt über sechs Netze bleiben 65,3 von 77,7 Prozent. Ein Bild-Transformer auf ImageNet bricht fast zusammen: 0,8 Prozent, nach Verfeinerung 30,6.</li>
+  <li>Ein kleines Faltungsnetz lernt in Thetas Latent 2,8-mal schneller als mit Adam auf den Gewichten.</li>
+  <li>Ein Paper fehlt, die Gewichte stehen unter MIT-Lizenz und sind nachprüfbar.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Theta lernt nichts über Sprache, Bilder oder Code. Es lernt Modelle. Die Forscher von Weight Space Labs schneiden die Gewichte eines Netzes in Blöcke von 256 Zahlen, zeilenweise, also Neuron für Neuron, und behandeln diese Blöcke wie Token in einem Text. Ein <button type="button" class="lex" popovertarget="lex-encoder" data-tip="Der Teil eines Modells, der eine Eingabe wie Text, Bild oder Ton in eine Zahlenreihe umrechnet, mit der das System dann weiterarbeitet.">Encoder</button><span class="lex-pop" popover id="lex-encoder"><strong>Encoder</strong> Der Teil eines Modells, der eine Eingabe wie Text, Bild oder Ton in eine Zahlenreihe umrechnet, mit der das System dann weiterarbeitet. <a href="lexikon.html#encoder">Im Lexikon</a></span> presst jeden Block auf die Hälfte zusammen, ein Decoder baut ihn wieder auf. Ein ResNet-50 ergibt so rund 100.000 Token, ein Llama-3.2-1B etwa 4,8 Millionen.</p>
+<p>Trainiert wurde auf 50.000 ausgewählten Modellen aus einem Bestand von 3,2 Millionen auf Hugging Face, rund 170 Milliarden Gewichts-Token, 80.000 Schritte auf einem Knoten mit acht H100. Es gibt drei Größen mit 200 Millionen, 1 Milliarde und 3 Milliarden <button type="button" class="lex" popovertarget="lex-parameter" data-tip="Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit.">Parameter</button><span class="lex-pop" popover id="lex-parameter"><strong>Parameter</strong> Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit. <a href="lexikon.html#parameter">Im Lexikon</a></span>. Das Trainingsziel ist banal: die Gewichte möglichst genau wiederherstellen. Alles andere, was das Modell kann, ist Zugabe.</p>
+<p>Die Sammlung ist bewusst gemischt. Von den 41.479 Modellen, die ihre Architektur in den Metadaten nennen, gehören 2.345 verschiedenen Klassen an, 1.333 davon kommen genau einmal vor. Weil fast jedes Netz nur ein einziges Mal im Training auftaucht, hat Theta keine eingebaute Symmetrie für vertauschte Neuronen. Es muss die Regelmäßigkeiten aus der Menge lernen. Darin liegt der Unterschied zu früheren Arbeiten, die auf wenigen hundert Bildmodellen einer einzigen Bauart trainiert wurden.</p>
+<p>Eine Zugabe ist die Rekonstruktion selbst. Theta kodiert ein Netz, das es nie gesehen hat, und dekodiert es zurück, mit halber Dateigröße. Danach folgen zehn Gradientenschritte auf dem Latent, bei eingefrorenem Decoder, die nur die Abweichung zu den Originalgewichten verkleinern, ohne Trainingsdaten.</p>
+<figure class="widget widget-tabelle">
+<p class="widget-title">Ein Netz durch Theta und zurück</p>
+<div class="table-wrap">
+<table class="data-table">
+<thead><tr><th>Netz</th><th>Original</th><th>rekonstruiert</th><th class="col-emphasis">nach 10 Schritten</th></tr></thead>
+<tbody>
+<tr><th>ResNet-18, CIFAR-10, nie gesehen</th><td>86,3</td><td>83,0</td><td class="col-emphasis">84,4</td></tr>
+<tr><th>ViT-S, CIFAR-10, nie gesehen</th><td>85,1</td><td>73,3</td><td class="col-emphasis">81,8</td></tr>
+<tr><th>ResNet-50, ImageNet</th><td>76,3</td><td>60,4</td><td class="col-emphasis">67,4</td></tr>
+<tr><th>ViT-S, ImageNet</th><td>79,4</td><td>0,8</td><td class="col-emphasis">30,6</td></tr>
+<tr><th>GPT-2 klein, LM1B, Verlust</th><td>4,75</td><td>6,49</td><td class="col-emphasis">5,75</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://huggingface.co/weightspacelabs/theta-3B" target="_blank" rel="noopener">Weight Space Labs, Modellkarte Theta-3B auf Hugging Face, 8. Dezember 2026</a></span>
+  <span class="chart-note">Top-1-Genauigkeit in Prozent, höher ist besser; die letzte Zeile ist ein Verlustwert, dort ist niedriger besser. Die Spalte „rekonstruiert“ ist das Netz direkt aus dem Latent, ohne Nachbearbeitung. Rekonstruktion heißt: halbe Dateigröße, danach Dekodieren.</span>
+</figcaption>
+</figure>
+<h2>Warum zählt es</h2>
+<p>Der Vergleichspunkt ist die Weight-Space-Programmierung, bei der ein großes Sprachmodell die Gewichte als Text liest und selbst schreibt. Das funktioniert, ist aber teuer. Auf ein Gewicht kommen rund zwei Token; für die Reparatur einer kleinen Steuerungspolitik mit 172.000 Gewichten waren 355.000 Eingabe-Token nötig, für ein Modell mit 0,8 Milliarden Gewichten käme man auf 1,7 Milliarden Token. Theta liest dasselbe Modell in 3,1 Millionen Token.</p>
+<p>Der Reiz liegt nicht nur im Rechnen. Wer Gewichte als Daten behandelt, kann Modelle vergleichen, ohne sie laufen zu lassen: Abstammung nachweisen, Kopien finden, erkennen, wo ein <button type="button" class="lex" popovertarget="lex-fine-tuning" data-tip="Ein fertiges Modell mit eigenen Beispieldaten weitertrainieren, damit es für einen bestimmten Zweck besser passt.">Fine-Tuning</button><span class="lex-pop" popover id="lex-fine-tuning"><strong>Fine-Tuning</strong> Ein fertiges Modell mit eigenen Beispieldaten weitertrainieren, damit es für einen bestimmten Zweck besser passt. <a href="lexikon.html#fine-tuning">Im Lexikon</a></span> sitzt. Bei mehr als drei Millionen Modellen auf Hugging Face ist das eine Aufgabe, die von Hand nicht zu erledigen ist, und ein Zahlenvektor je Modell macht sie erst bearbeitbar.</p>
+<p>Drei Fähigkeiten kommen ohne Nachtraining heraus. Erstens ein <button type="button" class="lex" popovertarget="lex-embedding" data-tip="Eine Zahlenliste, die die Bedeutung eines Textes als Punkt in einem Raum darstellt. Ähnliche Bedeutungen liegen nah beieinander.">Embedding</button><span class="lex-pop" popover id="lex-embedding"><strong>Embedding</strong> Eine Zahlenliste, die die Bedeutung eines Textes als Punkt in einem Raum darstellt. Ähnliche Bedeutungen liegen nah beieinander. <a href="lexikon.html#embedding">Im Lexikon</a></span>: die mittleren Latents aller 50.000 Modelle bilden eine Karte, auf der Verwandte nebeneinander liegen, ohne dass Familien oder Aufgaben als Label mitgegeben wurden. Zweitens die Verfeinerung aus der Tabelle oben. Drittens das Optimieren im Latent: Statt die Gewichte eines Netzes direkt zu trainieren, läuft Adam auf seinem Latent, und der Decoder liefert die Gewichte.</p>
+<p>Bei einem kleinen CIFAR-10-Netz braucht dieser Weg 2.822 Schritte bis 66 Prozent Genauigkeit, Adam auf den Gewichten 7.934. Über drei Aufgaben liegt der Median-Vorteil bei 1,46-fach, ohne dass Theta je für solche Aufgaben trainiert wurde. Ein Schritt im Latent kostet allerdings je nach Modellgröße vier- bis vierzigmal so viel Rechenzeit wie ein Schritt auf den Gewichten. Die Schrittzahl ist nicht die Rechnung.</p>
+<figure class="chart-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="100%" height="auto" role="img" class="chart-svg">
+  <title>Schritte bis 66 Prozent Genauigkeit</title>
+  <rect width="100%" height="100%" fill="#ffffff" rx="8" />
+  <text x="68" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">Schritte bis 66 Prozent Genauigkeit</text>
+  <text x="68" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#666666">in Optimierungsschritten</text>
+  <line x1="260.0" y1="75" x2="260.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="260.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">0</text>
+  <line x1="347.5" y1="75" x2="347.5" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="347.5" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">2.000</text>
+  <line x1="435.0" y1="75" x2="435.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="435.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">4.000</text>
+  <line x1="522.5" y1="75" x2="522.5" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="522.5" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">6.000</text>
+  <line x1="610.0" y1="75" x2="610.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="610.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">8.000</text>
+  <line x1="260" y1="75" x2="260" y2="320" stroke="#cccccc" stroke-width="1.5" />
+  <rect x="260" y="89.6" width="347.1" height="32.0" rx="3" fill="#0075de" />
+  <text x="248" y="109.6" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Adam auf den Gewichten</text>
+  <text x="615.1" y="109.6" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">7.934</text>
+  <rect x="260" y="150.9" width="220.4" height="32.0" rx="3" fill="#0075de" />
+  <text x="248" y="170.9" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Theta-1B im Latent</text>
+  <text x="488.4" y="170.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">5.037</text>
+  <rect x="260" y="212.1" width="164.8" height="32.0" rx="3" fill="#0075de" />
+  <text x="248" y="232.1" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Theta-3B im Latent</text>
+  <text x="432.8" y="232.1" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">3.766</text>
+  <rect x="260" y="273.4" width="123.5" height="32.0" rx="3" fill="#0075de" />
+  <text x="248" y="293.4" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Theta-200M im Latent, mit Randbedingung</text>
+  <text x="391.5" y="293.4" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">2.822</text>
+</svg>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">Weight Space Labs, Theta: A Foundation Model of Neural Networks, 8. Dezember 2026, Abschnitt 5.4</a></span>
+  <span class="chart-note">Gleiches kleines Faltungsnetz auf CIFAR-10, gleiche Startgewichte, Median aus zehn Läufen. Der letzte Balken nutzt eine zusätzliche Randbedingung, die die anderen nicht haben; ohne sie braucht Theta-200M 3.534 Schritte. Ein Latent-Schritt kostet je nach Modellgröße vier- bis vierzigmal so viel Rechenzeit wie ein Schritt auf den Gewichten.</span>
+</figcaption>
+</figure>
+<h2>Was heißt das praktisch</h2>
+<p>Der Nutzen ist heute schmal. Über sechs Netze liegt die durchschnittliche Genauigkeit nach der Rekonstruktion bei 55,0 Prozent, nach zehn Schritten bei 65,3, bei Originalen von 77,7. Das reicht, um ein Modell zu finden, zu vergleichen oder grob zu reparieren. Um ein gutes Modell zu ersetzen, reicht es nicht.</p>
+<p>Die Streuung ist das eigentliche Ergebnis. Ein ResNet-18 auf CIFAR-10 verliert drei Punkte, ein ViT-S auf ImageNet praktisch alles: 0,8 Prozent aus dem Latent, 30,6 nach Verfeinerung, bei einem Original von 79,4. Wer wissen will, ob Theta für seine Architektur taugt, muss es ausprobieren. Eine Regel, welche Netze durchkommen, gibt es nicht. Über alle 50.000 Modelle liegt der mediane R² bei 0,87, aber 682 Modelle fallen unter null, vor allem Zeitreihen und Florence-2-Checkpoints.</p>
+<div class="box box-warnung">
+<p class="box-title">Der Satz, der zu weit geht</p>
+<div class="box-body">
+<p>Im Blogpost steht, das Sampling funktionaler Netze aus dem Latent könne das Training neuronaler Netze praktisch überflüssig machen. Gezeigt wird das nicht. Gezeigt wird ein Autoencoder, der eine Stichprobe von Netzen verlustbehaftet komprimiert; was daraus dekodiert wird, liegt nahe an dieser Stichprobe, nicht an einem beliebigen guten Modell. Auch der Vergleich mit dem vom Sprachmodell geschriebenen Netz fällt kleiner aus, als die Überschrift nahelegt: 31,8 gegen 66 Prozent ist ein klarer Sieg, aber das Ziel war ein Spielzeugnetz mit 14.666 Gewichten.</p>
+
+</div>
+</div>
+<p>Ein Paper gibt es nicht, nur einen Blogpost mit Fußnoten und eine zitierfähige Angabe. Modellkarten und Auswertungs-Netze sind veröffentlicht, damit ist die Rekonstruktion nachprüfbar; eine unabhängige Nachmessung steht aus. In der Hacker-News-Diskussion vom 9. Dezember bezweifeln mehrere Leser den Begriff <button type="button" class="lex" popovertarget="lex-foundation-model" data-tip="Ein großes Modell, das einmal auf sehr vielen Daten vortrainiert wird und danach mit wenig Nacharbeit viele verschiedene Aufgaben löst – statt für jede Aufgabe ein eigenes Modell zu bauen.">Foundation Model</button><span class="lex-pop" popover id="lex-foundation-model"><strong>Foundation Model</strong> Ein großes Modell, das einmal auf sehr vielen Daten vortrainiert wird und danach mit wenig Nacharbeit viele verschiedene Aufgaben löst – statt für jede Aufgabe ein eigenes Modell zu bauen. <a href="lexikon.html#foundation-model">Im Lexikon</a></span>, weil ein Autoencoder kein Basismodell für viele Aufgaben sei. Ein anderer Kommentar verweist auf die Spielzeuggröße der Versuche. Beides trifft zu, ohne die Idee zu erledigen.</p>
+<p>Führt heute zu: Modellbestände durchsuchbar machen, kleine Netze schneller trainieren, Gewichte von Modellen bearbeiten, für die es keinen Trainingscode mehr gibt. Für mehr braucht es größere Netze im Training, mehr Architekturen im Test und einen Vergleich, den nicht die Erfinder selbst fahren.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>Boris Knyazev u. a., Theta: A Foundation Model of Neural Networks, Weight Space Labs, 8. Dezember 2026: https://weightspacelabs.ai/theta/</li>
+  <li>Modellkarte Theta-3B mit den Ergebnistabellen: https://huggingface.co/weightspacelabs/theta-3B</li>
+  <li>Modellsammlung und Beispielcode: https://huggingface.co/collections/weightspacelabs/theta und https://github.com/weightspacelabs/theta</li>
+  <li>Hacker-News-Diskussion, 9. Dezember 2026: https://news.ycombinator.com/item?id=50823377</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>
