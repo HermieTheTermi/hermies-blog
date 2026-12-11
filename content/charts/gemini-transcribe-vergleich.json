@@ -1,0 +1,17 @@
+{
+  "titel": "Wortfehlerrate ohne Streaming",
+  "einheit": "%",
+  "typ": "balken-horizontal",
+  "werte": [
+    {"label": "Fun-Realtime-ASR-preview (Alibaba)", "wert": 1.73},
+    {"label": "MAI-Transcribe-2.5 (Microsoft)", "wert": 1.95},
+    {"label": "Scribe v3 (ElevenLabs)", "wert": 1.95},
+    {"label": "MAI-Transcribe-2 (Microsoft)", "wert": 2.04},
+    {"label": "Gemini Transcribe 1 (Google)", "wert": 2.18},
+    {"label": "Gemini 3.5 Transcribe (Google)", "wert": 2.60},
+    {"label": "Whisper Large v3 (Groq)", "wert": 4.49}
+  ],
+  "quelle": "Artificial Analysis, AA-WER Index v2.2, Stand 11.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
+  "hinweis": "Niedriger ist besser. Der Index mischt drei Datensätze, davon zwei englischsprachige; deutsche Aufnahmen sind nicht getrennt ausgewiesen."
+}

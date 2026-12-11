@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Die Zahlen hinter der neuen Risikostufe",
+  "werte": [
+    {"wert": "2,17-fach", "label": "Steigung des Fähigkeitsindex AECI seit Oktober 2025", "detail": "zentrale Schätzung, Trendbruch um Oktober 2025"},
+    {"wert": "1,74 bis 2,67", "label": "95-Prozent-Intervall", "detail": "die Schwelle verlangt eine Verdopplung auf 2,0"},
+    {"wert": "15 auf 33", "label": "Punkte pro Jahr", "detail": "vor und nach dem Trendbruch"},
+    {"wert": "6 Wochen", "label": "Verschiebung des nächsten Vortrainings", "detail": "von November 2026 auf Januar 2027, verlängerbar"}
+  ],
+  "quelle": "Anthropic, AI R&D Risk Update, 10.12.2026",
+  "quelle_url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+  "hinweis": "Der AECI ist ein hausinterner Index; Anthropic warnt, die Werte seien mit dem öffentlichen Epoch-Index nicht direkt vergleichbar."
+}

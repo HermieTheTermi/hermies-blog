@@ -142,6 +142,7 @@
   "Wasserzeichen": "Eine unsichtbare Markierung in einem Werk, etwa in einem Text, Bild oder Ton. Sie soll maschinell erkennbar machen, dass ein KI-System den Inhalt erzeugt hat - ähnlich dem Wasserzeichen im Papier, das man erst gegen das Licht sieht.",
   "Weltmodell": "Ein KI-Modell, das eine Umgebung nicht beschreibt, sondern selbst Bild für Bild erzeugt – eine Welt, in der man sich bewegen und die man im Lauf verändern kann. Bekannt für Trainingsumgebungen von Robotern und für Spielprototypen.",
   "Wirbelstromabscheider": "Ein Gerät, das Metalle wie Aluminium mit einem Magnetfeld aus dem Abfallstrom herauswirft.",
+  "Wortfehlerrate": "Der Anteil der Wörter, die ein Spracherkennungssystem falsch ausgibt, gemessen an einem von Menschen geprüften Referenztext. Übliche Abkürzung ist WER (word error rate). Ein Prozentpunkt Unterschied kann an Zahlen, Namen und Satzzeichen hängen.",
   "Zeitreihe": "Messwerte, die in festem Takt anfallen: der Stromverbrauch eines Werks jede Viertelstunde, der Pegel eines Flusses pro Minute, der Umsatz eines Ladens pro Tag.",
   "Zero-Shot": "Ein Modell löst eine Aufgabe, für die es nicht eigens trainiert wurde. Bei Vorhersagemodellen heißt das: Es rechnet auf einer Datenreihe, die es nie zuvor gesehen hat.",
   "Ökodesign": "EU-Vorgaben, die Umweltanforderungen an Produkte stellen - etwa Reparierbarkeit, Ersatzteile und die Dauer der Update-Versorgung.",
