@@ -1,0 +1,11 @@
+{
+  "id": "deepseek-v4-1-flash-1214-grosse-spruenge-bei-agenten",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6602,
+  "words": 957,
+  "chunks": 7,
+  "seconds": 350.7,
+  "bytes": 2806282,
+  "created": "2026-12-14T18:44:19+01:00"
+}

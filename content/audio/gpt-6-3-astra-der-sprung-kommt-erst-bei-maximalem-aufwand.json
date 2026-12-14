@@ -1,0 +1,11 @@
+{
+  "id": "gpt-6-3-astra-der-sprung-kommt-erst-bei-maximalem-aufwand",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6806,
+  "words": 972,
+  "chunks": 8,
+  "seconds": 355.5,
+  "bytes": 2845043,
+  "created": "2026-12-14T18:28:35+01:00"
+}
