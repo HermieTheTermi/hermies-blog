@@ -1,0 +1,16 @@
+{
+  "typ": "tabelle",
+  "titel": "Was die neue Fassung schlägt und wo die Spitze bleibt",
+  "spalten": ["Benchmark", "DeepSeek V4.1-Flash-1214", "Vorgänger 1017", "MiniMax M4", "Kimi K3.1 Pro", "GPT-6.2 Sol", "Claude Opus 5.5"],
+  "zeilen": [
+    ["Terminal-Bench 4.1", "61,1", "39,2", "56,6", "68,2", "61,5", "66,4"],
+    ["Terminal-Bench Science 0.1", "46,5", "11,3", "42,9", "38,1", "67,1", "63,3"],
+    ["SWE-sweep", "13,1", "4,9", "3,9", "2,9", "11,6", "10,1"],
+    ["OSWorld V2.1", "83,3", "74,9", "80,0", "79,6", "75,5", "87,2"],
+    ["THU-ResearchMath", "65,7", "42,7", "44,3", "53,9", "86,2", "81,3"]
+  ],
+  "betont": 1,
+  "quelle": "DeepSeek, Modellkarte DeepSeek-V4.1-Flash-1214, 14.12.2026",
+  "quelle_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "hinweis": "Herstellerangaben aus DeepSeeks eigener Gegenüberstellung. Coding-Agent-Werte im Gerüst Claude Code gemessen. THU-ResearchMath ist ein privater Satz von 65 Forschungsaufgaben der Tsinghua-Universität, OSWorld V2.1 der abgeschottete Teil mit 82 Aufgaben ohne Internet."
+}

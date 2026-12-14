@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "GPT-6.3 Astra in vier Zahlen",
+  "werte": [
+    {"wert": "64", "label": "Punkte im Index", "detail": "Platz zwei von 111 bei Artificial Analysis, Claude Fable 5.2 führt mit 65"},
+    {"wert": "57", "label": "bei mittlerem Aufwand", "detail": "genau der Wert von GPT-6.2 Astra; bei geringem Aufwand 43 statt 46"},
+    {"wert": "6,13 $", "label": "je Indexaufgabe", "detail": "GPT-6.2 Astra kostet 4,00 $; Tokenpreis in der API unverändert"},
+    {"wert": "24 Std.", "label": "Dauerbetrieb in Codex", "detail": "neue Stufe in Codex und Responses-API; 63 Punkte im Index, 83.500 Ausgabe-Token je Aufgabe"}
+  ],
+  "quelle": "Artificial Analysis, GPT-6.3 Astra und GPT-6.2 Astra, abgerufen 14.12.2026; OpenAI, Introducing GPT-6.3 Astra, 11.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+  "hinweis": "Index v5.0.2 mit neun Tests. Die Abweichung zwischen 64 (maximaler Aufwand) und 63 (Dauerbetrieb) ist eine Messung von Artificial Analysis, nicht die interne Mathematik-Auswertung von OpenAI."
+}

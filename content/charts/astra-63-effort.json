@@ -1,0 +1,37 @@
+{
+  "titel": "Wo der Fortschritt von 6.2 auf 6.3 herkommt",
+  "einheit": "Punkten im Intelligence Index v5.0.2",
+  "typ": "balken",
+  "gruppen": [
+    "gering",
+    "mittel",
+    "hoch",
+    "sehr hoch",
+    "maximal"
+  ],
+  "reihen": [
+    {
+      "name": "GPT-6.2 Astra",
+      "werte": [
+        46,
+        57,
+        60,
+        62,
+        62
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "werte": [
+        43,
+        57,
+        61,
+        62,
+        64
+      ]
+    }
+  ],
+  "quelle": "Artificial Analysis, Modellseiten GPT-6.3 Astra und GPT-6.2 Astra, abgerufen 14.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+  "hinweis": "Aufwandstufen der API: low, medium, high, xhigh, max. Nicht abgebildet ist der Dauerbetrieb (persistent mode) von 6.3: Er kommt auf 63 Punkte und braucht 83.500 Ausgabe-Token je Aufgabe, bei maximalem Aufwand sind es 44.600."
+}

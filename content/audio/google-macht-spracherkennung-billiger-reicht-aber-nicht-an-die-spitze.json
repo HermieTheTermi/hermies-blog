@@ -1,0 +1,11 @@
+{
+  "id": "google-macht-spracherkennung-billiger-reicht-aber-nicht-an-die-spitze",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6798,
+  "words": 973,
+  "chunks": 7,
+  "seconds": 357.1,
+  "bytes": 2857535,
+  "created": "2026-12-11T18:44:17+01:00"
+}

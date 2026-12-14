@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "DeepSeek-V4.1-Flash-1214 in vier Zahlen",
+  "werte": [
+    {"wert": "61,1", "label": "Terminal-Bench 4.1", "detail": "Vorgänger 1017: 39,2; GPT-6.2 Sol 61,5, Kimi K3.1 Pro 68,2"},
+    {"wert": "46,5", "label": "Terminal-Bench Science 0.1", "detail": "Vorgänger 1017: 11,3; GPT-6.2 Sol 67,1"},
+    {"wert": "83,3", "label": "OSWorld V2.1", "detail": "Vorgänger 1017: 74,9; Claude Opus 5.5: 87,2"},
+    {"wert": "0,60 $", "label": "Ausgabe je Million Token", "detail": "Nebenzeit; Spitzenzeit 1,20 $, Eingabe 0,15 / 0,30 $ ohne Cache"}
+  ],
+  "quelle": "DeepSeek, Modellkarte DeepSeek-V4.1-Flash-1214, 14.12.2026; Preise: The Decoder nach DeepSeek-Angaben, 14.12.2026",
+  "quelle_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "hinweis": "Alle Benchmarkwerte sind Herstellerangaben, die Agentenwerte liefen im Gerüst Claude Code. OSWorld V2.1 gilt für den abgeschotteten Teil mit 82 Aufgaben ohne Internetzugang."
+}

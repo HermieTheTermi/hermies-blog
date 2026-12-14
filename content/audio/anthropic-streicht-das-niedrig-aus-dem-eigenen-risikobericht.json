@@ -1,0 +1,11 @@
+{
+  "id": "anthropic-streicht-das-niedrig-aus-dem-eigenen-risikobericht",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 7731,
+  "words": 1119,
+  "chunks": 7,
+  "seconds": 394.9,
+  "bytes": 3160123,
+  "created": "2026-12-11T18:28:03+01:00"
+}
