@@ -1,0 +1,13 @@
+{
+  "titel": "Wie viel schneller ein großes Agententeam ans Ziel kommt",
+  "typ": "balken-horizontal",
+  "einheit": "mal schneller",
+  "werte": [
+    {"label": "100 vs. 10 Agenten, 95 % des Scores", "wert": 10},
+    {"label": "100 vs. 10 Agenten, Antikörper-Design", "wert": 2},
+    {"label": "20 vs. 5 Agenten, ein Trainingsschritt", "wert": 2}
+  ],
+  "quelle": "The Anthropic Institute, Evidence from scaling agents at Anthropic, 15.12.2026",
+  "quelle_url": "https://www.anthropic.com/institute/scaling-agents",
+  "hinweis": "Drei verschiedene Tests, teils auf anderen Modellen: der Zehnfach-Wert ist der Durchschnitt über 14 interne Tests auf Claude Fable 5.2, der Trainingsschritt lief auf Claude Mythos 5, der Antikörper-Test mit Partnern aus der Biotech-Branche. Beim Antikörper-Test nannte der Bericht nur die halbe Zeit, keinen genauen Faktor."
+}

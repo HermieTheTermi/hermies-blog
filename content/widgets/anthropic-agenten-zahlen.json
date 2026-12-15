@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Anthropics Agenten in vier Zahlen",
+  "werte": [
+    {"wert": "43.000", "label": "Agenten gleichzeitig", "detail": "auf der meistgenutzten internen Plattform im Oktober 2026, bei etwa 5.300 Mitarbeitern"},
+    {"wert": "70 %", "label": "der Agentenarbeit entsprach einer Arbeitswoche", "detail": "im März waren es 4 Prozent; geschätzt von Claude"},
+    {"wert": "99 %", "label": "der Nachrichten in öffentlichen Kanälen", "detail": "mit Agentenbeteiligung; im März gingen 97 Prozent an oder von Menschen"},
+    {"wert": "200×", "label": "Arbeitsvolumen im Oktober gegenüber März", "detail": "in menschlicher Arbeitszeit gerechnet, laut Schätzung von Claude"}
+  ],
+  "quelle": "The Anthropic Institute, Evidence from scaling agents at Anthropic, 15.12.2026",
+  "quelle_url": "https://www.anthropic.com/institute/scaling-agents",
+  "hinweis": "Alle Werte stammen aus Anthropics eigener Plattform und sind nicht extern geprüft. Die Zeitangaben je Sitzung schätzte Claude Sonnet 5.5."
+}

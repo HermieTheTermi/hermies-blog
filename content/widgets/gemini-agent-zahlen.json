@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Gemini Agent in vier Zahlen",
+  "werte": [
+    {"wert": "4", "label": "Länder zum Start", "detail": "USA, Kanada, Australien, Südkorea; weitere sollen Anfang 2027 folgen"},
+    {"wert": "0 $", "label": "Aufpreis", "detail": "Agenten-Reiter und die neuen Gemini-Live-Funktionen sind kostenlos"},
+    {"wert": "70+", "label": "Sprachen für Gemini Live", "detail": "die neuen Agenten-Funktionen auf Android und iOS, laut Google"},
+    {"wert": "1 Mrd.", "label": "aktive Gemini-Nutzer", "detail": "laut Josh Woodward von Google im Gespräch mit Wired"}
+  ],
+  "quelle": "Google, Meet the new Gemini agent, 14.12.2026; Wired, Google Takes on Meta's Muse With Gemini Agent, 14.12.2026",
+  "quelle_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "hinweis": "Herstellerangaben. Die Zahl der aktiven Nutzer stammt aus einem Interview, nicht aus der Ankündigung; Google nennt keine Zahl der Agenten-Nutzer."
+}
