@@ -1,0 +1,11 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Von der Standardeinstellung zur Einigung",
+  "ereignisse": [
+    {"datum": "03.11.2026", "titel": "Google schaltet KI für Schüler ab", "text": "Gemini, Gemini Notebook und Google Search sind für K-12-Konten standardmäßig aus, bis Administratoren sie einschalten. Schulen, die KI ablehnen, verlieren zugleich die Suche."},
+    {"datum": "01.12.2026", "titel": "Abgeordnete schreiben an DOJ und FTC", "text": "Becca Balint, Greg Casar und Pramila Jayapal führen fast 40 Mitglieder des Repräsentantenhauses an und verlangen eine Untersuchung."},
+    {"datum": "10.12.2026", "titel": "Bildungsverbände protestieren", "text": "Mehr als 50 nationale und regionale Bildungsorganisationen fordern in einem Brief an Sundar Pichai eine Suche ohne KI-Funktionen."},
+    {"datum": "16.12.2026", "titel": "Einigung mit der FTC", "text": "Google zahlt 1 Milliarde Dollar und baut einen Web-Modus ohne KI-Funktionen ein. Die Klageschrift soll an diesem Tag eingereicht werden."}
+  ],
+  "quelle": "CNN, The Verge, NBC News (3.11.2026); Balint.house.gov (1.12.2026); Newsweek (10.12.2026); Reuters (16.12.2026)"
+}

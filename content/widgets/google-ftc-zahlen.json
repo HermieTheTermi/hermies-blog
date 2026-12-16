@@ -1,0 +1,11 @@
+{
+  "typ": "zahlen",
+  "titel": "Kinderprivatsphäre in Dollar",
+  "werte": [
+    {"wert": "1 Mrd.", "label": "Google, Dezember 2026", "detail": "Einigung mit der FTC, Betrag noch nicht aktenkundig"},
+    {"wert": "400 Mio.", "label": "TikTok, August 2026", "detail": "Vergleich des US-Justizministeriums, bis dahin Rekord"},
+    {"wert": "170 Mio.", "label": "Google/YouTube, September 2019", "detail": "FTC und New York, erster großer COPPA-Fall gegen Google"}
+  ],
+  "quelle": "Reuters, 16.12.2026; US-Justizministerium, 21.08.2026; FTC, 2019",
+  "hinweis": "Alle drei Beträge betreffen das US-Kinderschutzgesetz COPPA, das Dienste für Kinder unter 13 Jahren an die Zustimmung der Eltern bindet. Der Google-Betrag stammt von einem FTC-Beamten, ein Gerichtsdokument lag am 16. Dezember noch nicht vor."
+}

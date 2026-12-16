@@ -1,0 +1,12 @@
+{
+  "typ": "zahlen",
+  "titel": "Checkliste gut, voller Befund nicht",
+  "werte": [
+    {"wert": "81,4 %", "label": "CT-Befunde mit schwerem Fehler", "detail": "GPT-6.3 Astra, 57 von 70 Fällen"},
+    {"wert": "0,86", "label": "Checklisten-AUC, bester Wert", "detail": "GPT-6.3 Astra, dieselben 70 CTs"},
+    {"wert": "4,3 %", "label": "fehlerfreie Befunde", "detail": "NV-Reason-CT, 3 von 70, volle 3D-Daten"}
+  ],
+  "quelle": "RadAIBench, Why impressive radiology AI scores fall apart on real CT reports, Stand 15.12.2026",
+  "quelle_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "hinweis": "Jeweils 70 Brustkorb- und Abdomen-CTs pro Modell. Der Checklistenwert fasst sechs Befunde zusammen; die Fehlerquote stammt aus vollständigen Befundentwürfen, die ein Sprachmodell mit dem Original verglich."
+}
