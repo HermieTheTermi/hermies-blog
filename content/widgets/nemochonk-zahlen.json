@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "NemoChonk in vier Zahlen",
+  "werte": [
+    {"wert": "95,2 Mrd.", "label": "Parameter in Mistral 5 Nano", "detail": "6,7 Milliarden davon pro Token aktiv, 63,3 GB Gewichte in MXFP4"},
+    {"wert": "422,1 Mrd.", "label": "Parameter in Mistral 5 Flash", "detail": "24,1 Milliarden aktiv, 258,3 GB Gewichte in MXFP4"},
+    {"wert": "1 Mio.", "label": "Token Kontextfenster", "detail": "in beiden Größen, dazu Bildeingabe und drei Denkstufen low, high, max"},
+    {"wert": "40,4", "label": "Intelligence Index v5.0.2 für Flash", "detail": "DeepSeek V4.1 Flash 1214 kommt auf 40,6, GLM-5.3 auf 31,3"}
+  ],
+  "quelle": "Modellkarten mistralai/NemoChonk-Nano-95B-A7B-Preview und NemoChonk-Flash-422B-A24B-Preview, Hugging Face, 17.12.2026",
+  "quelle_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "hinweis": "Größenangaben der Download-Pakete aus den Dateilisten der Torrents, nicht von Mistral veröffentlicht. Der Index-Wert stammt aus der Tabelle auf der Modellkarte, die Artificial Analysis zitiert."
+}

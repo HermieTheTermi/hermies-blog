@@ -1,0 +1,17 @@
+{
+  "typ": "tabelle",
+  "titel": "Was Titanium auf welchem Test vorlegt",
+  "spalten": ["Test", "Gemini Titanium", "Was der Test verlangt"],
+  "zeilen": [
+    ["SEC-bench Pro", "92,2 %", "Lücken in großem Quellcode finden und nachweisen, pass@1"],
+    ["ExploitBench PLUS", "63,5 %", "bekannte Chrome-Lücken zur Ausführung von eigenem Code bringen"],
+    ["ExploitBench V8", "100 %", "Vorgänger-Test, Stufe erreicht; höchste Stufe gilt als voll gelöst"],
+    ["SRE-Bench", "99,2 %", "Reverse Engineering und Binäranalyse"],
+    ["WebExploitBench 1.2", "+14,6 Punkte", "Schwarzbox-Penetrationstest, Abstand zum Vorgänger Gemini 4 Neon"],
+    ["Gray Swan Prompt-Injection 2.0", "0,3 %", "Erfolg eingeschleuster Anweisungen nach 15 Versuchen, niedriger ist besser"]
+  ],
+  "betont": 1,
+  "quelle": "Google DeepMind, Gemini Titanium, 16.12.2026",
+  "quelle_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "hinweis": "Die Spalte mit Titanium führt Ergebnisse aus sechs verschiedenen Tests, sie sind keine gemeinsame Skala und nicht aufaddierbar. Beim Prompt-Injection-Test gehören die Aufgaben Gray Swan, die Vergleichszahl für Gemini 4 Neon (2,3 Prozent) nennt Google."
+}

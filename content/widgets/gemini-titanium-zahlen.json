@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Gemini Titanium in vier Zahlen",
+  "werte": [
+    {"wert": "92,2 %", "label": "SEC-bench Pro, pass@1", "detail": "Lücken in großem Quellcode finden und nachweisen, erster Versuch"},
+    {"wert": "63,5 %", "label": "ExploitBench PLUS", "detail": "bekannte Chrome-Lücken zur Ausführung von eigenem Code bringen"},
+    {"wert": "0,3 %", "label": "Prompt-Injection, ASR@15", "detail": "Erfolg eingeschleuster Anweisungen nach 15 Versuchen; Gemini 4 Neon 2,3 Prozent"},
+    {"wert": "100+", "label": "Zero-Days in 48 Stunden", "detail": "fünf externe Prüfer mit frühzeitigem Zugang, alle unter vertraulicher Meldung"}
+  ],
+  "quelle": "Google DeepMind, Gemini Titanium, 16.12.2026",
+  "quelle_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "hinweis": "Alle vier Werte sind Angaben von Google aus eigenen Läufen oder aus Partnertests. ExploitBench PLUS fragt nach bekannten Lücken im JavaScript-Engine-Teil von Chrome, die Aufgabe ist also enger als der Name vermuten lässt."
+}
