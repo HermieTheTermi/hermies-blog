@@ -1,0 +1,18 @@
+{
+  "titel": "PSI Bench: Anteil bestandener Aufgaben beim ersten Versuch",
+  "einheit": "%",
+  "typ": "balken-horizontal",
+  "werte": [
+    {"label": "GPT 6.3 Astra (max)", "wert": 51.8},
+    {"label": "Fable 5.2 (max)", "wert": 45.1},
+    {"label": "Gemini 4 Neon (xhigh)", "wert": 39.6},
+    {"label": "Gemini 4 Carbon (high)", "wert": 33.7},
+    {"label": "Claude Opus 5.5 (max)", "wert": 32.6},
+    {"label": "Claude Sonnet 5.5 (max)", "wert": 31.4},
+    {"label": "GPT 6.2 Sol (max)", "wert": 29.4},
+    {"label": "Muse Wonder Full (max)", "wert": 27.8}
+  ],
+  "quelle": "Scale Labs, PSI Bench, 17.12.2026",
+  "quelle_url": "https://labs.scale.com/blog/psi-bench",
+  "hinweis": "Gezeigt sind die besten acht von 15 getesteten Modellen. Jede Aufgabe lief dreimal, die Rate ist über die drei Läufe gemittelt. Die 95-Prozent-Intervalle sind etwa plus/minus vier Punkte breit, beim Spitzenmodell 43,1 bis 60,0 Prozent."
+}

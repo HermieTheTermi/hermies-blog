@@ -1,0 +1,17 @@
+{
+  "titel": "Sprachmodelle im Blindvergleich von Artificial Analysis",
+  "einheit": "Punkte",
+  "typ": "balken-horizontal",
+  "werte": [
+    {"label": "Gemini Live Duplex 1 (Medium)", "wert": 91},
+    {"label": "Phonic 1.1 (High)", "wert": 90},
+    {"label": "Gemini Live 1 (High)", "wert": 90},
+    {"label": "Phonic 1 (High)", "wert": 89},
+    {"label": "Gemini 4 Live (High)", "wert": 87},
+    {"label": "Grok Voice 3.0", "wert": 86},
+    {"label": "GPT-Live-1 (Astra, medium)", "wert": 84}
+  ],
+  "quelle": "Artificial Analysis, Speech-to-Speech Index, Stand 18.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/speech-to-speech",
+  "hinweis": "Der Index ist der gleich gewichtete Mittelwert aus Sprachverständnis, Aufgabenlösung, Präferenz im Blindvergleich und Erfolgsquote. Ein Modell bekommt nur eine Indexzahl, wenn alle vier Teile gemessen sind. GPT-Live-1.2 von OpenAI stand am 18. Dezember noch nicht in der Liste."
+}

@@ -1,0 +1,11 @@
+{
+  "typ": "zahlen",
+  "titel": "PSI Bench in drei Zahlen",
+  "werte": [
+    {"wert": "51,8 %", "label": "pass@1 beim besten Modell", "detail": "GPT 6.3 Astra, 132 von 255 Läufen"},
+    {"wert": "29,4 %", "label": "drei von drei Läufen bestanden", "detail": "dasselbe Modell, 25 von 85 Aufgaben"},
+    {"wert": "650", "label": "Läufe mit falscher Abschlussmeldung", "detail": "in drei von vier Fällen war die Tat nie geschehen"}
+  ],
+  "quelle": "Scale Labs, PSI Bench, 17.12.2026",
+  "quelle_url": "https://labs.scale.com/blog/psi-bench"
+}

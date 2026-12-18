@@ -1,0 +1,25 @@
+{
+  "typ": "vergleich",
+  "titel": "Zwei Spitzenmodelle im Direktvergleich, Stand 18. Dezember 2026",
+  "links": {
+    "titel": "Gemini Live Duplex 1 (Medium)",
+    "punkte": [
+      "91 Punkte im Speech-to-Speech Index von Artificial Analysis",
+      "0,58 Sekunden bis zum ersten Ton",
+      "8,12 Dollar je Stunde Eingabe-Audio im Messsatz von Artificial Analysis",
+      "In Google AI Studio und über die Live Interactions API testbar"
+    ]
+  },
+  "rechts": {
+    "titel": "GPT-Live-1 (Astra, medium)",
+    "punkte": [
+      "84 Punkte im selben Index",
+      "1,34 Sekunden bis zum ersten Ton",
+      "5,83 Dollar je Stunde Eingabe-Audio im selben Messsatz",
+      "Nachfolger GPT-Live-1.2 war am 18. Dezember noch nicht eingestuft"
+    ]
+  },
+  "quelle": "Artificial Analysis, Speech-to-Speech Leaderboard, 18.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/speech-to-speech",
+  "hinweis": "Verglichen ist Googles neues Modell mit dem Vorgänger von OpenAI, weil GPT-Live-1.2 zum Redaktionsschluss noch keine Messwerte bei Artificial Analysis hatte. Die Kosten je Stunde sind auf einen festen Fragesatz mit 40 Audiofragen bezogen."
+}
