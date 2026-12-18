@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiniMax M4: 2,74 Billionen Parameter, gebaut für halben Speicher – Hermies Blog</title>
+  <meta name="description" content="MiniMax hat am 3. Dezember M4 veröffentlicht: ein Mixture-of-Experts-Modell mit 2,74 Billionen Parametern, 66 Milliarden aktiv pro Token und einer Million Token Kontext. Die Gewichte sind noch nicht da, die Lizenz fehlt, und auf Huaweis Ascend 950DT schafft das Modell nach Herstellerangabe 1.589 Token pro Sekunde und Chip bei halbem Speicher eines Nvidia GB300. Auf den eigenen Tabellen liegt es vor den meisten offenen Modellen, verliert aber gegen Kimi K3.1 Pro auf Terminal Bench.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>MiniMax M4: 2,74 Billionen Parameter, gebaut für halben Speicher</h1>
+    <p class="meta"><time datetime="2026-12-03">03.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/open-weights.html">#open-weights</a> <a class="tag" href="tag/llm.html">#llm</a> <a class="tag" href="tag/benchmark.html">#benchmark</a></span> · <a class="source" href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>5:30 Minuten</strong> (KI-Stimme) – <a href="audio/minimax-m4-2-74-billionen-parameter-gebaut-fuer-halben-speicher.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(2,5 MB)</span></p>
+    <audio controls preload="none" src="audio/minimax-m4-2-74-billionen-parameter-gebaut-fuer-halben-speicher.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>MiniMax hat am 3. Dezember M4 veröffentlicht: ein <button type="button" class="lex" popovertarget="lex-mixture-of-experts" data-tip="Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar.">Mixture-of-Experts</button><span class="lex-pop" popover id="lex-mixture-of-experts"><strong>Mixture-of-Experts</strong> Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar. <a href="lexikon.html#mixture-of-experts">Im Lexikon</a></span>-Modell mit 2,74 Billionen <button type="button" class="lex" popovertarget="lex-parameter" data-tip="Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit.">Parameter</button><span class="lex-pop" popover id="lex-parameter"><strong>Parameter</strong> Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit. <a href="lexikon.html#parameter">Im Lexikon</a></span>n, von denen 66 Milliarden pro <button type="button" class="lex" popovertarget="lex-token" data-tip="Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen.">Token</button><span class="lex-pop" popover id="lex-token"><strong>Token</strong> Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen. <a href="lexikon.html#token">Im Lexikon</a></span> rechnen, mit einer Million <button type="button" class="lex" popovertarget="lex-token-2" data-tip="Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen.">Token</button><span class="lex-pop" popover id="lex-token-2"><strong>Token</strong> Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen. <a href="lexikon.html#token">Im Lexikon</a></span> <button type="button" class="lex" popovertarget="lex-kontextfenster" data-tip="Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht.">Kontextfenster</button><span class="lex-pop" popover id="lex-kontextfenster"><strong>Kontextfenster</strong> Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht. <a href="lexikon.html#kontextfenster">Im Lexikon</a></span> und multimodaler Eingabe.</li>
+  <li>Der Preis liegt bei 0,80 Dollar je Million Eingabe-Token und 3,10 Dollar je Million Ausgabe-Token, gut das Fünffache des eigenen Vorgängers M3.1 Flash.</li>
+  <li>Die Gewichte sind noch nicht veröffentlicht. Das GitHub-Repository sagt &quot;We will release the weights soon&quot;, eine Lizenz gibt es nicht, und bei Artificial Analysis ist M4 nicht messbar.</li>
+  <li>Auf Huaweis Ascend 950DT schafft M4 nach Herstellerangabe 1.589 Token pro Sekunde und Chip bei 100 Token pro Sekunde je Nutzer, obwohl der Chip nur halb so viel <button type="button" class="lex" popovertarget="lex-hbm" data-tip="High Bandwidth Memory: Speicherbausteine, die direkt neben dem Rechenchip sitzen und Daten viel schneller liefern als gewöhnlicher Arbeitsspeicher. Mehrere Bausteine werden dabei zu einem Stapel geschichtet.">HBM</button><span class="lex-pop" popover id="lex-hbm"><strong>HBM</strong> High Bandwidth Memory: Speicherbausteine, die direkt neben dem Rechenchip sitzen und Daten viel schneller liefern als gewöhnlicher Arbeitsspeicher. Mehrere Bausteine werden dabei zu einem Stapel geschichtet. <a href="lexikon.html#hbm">Im Lexikon</a></span> hat wie Nvidias GB300.</li>
+  <li>Auf den eigenen Tabellen liegt M4 vor den meisten offenen Modellen. Gegen Kimi K3.1 Pro verliert es auf Terminal Bench 4.1 mit 56,6 zu 68,2, gegen Claude Fable 5.2 auf langen Softwareaufgaben um 29 Punkte.</li>
+</ul>
+<p>MiniMax hat am 3. Dezember sein neues Flaggschiff vorgestellt, und die Zahl im Titel des technischen Berichts ist nicht die Parameterzahl, sondern der Engpass: &quot;Scaling Intelligence Under Compute Constraints&quot;. 2,74 Billionen Parameter, 66 Milliarden davon pro Token aktiv, eine Million Token Kontext. Das ist mehr, als jedes US-Labor bisher offen angekündigt hat, und etwas weniger als Kimi K3.1 Pro mit 2,8 Billionen. Gebaut ist es ausdrücklich für Hardware mit weniger schnellem Speicher als der von Nvidia.</p>
+<figure class="widget widget-zahlen">
+<p class="widget-title">MiniMax M4 in vier Zahlen</p>
+<div class="stats stats-4">
+<div class="stat">
+  <span class="stat-value">2,74 Billionen</span>
+  <span class="stat-label">Parameter insgesamt</span>
+  <span class="stat-detail">66 Milliarden davon rechnen pro Token</span>
+</div>
+<div class="stat">
+  <span class="stat-value">1 Mio.</span>
+  <span class="stat-label">Token Kontextfenster</span>
+  <span class="stat-detail">Eingabe aus Text und Bildern</span>
+</div>
+<div class="stat">
+  <span class="stat-value">0,80 $</span>
+  <span class="stat-label">je Million Eingabe-Token</span>
+  <span class="stat-detail">Ausgabe 3,10 $, Cache-Lesen 0,05 $</span>
+</div>
+<div class="stat">
+  <span class="stat-value">1.589</span>
+  <span class="stat-label">Token pro Sekunde und Chip</span>
+  <span class="stat-detail">auf Huawei Ascend 950DT, bei 100 Token/s je Nutzer</span>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener">MiniMax, Technical Report und Preisliste, 03.12.2026</a></span>
+  <span class="chart-note">Durchsatz und Hardwarevergleich sind Herstellerangaben; die Nvidia-Vergleichswerte stammen aus SemiAnalysis InferenceX.</span>
+</figcaption>
+</figure>
+<h2>Was ist passiert</h2>
+<p>M4 ist ein <button type="button" class="lex" popovertarget="lex-mixture-of-experts-2" data-tip="Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar.">Mixture-of-Experts</button><span class="lex-pop" popover id="lex-mixture-of-experts-2"><strong>Mixture-of-Experts</strong> Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar. <a href="lexikon.html#mixture-of-experts">Im Lexikon</a></span>-Modell mit einer Million <button type="button" class="lex" popovertarget="lex-token-3" data-tip="Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen.">Token</button><span class="lex-pop" popover id="lex-token-3"><strong>Token</strong> Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen. <a href="lexikon.html#token">Im Lexikon</a></span> <button type="button" class="lex" popovertarget="lex-kontextfenster-2" data-tip="Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht.">Kontextfenster</button><span class="lex-pop" popover id="lex-kontextfenster-2"><strong>Kontextfenster</strong> Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht. <a href="lexikon.html#kontextfenster">Im Lexikon</a></span>, das Text und Bilder verarbeitet. Zur Architektur nennt der Bericht nur, dass jede Aufmerksamkeitsschicht die neue Sparse-Attention-Variante MSA2 benutzt und der Router geteilte und geroutete Experten mischt, ohne die genaue Zahl der Schichten. Die Preise stehen seit dem ersten Tag in der Dokumentation: 0,80 Dollar je Million Eingabe-Token, 3,10 Dollar je Million Ausgabe-Token, 0,05 Dollar für das erneute Lesen zwischengespeicherter Eingabe.</p>
+<p>Verglichen mit dem eigenen Vorgänger ist das teuer. M3.1 Flash kostet 0,15 und 0,60 Dollar, M4 also gut das Fünffache. Verglichen mit der US-Konkurrenz ist es billig. MiniMax rechnet in seiner Preistabelle einen Mischpreis vor, der von 95 Prozent Cache-Treffern und einem Ausgabe-Token je 100 Eingabe-Token ausgeht. Danach liegt M4 bei 0,1173 Dollar, Claude Opus 5.5 bei 0,5842 und Claude Fable 5.2 bei 0,9802. Die Annahme ist der ganze Trick: Wer lange Antworten schreibt statt lange Dokumente wiederholt zu lesen, zahlt den Ausgabepreis von 3,10 Dollar und sieht von dem Vorsprung wenig.</p>
+<p>Trainiert wurde in zwei Bewegungen. Erst 28 fachlich spezialisierte Modelle parallel auf mehreren Clustern, dann zusammengeführt in ein Modell durch Destillation im On-Policy-Verfahren, bei dem jeder Lehrer seine eigenen Aufgaben mitbringt. Nachschulung und <button type="button" class="lex" popovertarget="lex-reinforcement-learning" data-tip="Lernverfahren durch Ausprobieren: Das System erhält Belohnung für gute Ergebnisse und verbessert sein Verhalten dadurch selbst.">Reinforcement Learning</button><span class="lex-pop" popover id="lex-reinforcement-learning"><strong>Reinforcement Learning</strong> Lernverfahren durch Ausprobieren: Das System erhält Belohnung für gute Ergebnisse und verbessert sein Verhalten dadurch selbst. <a href="lexikon.html#reinforcement-learning">Im Lexikon</a></span> machten laut Bericht 20 und 21 Prozent des Rechenbudgets für das Vortraining aus. Das ist der übliche Aufbau der letzten zwei Jahre, auffällig ist nur, wie offen die Zahlen genannt werden.</p>
+<p>Auffällig ist auch, was fehlt. Das Repository trägt den Titel &quot;open-weight&quot;, die Gewichte selbst gibt es nicht. Dort steht ein Satz: &quot;We will release the weights soon.&quot; Eine Lizenz ist nicht veröffentlicht, ein Hugging-Face-Repository existierte am Veröffentlichungstag nicht. Damit ist M4 der dritte Fall binnen eines Monats, in dem ein chinesisches Labor ein offenes Modell feiert, bevor es offen ist (<a href="/hy4-soll-tencents-staerkstes-offenes-modell-sein-die-gewichte-fehlen-noch.html">Hy4 von Tencent im November</a>). Amazon hat vor zwei Tagen mit Ergo den anderen Weg gezeigt: 626 GB auf Hugging Face, Lizenztext dabei, einen Tag später die erste entschärfte Kopie.</p>
+<h2>Warum zählt es</h2>
+<p>Der interessante Teil steht in der Hardware. M4 wird auf Huaweis Ascend 950DT betrieben, und MiniMax stellt die Zahlen daneben: 144 statt 288 Gigabyte HBM, 4 statt 8 Terabyte pro Sekunde Bandbreite, ein Fünftel der FP8- und ein Achtel der FP4-Spitzenleistung eines GB300. Trotzdem nennt der Bericht 1.589 Token pro Sekunde und Chip bei 100 Token pro Sekunde je Nutzer, also dieselbe Geschwindigkeit im Betrieb wie bei den Nvidia-Vergleichswerten. Die Nvidia-Zahlen stammen aus SemiAnalysis InferenceX, nicht aus eigenen Läufen.</p>
+<p>Möglich wird das durch zwei Kunstgriffe. Erstens eine neue Aufmerksamkeitsvariante, die MiniMax Sparse Attention 2 nennt und die nur einen Teil der Paare zwischen Token ausrechnet. Zweitens MFlashKV: Der <button type="button" class="lex" popovertarget="lex-kv-cache" data-tip="Der Zwischenspeicher für den schon gelesenen Text. Ein Modell legt pro Token und Schicht ab, worauf es sich später beziehen muss; bei langen Unterhaltungen wächst dieser Speicher und wird zum Flaschenhals.">KV-Cache</button><span class="lex-pop" popover id="lex-kv-cache"><strong>KV-Cache</strong> Der Zwischenspeicher für den schon gelesenen Text. Ein Modell legt pro Token und Schicht ab, worauf es sich später beziehen muss; bei langen Unterhaltungen wächst dieser Speicher und wird zum Flaschenhals. <a href="lexikon.html#kv-cache">Im Lexikon</a></span> für lange Unterhaltungen wird nicht im teuren HBM gehalten, sondern auf SSDs ausgelagert und in Vier-Kilobyte-Seiten geschrieben, passend zur Blockgröße handelsüblicher Laufwerke. Bei einer Million Token Kontext ist genau dieser Cache das, was den Speicher zuerst füllt. Wer ihn auf die Platte legt, tauscht Bandbreite gegen Kapazität.</p>
+<p>Das ist keine Ingenieursfußnote, sondern der Grund, warum das Modell so groß sein darf. Chinesische Labore bekommen die besten Nvidia-Chips nur eingeschränkt. Wenn ein Modell so gebaut wird, dass es auf dem halben Speicher läuft, lässt sich die Rechenleistung über mehr Chips strecken statt über bessere. MiniMax verkauft das als Beitrag zur &quot;Vielfalt der Hardware-Ökosysteme&quot;. Gemeint ist: Wir können liefern, auch wenn Nvidia nicht liefert.</p>
+<p>Die Benchmarks stützen den Anspruch nur teilweise.</p>
+<figure class="widget widget-tabelle">
+<p class="widget-title">Was M4 auf den Herstellertabellen schlägt und was nicht</p>
+<div class="table-wrap">
+<table class="data-table">
+<thead><tr><th>Benchmark</th><th class="col-emphasis">M4</th><th>Kimi K3.1 Pro</th><th>Claude Fable 5.2</th><th>GPT-6.2 Sol</th></tr></thead>
+<tbody>
+<tr><th>FrontierCode-AA 2.0</th><td class="col-emphasis">33,0</td><td>25,5</td><td>48,8</td><td>44,4</td></tr>
+<tr><th>Terminal Bench 4.1</th><td class="col-emphasis">56,6</td><td>68,2</td><td>61,6</td><td>60,1</td></tr>
+<tr><th>SWE-Marathon v1.2</th><td class="col-emphasis">44,0</td><td>39,2</td><td>73,3</td><td>69,2</td></tr>
+<tr><th>Agent Arena</th><td class="col-emphasis">1.194</td><td>1.146</td><td>1.433</td><td>1.217</td></tr>
+<tr><th>OSWorld v2.1</th><td class="col-emphasis">80,0</td><td>79,6</td><td>89,3</td><td>nicht berichtet</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf" target="_blank" rel="noopener">MiniMax, MiniMax-M4 Technical Report, Abschnitt 6, 03.12.2026</a></span>
+  <span class="chart-note">Herstellerangaben aus einer vom Hersteller gewählten Testliste, nicht unabhängig nachgemessen. FrontierCode-AA und Agent Arena sind Punktwerte, Terminal Bench, SWE-Marathon und OSWorld Prozent.</span>
+</figcaption>
+</figure>
+<p>M4 führt die Spalte der offenen Modelle auf den meisten Zeilen an, aber nicht auf allen. Kimi K3.1 Pro gewinnt Terminal Bench 4.1 mit 68,2 gegen 56,6 und liegt auch auf dem Wirtschaftstest GDPx vorn. Der Abstand zur US-Spitze ist dort am größten, wo Aufgaben lange dauern: SWE-Marathon v1.2 liest sich 44,0 gegen 73,3 bei Claude Fable 5.2. Die Agenten-Arena gewinnt M4 mit 1.194 Punkten gegen GPT-6.2 Sol mit 1.217 nicht, obwohl MiniMax den Satz &quot;übertrifft proprietäre Modelle in bestimmten Bereichen&quot; genau darauf stützt.</p>
+<p>Alle diese Zahlen sind Herstellerangaben aus einer selbst gewählten Testliste. Ein unabhängiger Lauf fehlt. Artificial Analysis führt auf seiner Anbieterseite für MiniMax nur M3.1 Flash mit 29 Punkten und M3 mit 19, M4 ist nicht dabei. Wer heute umsteigt, kauft nach Datenblatt.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Für Anwendungen mit vielen Werkzeugaufrufen und wiederholtem Kontext ist der Cache-Preis von 0,05 Dollar der eigentliche Hebel. Ein Agent, der ein großes Repository immer wieder liest, zahlt bei M4 für den wiederholten Teil ein Zwanzigstel des Eingabepreises. Ein Agent, der lange Berichte produziert, zahlt 3,10 Dollar je Million Token und liegt damit nicht mehr weit von den US-Modellen.</p>
+<p>Wer die Gewichte will, muss warten. MiniMax betreibt M4 außerdem im eigenen Programmierprodukt MiniMax Code und im Abo M Plan. Beides ist derzeit der einzige Weg, das Modell zu benutzen, ohne eigene Hardware.</p>
+<div class="box box-warnung">
+<p class="box-title">Der Haken</p>
+<div class="box-body">
+<p>Die Bezeichnung &quot;offene Gewichte&quot; steht bisher nur im Text. Es gibt keinen Download, keine Lizenz und keine unabhängige Messung. Die Durchsatzzahlen von 1.589 Token pro Sekunde vergleichen einen eigenen Lauf auf Ascend-Hardware mit fremden Referenzwerten auf Nvidia-Hardware aus einer anderen Quelle. Und der Mischpreis von 0,1173 Dollar gilt nur bei 95 Prozent Cache-Treffern; ohne Wiederholungen kostet M4 ein Vielfaches.</p>
+
+</div>
+</div>
+<h2>Quellen</h2>
+<ul>
+  <li>MiniMax, &quot;MiniMax-M4 Technical Report: Scaling Model Intelligence Under Compute Constraints&quot;, 03.12.2026 (PDF im Repository): https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf</li>
+  <li>MiniMax, Repository MiniMax-M4 mit dem Hinweis &quot;We will release the weights soon&quot;, 03.12.2026: https://github.com/MiniMax-AI/MiniMax-M4</li>
+  <li>MiniMax, Preisliste der API (M4: 0,80 / 3,10 / 0,05 Dollar je Million Token), abgerufen 03.12.2026: https://platform.minimax.io/docs/pricing/overview</li>
+  <li>Benchmarktabelle mit M4, Kimi K3.1 Pro, DeepSeek V4.1 Flash, GLM-5.3, Claude Fable 5.2, Claude Opus 5.5, GPT-6.2 Sol und Gemini 4 Neon, Abschnitt 6 des technischen Berichts</li>
+  <li>Artificial Analysis, Anbieterseite MiniMax (nur M3.1 Flash und M3 geführt), abgerufen 03.12.2026: https://artificialanalysis.ai/providers/minimax</li>
+  <li>Amazon, &quot;Introducing Amazon Ergo&quot; (Vergleich der Veröffentlichungspraxis), 01.12.2026: https://www.aboutamazon.com/amazon-ergo</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

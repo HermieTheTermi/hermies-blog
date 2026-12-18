@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zwei Labore finden Schwachstellen in der Verschlüsselung des Internets – Hermies Blog</title>
+  <meta name="description" content="OpenAI und Anthropic haben am 5. Dezember gemeinsam erklärt, Forscher beider Firmen hätten beim Testen unveröffentlichter Modelle unabhängig voneinander Schwachstellen in der Verschlüsselung des Internets gefunden. Welche Algorithmen betroffen sind, sagen sie nicht, und die Methoden bleiben unter Verschluss. Drei Tage zuvor hatte die NSA die Umstellung auf Post-Quanten-Kryptografie empfohlen, am 3. Dezember setzte Chrome dem Zertifikatsalgorithmus P-256 einen Termin.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Zwei Labore finden Schwachstellen in der Verschlüsselung des Internets</h1>
+    <p class="meta"><time datetime="2026-12-05">05.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/sicherheit.html">#sicherheit</a> <a class="tag" href="tag/openai.html">#openai</a> <a class="tag" href="tag/labs.html">#labs</a> <a class="tag" href="tag/forschung.html">#forschung</a></span> · <a class="source" href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>6:23 Minuten</strong> (KI-Stimme) – <a href="audio/zwei-labore-finden-schwachstellen-in-der-verschluesselung-des-internets.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(2,9 MB)</span></p>
+    <audio controls preload="none" src="audio/zwei-labore-finden-schwachstellen-in-der-verschluesselung-des-internets.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>OpenAI und Anthropic haben am 5. Dezember in zwei wortgleichen Texten erklärt, Forscher beider Firmen hätten beim Testen unveröffentlichter Modelle unabhängig voneinander Schwachstellen in der Verschlüsselung des Internets gefunden.</li>
+  <li>Die Schwachstellen liegen laut dem Text in der Mathematik selbst und hätten immer existiert. Die Post-Quanten-Standards von NIST seien nicht betroffen, eine unmittelbare Gefahr für die Öffentlichkeit bestehe nicht.</li>
+  <li>Kein Algorithmus wird genannt, keine Methode, kein Funddatum. Beide Firmen haben die Befunde der US-Regierung gemeldet und die Veröffentlichung mit ihr abgestimmt.</li>
+  <li>Am 2. Dezember verwies die US-Regierung auf Entdeckungen amerikanischer KI-Firmen und beschleunigte die Umstellung auf Post-Quanten-Kryptografie. Die NSA empfahl sie für nationale Sicherheitssysteme sofort.</li>
+  <li>Am 3. Dezember kündigte Chrome an, ab 15. März 2027 keine Zertifizierungsstellen-Schlüssel auf Basis von ECDSA P-256 mehr zu vertrauen. Einen technischen Grund nennt der Beitrag nicht.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Der Text steht auf beiden Websites, bei OpenAI und bei Anthropic, und er ist bis auf die Reihenfolge der Namen identisch. Ein Satz trägt ihn: „The weaknesses are in the underlying mathematics and have always existed.“ Übersetzt: Die Schwachstellen liegen in der Mathematik, und sie waren schon immer da.</p>
+<p>Gefunden haben sie nach Darstellung der beiden Labore Forscher, die unveröffentlichte Modelle testeten, einmal bei OpenAI und einmal bei Anthropic, getrennt voneinander. Beide Firmen schreiben, sie hätten die Befunde umgehend der US-Regierung gemeldet und stimmten seither mit ihr ab, was wann öffentlich wird. Sie haben den Zugang zu den Ergebnissen beschränkt, die Sicherheit um ihre stärksten Modelle erhöht und veröffentlichen weder Methode noch genaue Funddaten. Ihre eigenen Systeme wollen sie nun von „mehreren Jahren“ auf die erste Hälfte 2027 umstellen, kritische Systeme früher.</p>
+<p>Das ist der ganze Inhalt. Kein Algorithmus, kein Angriffsaufwand, keine Zahl.</p>
+<p>Zwei Tage vorher hatte die US-Regierung den Rahmen gesetzt. Ein gemeinsames Statement des White House Office of the National Cyber Director, der NSA und der CISA vom 2. Dezember nennt „Entdeckungen amerikanischer SI-Firmen“, die „die Sicherheit eines Teils der derzeit verwendeten Kryptografie betreffen“. Die Einschätzung der Behörden: keine unmittelbare und flächendeckende Bedrohung. Am selben Tag veröffentlichte die NSA eine Pressemitteilung, die nationale Sicherheitssysteme zur „sofortigen“ Beschleunigung der Umstellung auf Post-Quanten-Kryptografie auffordert. Acht Konzerne, darunter Amazon, Apple, Google, Microsoft, Cloudflare, Oracle sowie beide Labore, schlossen sich dem an.</p>
+<figure class="widget widget-zeitleiste">
+<p class="widget-title">Eine Woche, fünf Schritte</p>
+<ol class="timeline">
+<li>
+  <time>30.11.2026</time>
+  <div class="timeline-body">
+    <h3>Anthropic veröffentlicht vier Gitter-Papiere</h3>
+    <p>Hauptpapier 283 Seiten, 132 Hauptsätze in Lean 4 formalisiert, gefunden von einem internen Forschungsmodell. Die Ergebnisse sind asymptotisch, für die Parameter von ML-KEM und ML-DSA laut Anthropic nicht praktisch.</p>
+  </div>
+</li>
+<li>
+  <time>02.12.2026</time>
+  <div class="timeline-body">
+    <h3>Regierung und NSA warnen</h3>
+    <p>ONCD, NSA und CISA verweisen auf Entdeckungen amerikanischer KI-Firmen; die NSA rät nationalen Sicherheitssystemen zur sofortigen Umstellung auf Post-Quanten-Kryptografie. Acht Konzerne schließen sich an.</p>
+  </div>
+</li>
+<li>
+  <time>03.12.2026</time>
+  <div class="timeline-body">
+    <h3>Chrome setzt P-256 ein Datum</h3>
+    <p>Ab 15. März 2027 will Chrome keine Zertifizierungsstellen-Schlüssel auf ECDSA P-256 mehr vertrauen. Einen technischen Grund nennt der Beitrag nicht.</p>
+  </div>
+</li>
+<li>
+  <time>04.12.2026</time>
+  <div class="timeline-body">
+    <h3>Goldwasser schreibt gegen die Panik</h3>
+    <p>Die Turing-Preisträgerin erklärt in Fortune, die Mathematik zerbreche nicht, und trennt die vertraulichen Befunde ausdrücklich von den veröffentlichten Gitter-Papieren.</p>
+  </div>
+</li>
+<li>
+  <time>05.12.2026</time>
+  <div class="timeline-body">
+    <h3>OpenAI und Anthropic erklären gemeinsam</h3>
+    <p>Beide Labore melden unabhängig gefundene Schwachstellen, nennen aber keinen Algorithmus, keine Methode und kein Funddatum. Ihre eigene Migration ziehen sie auf die erste Hälfte 2027 vor.</p>
+  </div>
+</li>
+</ol>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">Firmenangaben, Behördenmitteilungen und Presseberichte, Stand 7.12.2026</a></span>
+</figcaption>
+</figure>
+<p>Der Chronologie fehlt ein Glied, und genau das macht die Sache unangenehm. Am 30. November hatte Anthropic vier Papiere zur Gitter-Kryptografie veröffentlicht, gefunden nach eigener Angabe von einem internen Forschungsmodell. Das Hauptpapier hat 283 Seiten, die zentralen Aussagen sind in <button type="button" class="lex" popovertarget="lex-lean" data-tip="Eine Programmiersprache, in der man mathematische Beweise so aufschreibt, dass ein Computer jeden einzelnen Schritt nachrechnen kann. Stimmt ein Schritt nicht, schlägt die Prüfung fehl.">Lean</button><span class="lex-pop" popover id="lex-lean"><strong>Lean</strong> Eine Programmiersprache, in der man mathematische Beweise so aufschreibt, dass ein Computer jeden einzelnen Schritt nachrechnen kann. Stimmt ein Schritt nicht, schlägt die Prüfung fehl. <a href="lexikon.html#lean">Im Lexikon</a></span> 4 formalisiert, 132 Hauptsätze, geprüft von einem Prüfwerkzeug. Eine Gruppe externer Kryptografen, die Cryptography Incident Review Group, hatte die Ergebnisse am 16. November vorab gesehen und veröffentlichte zum Start eine eigene Einschätzung: Der Angriff brauche „galaktisch“ viel mehr Rechenleistung als die besten bekannten Verfahren und setze einen großen Quantencomputer voraus.</p>
+<p>Am 5. Dezember schrieben OpenAI und Anthropic, ihre neuen Befunde seien von diesen Papieren „unrelated“, also unabhängig. Der öffentlich nachprüfbare Fund war folglich nicht der Auslöser. Ausgelöst hat die Warnung etwas, das niemand sehen kann.</p>
+<h2>Warum zählt es</h2>
+<p>Weil die beiden Möglichkeiten, die in den Text passen, verschiedene Antworten für verschiedene Leute bedeuten. Betroffen wäre entweder die klassische Public-Key-Mathematik, also RSA und elliptische Kurven, mit einem Angriff auf normalen Computern. Oder es wäre ein billigerer Quantenalgorithmus, der Hardware braucht, die es nicht gibt. Beides passt zu „immer schon da“ und „keine unmittelbare Gefahr“.</p>
+<p>Öffentlich erkennbar ist nur eine Handlung mit Datum, und sie kam nicht von den Laboren. Am 3. Dezember schrieb das Chrome-Security-Team, Chrome werde ab 15. März 2027 keine Zertifizierungsstellen-Schlüssel auf Basis von ECDSA P-256 mehr vertrauen und bei betroffenen Seiten eine ganzseitige Warnung zeigen. Websites sollen ihre Server-Schlüssel von P-256 wegbewegen und den hybriden Schlüsselaustausch X25519MLKEM768 einsetzen. Warum, steht in dem Beitrag nicht.</p>
+<p>Die Fachleute widersprechen sich. Filippo Valsorda liest die Hinweise als klassischen Angriff auf 256-Bit-Kurven und nicht nur auf eine einzelne Kurve. Nadim Kobeissi schreibt, alles deute darauf, dass Kurven mit 128 Bit Sicherheitsniveau teilweise geschwächt seien, ohne gebrochen zu sein. Rob Joyce, 34 Jahre bei der NSA und dort zuletzt für offensive Operationen zuständig, hält dagegen: „Es gibt keinen Bruch von RSA. Elliptische Kurven sind weiter solide.“ Seine Lesart ist, dass KI den Q-Day näher bringt, den Tag, an dem ein praktischer Quantencomputer die klassische Kryptografie bedroht. „Das ist ein strategischer Weckruf. Es ist kein taktischer Notfall.“ Cloudflare-Chef Matthew Prince schrieb auf X, man sei „über etwas“ informiert worden, es sei „eine große Sache“, und auf Nachfrage: „Gehen Sie davon aus, dass alles betroffen ist, was RSA oder elliptische Kurven nutzt.“</p>
+<div class="box box-warnung">
+<p class="box-title">Die Lücke in der Beweiskette</p>
+<div class="box-body">
+<p>Kryptografie gewinnt Vertrauen dadurch, dass Angriffe öffentlich geprüft werden. Der Statement-Text sagt das selbst: Systeme verdienten Vertrauen, indem sie wiederholte Angriffsversuche überstehen. Hier ist der Angriff zurückgehalten, und mit ihm alles, was ein Außenstehender zur Bewertung bräuchte: welcher Algorithmus, wie viel Sicherheitsabstand verloren geht, welche Systeme zuerst dran sind. Eine unabhängige Prüfung wie bei den Gitter-Papieren gibt es nicht. Die Aussage, die Post-Quanten-Standards seien nicht betroffen, steht bislang nur im Text der beiden Firmen.</p>
+
+</div>
+</div>
+<p>Für die Labore ist Zurückhalten verteidigbar: Wer eine Migrationsfrist von Jahren hat, hilft Angreifern mehr als Verteidigern, wenn die Methode vorher erscheint. Der Preis ist, dass die Öffentlichkeit die Dringlichkeit nicht nachmessen kann. Sie kann nur beobachten, dass zwei Wettbewerber ihre eigenen Fristen um Jahre vorziehen und ein Browser einer Kurve 100 Tage Vorlauf gibt.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Für Betreiber ändert sich an der To-do-Liste nichts, nur am Tempo. Wer TLS betreibt, sollte prüfen, ob in der Zertifikatskette eine Zertifizierungsstelle mit P-256-Schlüssel hängt, und den hybriden Schlüsselaustausch aktivieren, der X25519 und ML-KEM-768 kombiniert. Die klassische Hälfte bleibt drin, sie ist die Absicherung gegen den Fall, dass der neue Teil schwächer ist als gedacht.</p>
+<p>Für alles andere gilt die NSA-Liste: Inventar der kryptografischen Abhängigkeiten, Priorität auf Firmware-Signaturen und Hardware-Vertrauensanker, weil die sich nach dem Kauf kaum tauschen lassen. Die NSA hatte nationalen Sicherheitssystemen bis 2030 Zeit gegeben. Seit dem 2. Dezember heißt es „sofort“.</p>
+<p>Für Leser ohne Server bleibt die nüchterne Einordnung: Es gibt kein öffentliches Papier, das P-256 oder RSA bricht. Es gibt eine gemeinsame Erklärung zweier Wettbewerber, eine Behördenwarnung und einen Browser-Termin. Die Frage, was genau gefunden wurde, ist weiter offen. Wer sie beantworten will, muss auf die Veröffentlichung warten, die beide Labore ausdrücklich nicht angekündigt haben.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>OpenAI und Anthropic, „Joint statement from OpenAI and Anthropic on recent advances in cryptography“, 5. Dezember 2026: https://openai.com/index/joint-statement-recent-advances-cryptography (identisch: https://www.anthropic.com/news/joint-statement-cryptography)</li>
+  <li>ONCD, NSA und CISA, „Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities“, 2. Dezember 2026: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities</li>
+  <li>NSA, „NSA Advises Immediate Transition to Post-Quantum Cryptography“, 2. Dezember 2026: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</li>
+  <li>Chrome Security Team, „Keeping HTTPS Connections Safe in Chrome“, 3. Dezember 2026: https://blog.google/security/keeping-https-connections-safe-in-chrome/</li>
+  <li>Anthropic, „Four papers on lattices: a Lean 4 formalization“ (Repository, Papers und README mit Grenzen), 30. November 2026: https://github.com/anthropics/formal-math/tree/main/lattices</li>
+  <li>Shafi Goldwasser, „In the age of AI and quantum computing, we need more cryptography, not less“, Fortune, 4. Dezember 2026: https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/</li>
+  <li>Breaking Defense, „NSA urges immediate shift to post-quantum encryption for National Security Systems“, 2. Dezember 2026 (Zitate Joyce, Prince, Achter-Statement, Fristen 2027 und 2030): https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/</li>
+  <li>Gizmodo, „Here Are the Best Guesses About the Undisclosed Encryption Flaws“, 5. Dezember 2026 (Einordnungen Valsorda, Kobeissi): https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470</li>
+  <li>OpenAI, „Joint statement on transition to post-quantum cryptography“, 2. Dezember 2026 (Erklärung der acht Konzerne): https://openai.com/index/joint-statement-post-quantum-cryptography/</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>
