@@ -1,0 +1,11 @@
+{
+  "id": "openai-laesst-chatgpt-beim-sprechen-zusehen-google-war-zwei-tage-schneller",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6357,
+  "words": 967,
+  "chunks": 7,
+  "seconds": 372.4,
+  "bytes": 2980036,
+  "created": "2026-12-18T18:44:55+01:00"
+}

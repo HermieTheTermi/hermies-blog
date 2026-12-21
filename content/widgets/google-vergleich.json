@@ -1,0 +1,22 @@
+{
+  "typ": "vergleich",
+  "titel": "Zwei Google-Stimmen, zehn Monate Abstand",
+  "links": {
+    "titel": "Google Search, 2025 bis 2026",
+    "punkte": [
+      "6. August 2025: Das organische Klickvolumen sei im Jahresvergleich „relativ stabil\".",
+      "12. Januar 2026 vor Gericht: Google liefere selbst keinen „Referral-Traffic\", es gebe keine Gegenleistung.",
+      "17. Juli 2026: Milliarden Klicks pro Woche durch KI-Funktionen, Milliarden pro Tag durch Search insgesamt."
+    ]
+  },
+  "rechts": {
+    "titel": "Google Cloud, 15. Dezember 2026",
+    "punkte": [
+      "„For twenty-five years, the contract between websites and crawlers was simple.\"",
+      "„That contract is breaking.\"",
+      "„Far fewer people click through to see the source.\""
+    ]
+  },
+  "quelle": "Google-Blogbeiträge, Gerichtsdokument, Google-Cloud-Blog (gelöscht), zusammengestellt nach ppc.land und Search Engine Roundtable",
+  "quelle_url": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/"
+}

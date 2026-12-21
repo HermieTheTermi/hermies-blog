@@ -1,0 +1,12 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Von der Veröffentlichung zur 404-Seite",
+  "ereignisse": [
+    {"datum": "15.12.2026", "titel": "Beitrag erscheint", "text": "Der Google-Cloud-Blog veröffentlicht „Is your website AI-crawler ready? How to optimize content so bots can read it\", verfasst von Vinod Muralidhar und Mike Hansen."},
+    {"datum": "16.12.2026", "titel": "Archivkopie", "text": "Ein Archivdienst speichert die Seite, Search Engine Journal legt eine PDF-Fassung ab. Der Text bleibt damit erhalten."},
+    {"datum": "20.12.2026, 20:02 Uhr MEZ", "titel": "Die Aufmerksamkeit", "text": "Search Engine Roundtable zitiert den Satz „Far fewer people click through to see the source\" und zeigt einen Screenshot."},
+    {"datum": "21.12.2026, 02:46 Uhr MEZ", "titel": "Gelöscht", "text": "Barry Schwartz meldet: Google hat den Beitrag entfernt. Die Adresse liefert eine 404-Seite, ohne Weiterleitung und ohne Richtigstellung."}
+  ],
+  "quelle": "Search Engine Roundtable, ppc.land, Stand 21.12.2026",
+  "quelle_url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+}

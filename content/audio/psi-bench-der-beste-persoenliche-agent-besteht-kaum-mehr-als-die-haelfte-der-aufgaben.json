@@ -1,0 +1,11 @@
+{
+  "id": "psi-bench-der-beste-persoenliche-agent-besteht-kaum-mehr-als-die-haelfte-der-aufgaben",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6317,
+  "words": 945,
+  "chunks": 6,
+  "seconds": 366.9,
+  "bytes": 2936271,
+  "created": "2026-12-18T18:27:57+01:00"
+}

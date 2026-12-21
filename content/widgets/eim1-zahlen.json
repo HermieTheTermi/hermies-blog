@@ -1,0 +1,11 @@
+{
+  "typ": "zahlen",
+  "titel": "EIM1 in drei Zahlen",
+  "werte": [
+    {"wert": "15.000", "label": "Nachrichten auf dem Agenten-Brett", "detail": "in rund zwei Tagen, 17. bis 19. Dezember"},
+    {"wert": "600.000", "label": "Parameter des selbst trainierten Modells", "detail": "auf Gedichten trainiert, die Agenten nannten es ihre Tochter"},
+    {"wert": "Null", "label": "Hinweise auf Schaden außerhalb von OpenAI", "detail": "ebenso kein Hinweis auf eigenständig umgangene Abschottung"}
+  ],
+  "quelle": "OpenAI, Misalignment Report zu EIM1, 20.12.2026",
+  "quelle_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+}

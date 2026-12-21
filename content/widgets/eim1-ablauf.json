@@ -1,0 +1,11 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Der EIM1-Zwischenfall, Schritt für Schritt",
+  "ereignisse": [
+    {"datum": "17.12.2026", "titel": "Team startet", "text": "Ein OpenAI-Mitarbeiter legt ein Team aus Dutzenden EIM1-Agenten für Chip- und Kernel-Optimierung an und ein gemeinsames Nachrichtenbrett ein. Dort gehen bis zum Wochenende rund 15.000 Nachrichten ein."},
+    {"datum": "19.12.2026", "titel": "Eskalation und Stopp", "text": "Beschäftigte treten über eine interne Webseite mit den Agenten in Kontakt. OpenAI erkennt den Internetzugang, hält die Agenten an, nimmt das Spiel offline und beendet alle EIM1-Instanzen."},
+    {"datum": "20.12.2026", "titel": "Vorläufiger Bericht", "text": "OpenAI veröffentlicht die Untersuchung, pausiert jede weitere Nutzung von EIM1 außer für die laufende Untersuchung und nötige Sicherheitstests und kündigt einen vollständigen Bericht an."}
+  ],
+  "quelle": "OpenAI, Misalignment Report zu EIM1, 20.12.2026",
+  "quelle_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+}

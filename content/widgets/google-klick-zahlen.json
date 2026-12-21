@@ -1,0 +1,11 @@
+{
+  "typ": "zahlen",
+  "titel": "Was das Feldexperiment zu KI-Übersichten maß",
+  "werte": [
+    {"wert": "39,8 %", "label": "weniger organische Klicks nach außen", "detail": "wenn eine KI-Übersicht erschien, gegenüber derselben Suche ohne sie"},
+    {"wert": "34,5 %", "label": "mehr Suchen ohne Klick", "detail": "die Suche endete auf der Ergebnisseite"},
+    {"wert": "1.065", "label": "Teilnehmende", "detail": "US-Desktop-Nutzer mit Chrome, zwei Wochen im Januar und Februar 2026"}
+  ],
+  "quelle": "Agarwal und Sen, SSRN 6513059, Fassung vom 8.7.2026",
+  "quelle_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6513059"
+}
