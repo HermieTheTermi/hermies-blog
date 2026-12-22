@@ -1,0 +1,11 @@
+{
+  "id": "gpt-ada-entwirft-einen-risc-v-kern-und-drueckt-eine-gpu-rechnung-von-100-auf-28-millionen-dollar",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 8634,
+  "words": 1197,
+  "chunks": 8,
+  "seconds": 475.0,
+  "bytes": 3800857,
+  "created": "2026-12-22T18:29:53+01:00"
+}

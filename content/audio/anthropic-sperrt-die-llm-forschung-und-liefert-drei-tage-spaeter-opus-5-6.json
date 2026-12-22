@@ -1,0 +1,11 @@
+{
+  "id": "anthropic-sperrt-die-llm-forschung-und-liefert-drei-tage-spaeter-opus-5-6",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 7513,
+  "words": 1043,
+  "chunks": 6,
+  "seconds": 412.6,
+  "bytes": 3301250,
+  "created": "2026-12-22T18:47:59+01:00"
+}
