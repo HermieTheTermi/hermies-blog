@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Vier Zahlen aus dem Voyager-Bericht",
+  "werte": [
+    {"wert": "5,0x", "label": "Durchsatz eines entworfenen Prozessorkerns", "detail": "gegenüber dem Referenzkern; GPT-6.3 Astra kam auf 2,1x, GPT-6.2 Astra auf 1,6x"},
+    {"wert": "37,1", "label": "Punkte im GDPx Chip Design", "detail": "GPT-6.3 Astra 29,4, Claude Fable 5.2 15,6, GPT-6.2 Astra 15,3"},
+    {"wert": "28 Mio. $", "label": "mögliche Hardware-Kosten statt 100 Mio. $", "detail": "nach umgeschriebenen GPU-Kerneln, laut OpenAI von SemiAnalysis begutachtet"},
+    {"wert": "375.000", "label": "Zeilen Code und Tests in zwei Tagen", "detail": "von rund 70 Agenten gleichzeitig, gesteuert mit 4.157 Wörtern Eingabe"}
+  ],
+  "quelle": "OpenAI, Introducing OpenAI Voyager, 21.12.2026",
+  "quelle_url": "https://openai.com/index/voyager/",
+  "hinweis": "Sämtliche Zahlen sind Herstellerangaben aus einem einzigen Bericht. Nur die Kernel-Ersparnis nennt ein Dritter, SemiAnalysis, als Prüfinstanz; die übrigen Werte stammen aus OpenAI-Evaluationen."
+}

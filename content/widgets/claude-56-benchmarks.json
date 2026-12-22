@@ -1,0 +1,17 @@
+{
+  "typ": "tabelle",
+  "titel": "Anthropics eigene Benchmark-Tabelle",
+  "spalten": ["Test", "Opus 5.6", "Sonnet 5.6", "GPT-6.3 Astra", "Gemini 4 Neon"],
+  "zeilen": [
+    ["FrontierCode 2.0 Main", "57,6 %", "52,1 %", "44,1 %", "46,2 %"],
+    ["Terminal-Bench 4.1", "73,0 %", "67,9 %", "67,3 %", "65,2 %"],
+    ["AA Intelligence Index v5.1", "65", "59", "61", "59"],
+    ["Harvey LAB 2.0 (Elo)", "2219", "2109", "1996", "1719"],
+    ["AutomationBench 1.5", "63,0 %", "50,0 %", "45,0 %", "71,0 %"],
+    ["RoboDojo Sim", "82,2 %", "59,6 %", "75,5 %", "44,2 %"]
+  ],
+  "betont": 1,
+  "quelle": "Anthropic, Introducing Claude Opus 5.6 and Claude Sonnet 5.6, 21.12.2026",
+  "quelle_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "hinweis": "Werte aus der Ankündigung des Herstellers; die Zahlen der Wettbewerbsmodelle hat Anthropic in die eigene Tabelle übernommen. Opus 5.6 lief in FrontierCode im Modus xhigh, Gemini 4 Neon im Modus high. In allen aufgeführten Zeilen liegt Opus 5.6 vorn, außer in AutomationBench: Dort führt Gemini 4 Neon mit 71,0 vor 63,0 Punkten."
+}

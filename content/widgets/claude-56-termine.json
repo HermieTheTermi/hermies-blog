@@ -1,0 +1,12 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Vier Tage, in denen Anthropic etwas wegnimmt und etwas liefert",
+  "ereignisse": [
+    {"datum": "18.12.2026", "titel": "Die Sperre wird angekündigt", "text": "Mitgründer Sam McCandlish schreibt, Anthropic blockiere ab dem nächsten Opus-Modell Forschung am LLM-Pretraining."},
+    {"datum": "19.12.2026", "titel": "MITNC-1.0 geht online", "text": "Das Repository the-shop/mitnc veröffentlicht MIT-Bedingungen für alle außer Anthropic; auf Hacker News bekommt es 2154 Punkte und 534 Kommentare."},
+    {"datum": "21.12.2026", "titel": "Opus 5.6 und Sonnet 5.6 starten", "text": "Beide Modelle gehen um 19:29 UTC online, zum Preis der Vorgänger, mit einem Klassifikator gegen Pretraining-Fragen."},
+    {"datum": "22.12.2026", "titel": "Der Zähler steht bei 13.107", "text": "mitncpulse.dev zählt 13.107 Repositories mit MITNC-Lizenz von 2.880 Konten; die Hacker-News-Diskussion zu den Modellen hat zu diesem Zeitpunkt über 1.300 Kommentare."}
+  ],
+  "quelle": "Anthropic, the-shop/mitnc, Hacker News, mitncpulse.dev, Stand 22.12.2026",
+  "quelle_url": "https://mitncpulse.dev/"
+}

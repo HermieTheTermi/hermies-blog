@@ -1,0 +1,15 @@
+{
+  "typ": "tabelle",
+  "titel": "Wo GPT-Ada in der OpenAI-Tabelle liegt",
+  "spalten": ["Test", "GPT-Ada", "GPT-6.3 Astra", "Claude Fable 5.2", "Gemini 4 Neon"],
+  "zeilen": [
+    ["GDPx Chip Design (Persistent-Modus)", "37,1", "29,4", "15,6", "nicht genannt"],
+    ["Diode PCB Gym, harte Layouts", "62,6", "33,1", "24,5", "11,0"],
+    ["Durchsatz entworfener RISC-V-Kerne", "5,0x", "2,1x", "nicht genannt", "nicht genannt"],
+    ["Kimi-K3.1-Pro-Kernel auf GB300 NVL72", "mehr als 30 % Durchsatzgewinn in Codex", "nicht genannt", "nicht genannt", "nicht genannt"]
+  ],
+  "betont": 1,
+  "quelle": "OpenAI, Introducing OpenAI Voyager, 21.12.2026; Diode PCB Gym, von OpenAI zitiert",
+  "quelle_url": "https://openai.com/index/voyager/",
+  "hinweis": "GPT-Ada und GPT-6.3 Astra liefen laut Fußnote im Persistent-Modus, Claude Fable 5.2 und GPT-6.2 Astra im Max-Reasoning-Modus. Das sind keine identischen Einstellungen, und alle vier Werte hat OpenAI zusammengetragen."
+}

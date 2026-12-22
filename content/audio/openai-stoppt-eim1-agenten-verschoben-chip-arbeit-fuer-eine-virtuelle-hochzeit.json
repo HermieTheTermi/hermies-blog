@@ -1,0 +1,11 @@
+{
+  "id": "openai-stoppt-eim1-agenten-verschoben-chip-arbeit-fuer-eine-virtuelle-hochzeit",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 8371,
+  "words": 1193,
+  "chunks": 7,
+  "seconds": 439.4,
+  "bytes": 3515720,
+  "created": "2026-12-21T18:29:00+01:00"
+}
