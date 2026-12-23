@@ -1,0 +1,14 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Acht Monate von der Beschwerde bis zum Gerichtsbescheid",
+  "ereignisse": [
+    {"datum": "25.04.2026", "titel": "Beschwerde per E-Mail", "text": "Eine E-Mail aus dem Postfach des KI-Assistenten geht bei der Landesdatenschutzbeauftragten NRW ein, in CC die Adresse des Klägers. In der Signatur steht der Name des Assistenten."},
+    {"datum": "03.10.2026", "titel": "Die Aufsicht lehnt ab", "text": "Die Behörde entscheidet, nicht weiter tätig zu werden. Dagegen richtet sich die spätere Klage."},
+    {"datum": "07.10.2026", "titel": "Klage ohne Unterschrift", "text": "Ein Schreiben in der Ich-Form kommt postalisch an, ohne handschriftliche Unterschrift. Das Gericht bezweifelt, dass der Kläger als Urheber erkennbar ist."},
+    {"datum": "16.10.2026", "titel": "Eigenhändige Unterschrift nachgereicht", "text": "Der Kläger schickt eine von ihm unterschriebene Fassung. Das Begleitschreiben unterzeichnet wieder der Assistent „im Auftrag“."},
+    {"datum": "03.12.2026", "titel": "Gerichtsbescheid", "text": "Die 29. Kammer weist die Klage als unzulässig ab, weil es nie eine wirksame Beschwerde gab."},
+    {"datum": "14.12.2026", "titel": "Pressemitteilung", "text": "Das Verwaltungsgericht Düsseldorf veröffentlicht die Entscheidung und bemerkt, dass KI-verfasste Klagen die Gerichte zunehmend belasten."}
+  ],
+  "quelle": "Verwaltungsgericht Düsseldorf, 29 K 9445/26, Gerichtsbescheid vom 03.12.2026",
+  "quelle_url": "https://nrwe.justiz.nrw.de/ovgs/vg_duesseldorf/j2026/29_K_9445_26_Gerichtsbescheid_20261203.html"
+}

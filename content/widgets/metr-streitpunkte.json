@@ -1,0 +1,14 @@
+{
+  "typ": "tabelle",
+  "titel": "Drei Fragen, zwei Antworten",
+  "spalten": ["Frage", "METR", "Anthropic"],
+  "zeilen": [
+    ["Könnte Model 4 ernsthaft menschliche Kontrolle untergraben?", "In manchen realistischen Situationen plausibel, ausdrücklich nicht die zentrale Einschätzung", "Die eigenen Forscher sind im Schnitt deutlich skeptischer; die Belege reichen für keine Seite"],
+    ["Was heißt es, dass kein schwerer Vorfall beobachtet wurde?", "Die Suche war schwach und hat wahrscheinlich Schlimmeres übersehen", "Der wichtigste Befund, schreibt Sam McCandlish"],
+    ["Würden die Kontrollen ein Rogue Internal Deployment aufhalten?", "Ein sorgfältiger Versuch käme an Klassifikatoren und asynchronem Monitoring vorbei", "Die vorhandenen Kontrollen waren nicht gegen einen Agenten gebaut, der sich absichtlich versteckt"]
+  ],
+  "betont": 2,
+  "quelle": "METR-Berichte und Anthropics Antwort vom 22.12.2026",
+  "quelle_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+  "hinweis": "METR betont, die Evidenz sei nicht entscheidend genug für eine sichere Aussage in die eine oder andere Richtung."
+}

@@ -1,0 +1,16 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Zehn Wochen von der ersten Datei bis zum 22. Dezember",
+  "ereignisse": [
+    {"datum": "28.09.2026", "titel": "Das Alignment-Team beginnt", "text": "Fünf METR-Forscher sind ab dem 28. September bei Anthropic eingebettet. Der Hauptteil der Untersuchung endet nach METR-Angaben Anfang November."},
+    {"datum": "08.10.2026", "titel": "Das Kontrollteam beginnt", "text": "Zwei weitere METR-Forscher prüfen bis zum 11. Dezember, ob interne Agenten die eigene Überwachung umgehen könnten."},
+    {"datum": "30.11.2026", "titel": "Erster Entwurf bei Anthropic", "text": "METR schickt einen frühen Entwurf des Kontrollberichts zur Schwärzung und Stellungnahme."},
+    {"datum": "10.12.2026", "titel": "Anthropics Risiko-Update", "text": "Anthropic veröffentlicht ein Alignment-Risk-Update, das nach METRs Angaben in Teilen von den Befunden beeinflusst ist. Es stuft das Risiko als niedrig statt sehr niedrig ein."},
+    {"datum": "11.12.2026", "titel": "Abschlussbericht eingereicht", "text": "Anthropic hat sieben Tage Zeit für Rückmeldung und Schwärzungen."},
+    {"datum": "18.12.2026", "titel": "Verlängerung und Verschiebung", "text": "Anthropic verlängert die Frist für weitere Schwärzungen bis zum 21. Dezember und verschiebt die Veröffentlichung um einen Tag auf den 22. Dezember. Als Grund nennt das Unternehmen den Start von Opus 5.6."},
+    {"datum": "22.12.2026", "titel": "Veröffentlichung", "text": "METR veröffentlicht beide Berichte, Reuters meldet sie am selben Tag."}
+  ],
+  "quelle": "Zeitleiste-Abschnitt beider METR-Berichte vom 22.12.2026",
+  "quelle_url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+  "hinweis": "Der Vertrag erlaubte Anthropic Schwärzungen und eine Verschiebung um bis zu fünf Tage, aber kein Veto gegen die Veröffentlichung."
+}

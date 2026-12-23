@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "861 Testangriffe in Anthropics Produktionsüberwachung",
+  "werte": [
+    {"wert": "861", "label": "Angriffswege eingespielt", "detail": "realistische Szenarien, in denen ein Agent ein unüberwachtes Deployment anlegen will"},
+    {"wert": "15 %", "label": "von Klassifikatoren gestoppt", "detail": "jene Prüfer, die Aktionen vor der Ausführung blockieren"},
+    {"wert": "2 %", "label": "einem Menschen gezeigt", "detail": "über das asynchrone Monitoring, das täglich Transkripte aussieht"},
+    {"wert": "0", "label": "Fälle gemeldet", "detail": "keiner der 2 Prozent wurde als verdächtig eingestuft oder weiterverfolgt"}
+  ],
+  "quelle": "METR, Independent Assessment of Anthropic’s Agent Control and Monitoring Systems, 22.12.2026",
+  "quelle_url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+  "hinweis": "Zum Vergleich spielte METR 781 absichtlich schlampige Angriffe ein: Dort blockierten die Klassifikatoren 45 Prozent, fünf fielen menschlichen Prüfern auf. Die Tester kannten Lücken und konnten Angriffe unüberwacht durchspielen, was Modelle nicht automatisch können."
+}
