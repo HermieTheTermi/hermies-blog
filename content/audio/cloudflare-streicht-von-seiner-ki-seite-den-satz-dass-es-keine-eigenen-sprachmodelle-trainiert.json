@@ -1,0 +1,11 @@
+{
+  "id": "cloudflare-streicht-von-seiner-ki-seite-den-satz-dass-es-keine-eigenen-sprachmodelle-trainiert",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 6153,
+  "words": 902,
+  "chunks": 6,
+  "seconds": 339.4,
+  "bytes": 2715863,
+  "created": "2026-12-24T22:47:29+01:00"
+}
