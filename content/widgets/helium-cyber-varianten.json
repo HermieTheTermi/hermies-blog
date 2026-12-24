@@ -1,0 +1,16 @@
+{
+  "typ": "tabelle",
+  "titel": "Ein Modell, zwei Zugänge",
+  "spalten": ["", "Gemini Helium", "Gemini Helium for cyber"],
+  "zeilen": [
+    ["Name in der API", "gemini-helium", "gemini-helium-cyber-permissive"],
+    ["Zugang", "geprüfte Firmenkunden in ausgewählten Regionen", "nur Konten auf der Allowlist des Fairwind Program"],
+    ["Oberflächen", "Gemini-API, Google AI Studio, Antigravity", "nur die Gemini-Plattform-API"],
+    ["CodeMender", "unterstützt", "nicht unterstützt"],
+    ["Regionen", "global, us (Verarbeitung in den us)", "global, us (Verarbeitung in den us)"],
+    ["Preis je Million Token", "1,50 Dollar Eingabe, 7,50 Dollar Ausgabe", "nicht veröffentlicht"]
+  ],
+  "quelle": "Google, Gemini Helium Modell-Doku, Stand 23.12.2026",
+  "quelle_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber",
+  "hinweis": "Die Tabelle vergleicht das allgemeine Modell mit der Cyber-Fassung. Laut Blogbeitrag sollen CodeMender und der Wiz Red Agent später dazukommen; die Doku listet CodeMender für die Cyber-Fassung derzeit als nicht verfügbar."
+}

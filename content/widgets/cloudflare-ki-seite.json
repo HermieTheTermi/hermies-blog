@@ -1,0 +1,15 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Sechs Wochen, in denen die Zusage verschwand",
+  "ereignisse": [
+    {"datum": "1. Oktober 2026", "titel": "Clef erscheint", "text": "Cloudflare veröffentlicht sein erstes eigenes Entscheidungsmodell, ein nachtrainiertes Qwen3.8-27B mit Routing-Kopf und LoRA-Adaptern."},
+    {"datum": "8. Dezember 2026", "titel": "Die Zusage steht noch", "text": "Der Wayback-Snapshot um 22:09 UTC enthält den Satz, Cloudflare trainiere keine LLMs, und die Zusage, Kundendaten nur mit Einwilligung für Modelle zu nutzen."},
+    {"datum": "14. Dezember 2026", "titel": "Neue Verträge angekündigt", "text": "Cloudflare veröffentlicht neue Fassungen von Enterprise- und Selbstbedienungsvertrag sowie der Datenschutzerklärung, gültig ab 15. Januar 2027."},
+    {"datum": "15. Dezember 2026", "titel": "Der Satz ist weg", "text": "Der nächste Snapshot um 16:27 UTC enthält weder die Worte „customer content“ noch „consent“; die Fragen zum Training von Sprachmodellen sind gestrichen."},
+    {"datum": "23. Dezember 2026", "titel": "Hacker News bemerkt es", "text": "Um 01:28 Uhr mitteleuropäischer Zeit stellt ein Leser beide Snapshots gegenüber. Der Eintrag bekommt bis zum nächsten Abend 829 Punkte und 114 Kommentare."},
+    {"datum": "24. Dezember 2026", "titel": "Ein neuer Satz", "text": "Die Seite enthält jetzt zweimal den Satz, Cloudflare nutze Kundendaten nicht, um „öffentlich verfügbare“ Sprachmodelle zu trainieren."}
+  ],
+  "quelle": "Wayback-Snapshots der Seite „Cloudflare's approach to responsible AI“, Cloudflare-Blog vom 14.12.2026, Hacker-News-Eintrag 51016411",
+  "quelle_url": "https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/",
+  "hinweis": "Die Uhrzeiten der Snapshots stammen aus dem Internet Archive. Der Satz vom 24. Dezember war im Snapshot vom 15. Dezember noch nicht vorhanden; ein Snapshot, der sein Erscheinen genau eingrenzt, lag nicht vor."
+}

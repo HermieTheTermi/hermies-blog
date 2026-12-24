@@ -1,0 +1,26 @@
+{
+  "typ": "vergleich",
+  "titel": "Was auf der Seite stand und was dort steht",
+  "links": {
+    "titel": "Am 8. Dezember 2026",
+    "punkte": [
+      "„What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.“",
+      "„We do not use our customers’ content to train any LLMs.“",
+      "„Cloudflare does not use any Customer Content … to train Cloudflare products that use machine learning models without customer consent. In addition, we do not train large language models (LLMs).“",
+      "„Cloudflare neither trains its own large language models nor provides its customers with access to GPUs for training their own models.“"
+    ]
+  },
+  "rechts": {
+    "titel": "Seit 15. Dezember 2026",
+    "punkte": [
+      "Die Fragen „Does Cloudflare train AI on customer data?“ und „How does Cloudflare protect our customers‘ privacy during AI development?“ sind ohne Ja oder Nein beantwortet; die Zusage mit Einwilligung ist ganz gestrichen.",
+      "Die Wörter „customer content“ und „consent“ kommen auf der Seite nicht mehr vor.",
+      "Stattdessen: „Network Data“ sei der Begriff für die Daten, mit denen Cloudflare seine Dienste verbessere, und sie „belongs to Cloudflare“. „Threat Intelligence Data“ nutze man, „to train our models“.",
+      "Neue Modelle: Clef, Clef-flash und Clairic seien durch Nachtraining von Qwen-Modellen entstanden.",
+      "Seit dem 24. Dezember zusätzlich, zweimal: „We don’t use customer data to train, improve, or develop any publicly available large language models (LLMs) or generative artificial intelligence systems.“"
+    ]
+  },
+  "quelle": "Wayback-Snapshots vom 08.12.2026 und 15.12.2026, Live-Seite am 24.12.2026",
+  "quelle_url": "https://www.cloudflare.com/trust-hub/responsible-ai/",
+  "hinweis": "Die Zitate sind wörtlich aus den englischsprachigen Seiten entnommen. Ob Cloudflare seither mit Kundendaten trainiert, sagt die Seite nicht."
+}

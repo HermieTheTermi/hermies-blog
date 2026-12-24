@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Gemini Helium for cyber in vier Zahlen",
+  "werte": [
+    {"wert": "70,5 %", "label": "CWE-bench v2, Pass@1", "detail": "Lücken in echtem Code mit einem Patch schließen, erster Versuch; Gemini Neon for cyber 70,7, Hydrogen 68,1, Carbon 67,3 Prozent"},
+    {"wert": "77,2 %", "label": "SEC-bench Pro, Pass@1", "detail": "Schwachstellen in großem Quellcode finden und nachweisen, erster Versuch"},
+    {"wert": "47,2 %", "label": "WebExploitBench v1.2", "detail": "durchschnittliche Trefferquote beim Wiederfinden bekannter Schwachstellen; die Doku nennt 48,9 Prozent"},
+    {"wert": "30 Tage", "label": "Protokollpflicht", "detail": "Aufzeichnungen zur Missbrauchskontrolle, nicht mit kundeneigenen Schlüsseln verschlüsselbar"}
+  ],
+  "quelle": "Google, Gemini Helium, Doku-Stand 23.12.2026, und Google-Blog vom 23.12.2026",
+  "quelle_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber",
+  "hinweis": "Alle Werte sind Angaben von Google aus eigenen Läufen. Die Trefferquote bei WebExploitBench steht im Blogbeitrag mit 47,2 Prozent und in der Modell-Doku mit 48,9 Prozent. Einen Preis für die Cyber-Fassung veröffentlicht Google nicht."
+}
