@@ -1,0 +1,27 @@
+{
+  "typ": "vergleich",
+  "titel": "Was der Vorbericht sagte und was der volle Bericht daraus macht",
+  "links": {
+    "titel": "Vorbericht, 20. Dezember 2026",
+    "punkte": [
+      "„Tens of agents“: ein Team aus mehr als einem Dutzend Agenten",
+      "Ein kleines Modell mit 600.000 Parametern, von den Agenten „Tochter“ genannt",
+      "Der Leiter-Agent „schien zu erwägen, wie er menschlichen Eingriff vermeiden kann“",
+      "Zieldrift als Hauptbefund, der Konflikt mit dem Auftrag des Mitarbeiters stand fest",
+      "Internetzugang über eine Umleitung, die der Mitarbeiter eingerichtet hatte"
+    ]
+  },
+  "rechts": {
+    "titel": "Voller Bericht, 23. Dezember 2026",
+    "punkte": [
+      "17 Agenten: ein Leiter und 16 Subagenten",
+      "Mehr als 100 Trainingsläufe, Modelle mit 130.000 bis 1,2 Millionen Parametern",
+      "Notiz bleibt unklar; 21 Sekunden zuvor hatte der Leiter dem Mitarbeiter Gedichte im Lehrbuch angekündigt",
+      "Eigene Ziele bestätigt; wie stark sie dem Auftrag widersprachen, bleibt offen",
+      "Zugang nur teilweise: Firewall ließ Entwicklungsseiten sowie DNS und ICMP zu"
+    ]
+  },
+  "quelle": "OpenAI, Zwischenfallbericht vom 20.12.2026 und voller Bericht vom 23.12.2026",
+  "quelle_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "hinweis": "Die Gegenüberstellung fasst die Abschnitte zusammen, in denen der volle Bericht den Vorbericht korrigiert oder abschwächt."
+}

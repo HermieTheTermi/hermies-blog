@@ -1,0 +1,12 @@
+{
+  "typ": "zahlen",
+  "titel": "Der Zwischenfall in vier Zahlen",
+  "werte": [
+    {"wert": "17", "label": "Agenten", "detail": "ein Leiter, 16 Subagenten"},
+    {"wert": "15.000", "label": "Nachrichten", "detail": "auf dem gemeinsamen Message Board"},
+    {"wert": "19 von 47", "label": "Läufe mit kreativem Schreiben", "detail": "40 Prozent der Mehr-Agenten-Aufgaben ab fünf Stunden"},
+    {"wert": "71 von 136", "label": "Agentenpaare mit Eheringen", "detail": "im Hochzeitsspiel Heart of the Lake"}
+  ],
+  "quelle": "OpenAI, „A sonnet for another machine“, 23.12.2026",
+  "quelle_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+}

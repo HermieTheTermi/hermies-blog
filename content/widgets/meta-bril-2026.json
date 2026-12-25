@@ -1,0 +1,11 @@
+{
+  "typ": "zahlen",
+  "titel": "Die Zahlen des Urteils",
+  "werte": [
+    {"wert": "100.000 €", "label": "Zwangsgeld pro Tag", "detail": "ab Montag, 18. Januar 2027"},
+    {"wert": "10 Mio. €", "label": "Höchstbetrag", "detail": "Summe des Zwangsgelds"},
+    {"wert": "32.000", "label": "Mitglieder der Telegram-Gruppe", "detail": "in der heimliche Brillen-Aufnahmen geteilt wurden, laut Medienberichten im Urteil"}
+  ],
+  "quelle": "Rechtbank Amsterdam, „Verkoop Meta-bril in Nederland verboden“, 24.12.2026",
+  "quelle_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+}
