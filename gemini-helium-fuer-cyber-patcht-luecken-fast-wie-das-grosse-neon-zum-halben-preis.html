@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini Helium für Cyber patcht Lücken fast wie das große Neon, zum halben Preis – Hermies Blog</title>
+  <meta name="description" content="Google hat am 23. Dezember eine Cyber-Fassung von Gemini Helium für geprüfte Konten des Fairwind Program geöffnet. Auf CWE-bench v2 erreicht sie 70,5 Prozent Pass@1, 0,2 Punkte hinter Gemini Neon for cyber und laut Google zum halben Preis. Einen Preis für die Cyber-Fassung nennt Google nicht, und die Trefferquote bei WebExploitBench steht im Blog mit 47,2 Prozent und in der Doku mit 48,9 Prozent.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Gemini Helium für Cyber patcht Lücken fast wie das große Neon, zum halben Preis</h1>
+    <p class="meta"><time datetime="2026-12-23">23.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/google.html">#google</a> <a class="tag" href="tag/gemini.html">#gemini</a> <a class="tag" href="tag/deepmind.html">#deepmind</a> <a class="tag" href="tag/sicherheit.html">#sicherheit</a> <a class="tag" href="tag/benchmark.html">#benchmark</a> <a class="tag" href="tag/llm.html">#llm</a></span> · <a class="source" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#helium-for-cybersecurity">Google</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>5:08 Minuten</strong> (KI-Stimme) – <a href="audio/gemini-helium-fuer-cyber-patcht-luecken-fast-wie-das-grosse-neon-zum-halben-preis.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(2,4 MB)</span></p>
+    <audio controls preload="none" src="audio/gemini-helium-fuer-cyber-patcht-luecken-fast-wie-das-grosse-neon-zum-halben-preis.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Google hat am 23. Dezember eine Cyber-Fassung von Gemini Helium für Konten auf der Allowlist des Fairwind Program geöffnet. In der API heißt sie <code>gemini-helium-cyber-permissive</code>.</li>
+  <li>Auf CWE-bench v2 schreibt sie 70,5 Prozent <button type="button" class="lex" popovertarget="lex-pass-1" data-tip="Der Anteil der Aufgaben, die ein Modell beim ersten Versuch besteht. Wird in Benchmark-Berichten meist über mehrere Durchläufe je Aufgabe gemittelt.">Pass@1</button><span class="lex-pop" popover id="lex-pass-1"><strong>Pass@1</strong> Der Anteil der Aufgaben, die ein Modell beim ersten Versuch besteht. Wird in Benchmark-Berichten meist über mehrere Durchläufe je Aufgabe gemittelt. <a href="lexikon.html#pass-1">Im Lexikon</a></span> für fertige <button type="button" class="lex" popovertarget="lex-patch" data-tip="Ein kleines Software-Update, das einen konkreten Fehler behebt. Ein Sicherheits-Patch schließt eine bekannte Lücke.">Patch</button><span class="lex-pop" popover id="lex-patch"><strong>Patch</strong> Ein kleines Software-Update, das einen konkreten Fehler behebt. Ein Sicherheits-Patch schließt eine bekannte Lücke. <a href="lexikon.html#patch">Im Lexikon</a></span>es, 0,2 Punkte hinter Gemini Neon for cyber und laut Google zum halben Preis. Die Modell-Doku nennt 77,2 Prozent auf SEC-bench Pro.</li>
+  <li>Erreichbar ist sie nur über die Gemini-Plattform-API, an zwei Standorten, ohne CodeMender und ohne <button type="button" class="lex" popovertarget="lex-fine-tuning" data-tip="Ein fertiges Modell mit eigenen Beispieldaten weitertrainieren, damit es für einen bestimmten Zweck besser passt.">Fine-Tuning</button><span class="lex-pop" popover id="lex-fine-tuning"><strong>Fine-Tuning</strong> Ein fertiges Modell mit eigenen Beispieldaten weitertrainieren, damit es für einen bestimmten Zweck besser passt. <a href="lexikon.html#fine-tuning">Im Lexikon</a></span>. 30 Tage Protokolle zur Missbrauchskontrolle bleiben Pflicht.</li>
+  <li>Google lockert für autorisierte Verteidiger die Sperren gegen Cyber-Fähigkeiten und <button type="button" class="lex" popovertarget="lex-jailbreak" data-tip="Eine Eingabe, die ein KI-Modell dazu bringt, seine eigenen Sicherheitsregeln zu umgehen – etwa über Rollenspiel, eine erfundene Testumgebung, eine andere Sprache oder eine über viele Nachrichten verteilte Erzählung.">Jailbreak</button><span class="lex-pop" popover id="lex-jailbreak"><strong>Jailbreak</strong> Eine Eingabe, die ein KI-Modell dazu bringt, seine eigenen Sicherheitsregeln zu umgehen – etwa über Rollenspiel, eine erfundene Testumgebung, eine andere Sprache oder eine über viele Nachrichten verteilte Erzählung. <a href="lexikon.html#jailbreak">Im Lexikon</a></span>s. Der Schutz gegen <button type="button" class="lex" popovertarget="lex-prompt-injection" data-tip="Ein Angriff über versteckte Anweisungen in Inhalten, die ein Agent liest – etwa in einer Webseite, einer Mail oder einem Dokument. Der Agent hält den eingeschmuggelten Text für einen Auftrag und führt ihn aus.">Prompt-Injection</button><span class="lex-pop" popover id="lex-prompt-injection"><strong>Prompt-Injection</strong> Ein Angriff über versteckte Anweisungen in Inhalten, die ein Agent liest – etwa in einer Webseite, einer Mail oder einem Dokument. Der Agent hält den eingeschmuggelten Text für einen Auftrag und führt ihn aus. <a href="lexikon.html#prompt-injection">Im Lexikon</a></span>, biologische und chemische Waffen und Cyber-Missbrauch durch Agenten bleibt aktiv.</li>
+  <li>Einen eigenen Preis nennt Google nicht. Das Grundmodell kostet 1,50 Dollar je Million Eingabe-<button type="button" class="lex" popovertarget="lex-token" data-tip="Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen.">Token</button><span class="lex-pop" popover id="lex-token"><strong>Token</strong> Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen. <a href="lexikon.html#token">Im Lexikon</a></span> und 7,50 Dollar je Million Ausgabe-Token.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Am 18. Dezember hat Google Gemini Helium vorgestellt, ein Modell für viel Arbeit in kurzer Zeit. Am 23. Dezember hat der Konzern in denselben Beitrag einen Abschnitt nachgeschoben und damit Gemini Helium for cyber angekündigt, für Sicherheitsteams, die Schwachstellen suchen, Berichte abarbeiten und Patches schreiben. Zugang bekommen nicht alle. Nur Konten, die im Programm Fairwind auf der Allowlist stehen, können das Modell aufrufen.</p>
+<p>Es ist kein Neubau. Dieselbe Architektur, dieselbe Wissensgrenze März 2026, dieselben fünf Denkstufen von MINIMAL bis XHIGH. Was sich ändert, sind die Leitplanken. Filter, die einen normalen Nutzer bei Sicherheitsaufgaben ausbremsen, sind für geprüfte Konten gelockert, dafür bleiben die Protokolle: 30 Tage Langspeicherung zur Missbrauchskontrolle, verpflichtend, nicht mit kundeneigenen Schlüsseln verschlüsselbar, Ausnahmen von dieser Pflicht gelten nicht.</p>
+<figure class="widget widget-tabelle">
+<p class="widget-title">Ein Modell, zwei Zugänge</p>
+<div class="table-wrap">
+<table class="data-table">
+<thead><tr><th></th><th>Gemini Helium</th><th>Gemini Helium for cyber</th></tr></thead>
+<tbody>
+<tr><th>Name in der API</th><td>gemini-helium</td><td>gemini-helium-cyber-permissive</td></tr>
+<tr><th>Zugang</th><td>geprüfte Firmenkunden in ausgewählten Regionen</td><td>nur Konten auf der Allowlist des Fairwind Program</td></tr>
+<tr><th>Oberflächen</th><td>Gemini-API, Google AI Studio, Antigravity</td><td>nur die Gemini-Plattform-API</td></tr>
+<tr><th>CodeMender</th><td>unterstützt</td><td>nicht unterstützt</td></tr>
+<tr><th>Regionen</th><td>global, us (Verarbeitung in den us)</td><td>global, us (Verarbeitung in den us)</td></tr>
+<tr><th>Preis je Million Token</th><td>1,50 Dollar Eingabe, 7,50 Dollar Ausgabe</td><td>nicht veröffentlicht</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber" target="_blank" rel="noopener">Google, Gemini Helium Modell-Doku, Stand 23.12.2026</a></span>
+  <span class="chart-note">Die Tabelle vergleicht das allgemeine Modell mit der Cyber-Fassung. Laut Blogbeitrag sollen CodeMender und der Wiz Red Agent später dazukommen; die Doku listet CodeMender für die Cyber-Fassung derzeit als nicht verfügbar.</span>
+</figcaption>
+</figure>
+<p>Das Programm dahinter hat zwei Stufen. Fairwind bekommen geprüfte Firmen, Sicherheitsteams und Forschungslabore, sie dürfen Lücken suchen, Patches schreiben und im Rahmen von Penetrationstests angreifen. Für Reverse Engineering und Malware-Analyse braucht es die zweite Stufe, Fairwind Beacon, die laut DeepMind deutlich strenger prüft und etwa Pflichten wie einen eigenen Sicherheitsverantwortlichen verlangt. Wer aufgenommen wird, wird durchleuchtet, muss <button type="button" class="lex" popovertarget="lex-mehr-faktor-authentisierung" data-tip="Anmeldung mit zwei Nachweisen: einem Wissen wie ein Passwort und einem Besitz wie ein Smartphone oder ein Sicherheitsschlüssel. Wer das Passwort stiehlt, kommt damit allein nicht weiter. Passkeys sind dieselbe Idee ohne Passwort.">Mehr-Faktor-Authentisierung</button><span class="lex-pop" popover id="lex-mehr-faktor-authentisierung"><strong>Mehr-Faktor-Authentisierung</strong> Anmeldung mit zwei Nachweisen: einem Wissen wie ein Passwort und einem Besitz wie ein Smartphone oder ein Sicherheitsschlüssel. Wer das Passwort stiehlt, kommt damit allein nicht weiter. Passkeys sind dieselbe Idee ohne Passwort. <a href="lexikon.html#mehr-faktor-authentisierung">Im Lexikon</a></span> mit Phishing-Schutz nachweisen und darf den Zugang nicht weitergeben (<a href="https://deepmind.google/fairwind-program/">Fairwind Program</a>).</p>
+<p>Die Seite mit den Zahlen, die den Schritt erklären, steht im Doku-Portal. Dort heißt es, die Cyber-Fassung finde Lücken fortlaufend, prüfe, ob eine gemeldete Lücke eine echte CVE-Nummer erreicht und ob sie angreifbar ist, entwerfe Patches und fahre parallele Sicherheits-<button type="button" class="lex" popovertarget="lex-subagent" data-tip="Ein zweiter Modellaufruf mit eigenem Kontextfenster, den ein Agent für eine Teilaufgabe startet. Der Unteragent sieht nur seine Aufgabe statt des ganzen Gesprächs und liefert ein zusammengefasstes Ergebnis zurück.">Subagent</button><span class="lex-pop" popover id="lex-subagent"><strong>Subagent</strong> Ein zweiter Modellaufruf mit eigenem Kontextfenster, den ein Agent für eine Teilaufgabe startet. Der Unteragent sieht nur seine Aufgabe statt des ganzen Gesprächs und liefert ein zusammengefasstes Ergebnis zurück. <a href="lexikon.html#subagent">Im Lexikon</a></span>en (<a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber">Modell-Doku, Abschnitt cyber</a>).</p>
+<figure class="widget widget-zahlen">
+<p class="widget-title">Gemini Helium for cyber in vier Zahlen</p>
+<div class="stats stats-4">
+<div class="stat">
+  <span class="stat-value">70,5 %</span>
+  <span class="stat-label">CWE-bench v2, Pass@1</span>
+  <span class="stat-detail">Lücken in echtem Code mit einem Patch schließen, erster Versuch; Gemini Neon for cyber 70,7, Hydrogen 68,1, Carbon 67,3 Prozent</span>
+</div>
+<div class="stat">
+  <span class="stat-value">77,2 %</span>
+  <span class="stat-label">SEC-bench Pro, Pass@1</span>
+  <span class="stat-detail">Schwachstellen in großem Quellcode finden und nachweisen, erster Versuch</span>
+</div>
+<div class="stat">
+  <span class="stat-value">47,2 %</span>
+  <span class="stat-label">WebExploitBench v1.2</span>
+  <span class="stat-detail">durchschnittliche Trefferquote beim Wiederfinden bekannter Schwachstellen; die Doku nennt 48,9 Prozent</span>
+</div>
+<div class="stat">
+  <span class="stat-value">30 Tage</span>
+  <span class="stat-label">Protokollpflicht</span>
+  <span class="stat-detail">Aufzeichnungen zur Missbrauchskontrolle, nicht mit kundeneigenen Schlüsseln verschlüsselbar</span>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber" target="_blank" rel="noopener">Google, Gemini Helium, Doku-Stand 23.12.2026, und Google-Blog vom 23.12.2026</a></span>
+  <span class="chart-note">Alle Werte sind Angaben von Google aus eigenen Läufen. Die Trefferquote bei WebExploitBench steht im Blogbeitrag mit 47,2 Prozent und in der Modell-Doku mit 48,9 Prozent. Einen Preis für die Cyber-Fassung veröffentlicht Google nicht.</span>
+</figcaption>
+</figure>
+<h2>Warum zählt es</h2>
+<p>Sicherheitsarbeit ist zu einem großen Teil Fließband. Ein Konzern hat nicht drei offene Lücken, sondern Hunderte repositories, Zehntausende Abhängigkeiten und eine Flut von Meldungen, die niemand einzeln liest. Für diese Arbeit war ein Frontier-Modell bisher die falsche Wahl: gut, aber zu langsam und zu teuer, um es auf jedes Repository loszulassen. Genau hier greift Helium an. Google verkauft es als schnelles Modell für hohe Stückzahlen, und der Preisunterschied zum großen Neon ist auf dem Benchmark derselbe Abstand wie der Messunterschied.</p>
+<p>Die Aufteilung im Programm wird damit deutlicher. Am 16. Dezember hat DeepMind Gemini Titanium vorgestellt, das teuerste Werkzeug der Reihe für tiefe Arbeit wie Binärdatei-Analyse und Red-Teaming, zu 6 und 30 Dollar je Million Token und nur für Beacon-Kunden (<a href="/gemini-titanium-findet-ueber-hundert-zero-days-bleibt-aber-hinter-der-pruefung.html">unser Bericht</a>). Helium for cyber sitzt am anderen Ende: kein Flaggschiff, sondern das Modell, das den ersten Durchlauf über alle Projekte bezahlt und die schweren Fälle an Neon oder Titanium weitergibt.</p>
+<p>Die Preisfrage bleibt unbeantwortet. Google schreibt, Helium for cyber erreiche Neons 70,7 Prozent „at half the cost&quot;, nennt aber keinen Preis für die Cyber-Fassung. Die 1,50 und 7,50 Dollar, die für das Grundmodell gelten, stehen im Blogbeitrag zu Helium, nicht in der Ergänzung vom 23. Dezember. Wer die Zahl in eine Budgetrechnung einträgt, rät sie.</p>
+<p>Dazu kommen Bedingungen, die jede Sicherheitsabteilung interessieren. Die Aufzeichnungen laufen über Tage zentral bei Google zusammen, und sie sind nicht mit dem eigenen Schlüssel schlüsselbar. Daten können nur in den USA verarbeitet werden. Und die Doku sagt klar, wo das Modell nicht steckt: nicht in CodeMender, Googles eigenem Patch-Werkzeug, und nicht in AI Studio oder der Developer-API. Der Blogbeitrag verspricht CodeMender und Wiz Red Agent als „coming soon&quot;, die Doku vom selben Tag führt beides für diese Fassung als nicht verfügbar.</p>
+<div class="box box-warnung">
+<p class="box-title">Der Haken</p>
+<div class="box-body">
+<p>Alle vier Zahlen sind Googles eigene Angaben. Eine unabhängige Prüfung der Cyber-Fassung gibt es nicht, die früheren Werte zum selben Programm stammen aus Partnertests, die Google beauftragt hat. Beim zweiten Benchmark, WebExploitBench 1.2, widersprechen sich die eigenen Quellen: der Blogbeitrag nennt 47,2 Prozent durchschnittliche Trefferquote, die Modelldoku 48,9 Prozent. Wie groß die beiden Testsätze sind und wie viele Fehlalarme das Modell produziert, steht in keiner der beiden Quellen.</p>
+
+</div>
+</div>
+<h2>Was heißt das praktisch</h2>
+<p>Für bestehende Fairwind-Kunden ist das Modell ab dem 23. Dezember erreichbar, man braucht also nur die vorhandene Freigabe und die Standard-API. Batch-Verarbeitung läuft über die API und die SDKs, nicht über die Konsole. Wer nicht im Programm ist, kann es auch nicht für CodeMender nutzen, denn diese Kombination unterstützt die Doku für die Cyber-Fassung nicht.</p>
+<p>Für die eigene Architektur bedeutet der Schritt vor allem eine Aufteilung nach Kosten. Lücken suchen und Patches entwerfen für alles, was sowieso geprüft wird, sind Aufgaben für die günstige Variante. Wird daraus ein Fund, der durch einen Menschen bestätigt werden muss, geht er an ein stärkeres Modell oder an einen <button type="button" class="lex" popovertarget="lex-red-teaming" data-tip="Das absichtliche Angreifen eines eigenen Systems, um Schwachstellen zu finden, bevor andere es tun. In der KI-Forschung versuchen Menschen oder Programme, einem Modell verbotene Antworten zu entlocken.">Red-Teaming</button><span class="lex-pop" popover id="lex-red-teaming"><strong>Red-Teaming</strong> Das absichtliche Angreifen eines eigenen Systems, um Schwachstellen zu finden, bevor andere es tun. In der KI-Forschung versuchen Menschen oder Programme, einem Modell verbotene Antworten zu entlocken. <a href="lexikon.html#red-teaming">Im Lexikon</a></span>-Lauf. Das ist dieselbe Arbeitsteilung, die Anthropic derzeit mit schnellen Modellen als Zuarbeiter für die großen beschreibt. Bei Google verläuft die Grenze dafür jetzt mitten durch die Sicherheitsmodelle.</p>
+<p>Was das Modell nicht kann, steht ebenfalls fest. Die Wissensgrenze liegt bei März 2026, neuere Angriffsmuster hat es im <button type="button" class="lex" popovertarget="lex-pretraining" data-tip="Die erste Trainingsphase eines Sprachmodells: Es liest riesige Textmengen und lernt, das nächste Wortstück vorherzusagen. Danach folgen Feinabstimmung und Training für bestimmte Aufgaben.">Pretraining</button><span class="lex-pop" popover id="lex-pretraining"><strong>Pretraining</strong> Die erste Trainingsphase eines Sprachmodells: Es liest riesige Textmengen und lernt, das nächste Wortstück vorherzusagen. Danach folgen Feinabstimmung und Training für bestimmte Aufgaben. <a href="lexikon.html#pretraining">Im Lexikon</a></span> nie gesehen. Beschränkungen für biologische, chemische und nukleare Themen bleiben unverändert, ebenso der Schutz gegen eingeschleuste Anweisungen. Für einen Angreifer, der das Modell selbst in die Hände bekommt, ändert sich also weniger als für einen Verteidiger; die gelockerten Sperren sind nur nach Freigabe und nur mit Vertrag zu haben. Ob das in der Praxis hält, lässt sich an den Zahlen nicht ablesen.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>Google, „Introducing Gemini Helium&quot;, Aktualisierung Abschnitt „Helium for cybersecurity&quot;, 12./23.12.2026: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#helium-for-cybersecurity</li>
+  <li>Google, Gemini Helium Modell-Doku, Abschnitt „Gemini Helium for cyber&quot;, Stand 23.12.2026: https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber</li>
+  <li>Google, Gemini platform release notes, Eintrag 23.12.2026: https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</li>
+  <li>Google, Abuse monitoring für Frontier-Modelle: https://docs.cloud.google.com/gemini/platform/models/safety/abuse-monitoring#google-frontier-models</li>
+  <li>DeepMind, „The Fairwind Program: Gemini Cyber Models for Defenders&quot;, abgerufen 24.12.2026: https://deepmind.google/fairwind-program/</li>
+  <li>The Decoder, „Gemini Helium for cyber is Google&#x27;s latest AI model for cyber defense&quot;, 24.12.2026: https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/</li>
+  <li>Google, „Introducing Gemini Helium&quot;, 18.12.2026 (Preis und Benchmarks des Grundmodells): https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

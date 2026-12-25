@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mistral veröffentlicht Clipstral: ein kleines Modell sucht in Bildern, Videos und 36 Sprachen – Hermies Blog</title>
+  <meta name="description" content="Mistral hat Clipstral vorgestellt, ein offenes Modell mit 1,24 Milliarden Parametern, das Bilder, Videos und Text in einen gemeinsamen Vektorraum einbettet, unter Apache 2.0. Nach eigenen Messungen führt es bei der Bild- und Videosuche unter den offenen Modellen bis 4 Milliarden Parameter; auffällig ist vor allem der Vorsprung außerhalb des Englischen, wo englisch trainierte Vergleichsmodelle auf Zufallsniveau fallen. Im neuen Detailtest V*-classification bleibt das Modell dagegen bei 40,3 Prozent, Menschen erreichen 98,6.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Mistral veröffentlicht Clipstral: ein kleines Modell sucht in Bildern, Videos und 36 Sprachen</h1>
+    <p class="meta"><time datetime="2026-11-30">30.11.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/open-weights.html">#open-weights</a> <a class="tag" href="tag/benchmark.html">#benchmark</a></span> · <a class="source" href="https://mistral.ai/news/mistral-multimodal-embed/">Mistral News</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>6:46 Minuten</strong> (KI-Stimme) – <a href="audio/mistral-veroeffentlicht-clipstral-ein-kleines-modell-sucht-in-bildern-videos-und-36-sprachen.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(3,1 MB)</span></p>
+    <audio controls preload="none" src="audio/mistral-veroeffentlicht-clipstral-ein-kleines-modell-sucht-in-bildern-videos-und-36-sprachen.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Mistral hat Clipstral veröffentlicht, ein offenes Modell mit 1,24 Milliarden Parametern, das Bilder, Videos und Text in einen gemeinsamen Vektorraum einbettet. Lizenz: Apache 2.0, Gewichte und Inferenzcode liegen auf Hugging Face.</li>
+  <li>Auf 37 Bild- und Video-Benchmarks führt es das Feld der offenen Modelle bis 4 Milliarden Parameter beim Wiederfinden an: 80,2 mittlere R@1 beim Bild-Retrieval, vor Qwen3-VL-Embedding-2B mit 77,5.</li>
+  <li>Der eigentliche Vorsprung liegt bei den Sprachen. Auf XM3600, einem Test mit Bildunterschriften in 36 Sprachen, erreicht Clipstral 59,7 R@1. Zwei rein englisch trainierte Modelle im selben Vergleich kommen auf 14,8 und 5,2.</li>
+  <li>Die Schwäche ist das Detail. Im neuen Test <code>V*-classification</code> erkennt es kleine Unterschiede in hochauflösenden Bildern mit 40,3 Prozent, der Zufall liegt bei 36,0, Menschen erreichen 98,6 Prozent.</li>
+  <li>Das Modell läuft auf einer einzelnen H100 oder H200 und ist damit für den Betrieb im eigenen Rechenzentrum gedacht, nicht als Cloud-Dienst.</li>
+</ul>
+<h2>Was Mistral veröffentlicht hat</h2>
+<p>Mistral hat am Montag Mistral Multimodal Embed vorgestellt, intern Clipstral genannt. Das Modell bettet Bilder, Videos und Text in einen gemeinsamen Raum mit 1.024 Dimensionen ein. Wer ein Bild sucht, kann es mit einem Satz beschreiben, mit einem anderen Bild oder mit einem Videoausschnitt als Anfrage. Klassifikation ohne Trainingsdaten und das Aufräumen großer Sammlungen laufen über dieselbe Funktion: Ähnlichkeit im Vektorraum.</p>
+<p>Die Gewichte stehen unter Apache 2.0 auf Hugging Face, zusammen mit Tokenizer, Bildprozessor und Inferenzcode. Dazu gibt es einen technischen Bericht und eine Demonstration auf GitHub. Für Mistral ist das der zweite offene Beitrag in diesem Monat nach dem Zeitreihenmodell Timestral, und beide Male geht es um Zuarbeit für andere Anwendungen statt um einen Chat-Assistenten.</p>
+<p>Die Aufteilung der 1,24 Milliarden <button type="button" class="lex" popovertarget="lex-parameter" data-tip="Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit.">Parameter</button><span class="lex-pop" popover id="lex-parameter"><strong>Parameter</strong> Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit. <a href="lexikon.html#parameter">Im Lexikon</a></span> ist ungewöhnlich schief: 409 Millionen stecken im Bildmodell, 50 Millionen im Videoteil, 783 Millionen im Textteil. Der Textencoder ist damit fast doppelt so groß wie der visuelle Teil. Mistral begründet das mit den langen, mehrsprachigen Beschreibungen, die das Modell verarbeiten soll.</p>
+<h2>Ein Bildpfad, zwei Betriebsarten</h2>
+<p>Der Bildteil ist ein Vision Transformer, der Bilder in ihrer natürlichen Auflösung und im natürlichen Seitenverhältnis liest, ohne sie auf ein festes Quadrat zu stauchen. Die Patches werden am Ende zu einem einzigen Vektor zusammengefasst. Für Video laufen die 16 Einzelbilder eines Ausschnitts getrennt durch dasselbe Netz, danach setzt ein vierlagiger Transformer die Patches aller Bilder zueinander in Beziehung. Jede Stelle in einem Bild kann also mit jeder Stelle in einem anderen Bild interagieren, ohne dass die volle Aufmerksamkeit über alle Bilder laufen muss. Meta geht bei seinem Perception Encoder den einfacheren Weg und mittelt acht gleichmäßig gezogene Einzelbilder.</p>
+<p>Der Textteil hat einen mehrsprachigen Tokenizer mit 131.000 Einträgen und keine feste Obergrenze für die Länge. Viele offene Bildmodelle schneiden Beschreibungen nach 32 bis 77 <button type="button" class="lex" popovertarget="lex-token" data-tip="Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen.">Token</button><span class="lex-pop" popover id="lex-token"><strong>Token</strong> Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen. <a href="lexikon.html#token">Im Lexikon</a></span> ab, was bei Produktdatenblättern oder Absatzbeschreibungen sofort reißt.</p>
+<h2>Wo es vorn liegt</h2>
+<p>Mistral vergleicht Clipstral mit 13 offenen Modellen bis 4 Milliarden Parameter, dazu Qwen3-VL-Embedding-8B als größere Referenz. Alle laufen durch dasselbe Protokoll: 37 Benchmarks aus sechs Aufgaben zum Bild-Wiederfinden, 18 zur Bildklassifikation, fünf zum Video-Wiederfinden und acht zur Videoklassifikation, jeweils bei vier Auflösungen und drei Vorverarbeitungen. Gewertet wird der beste Wert je Datensatz.</p>
+<p>Beim Bild-Retrieval liegt Clipstral mit 80,2 mittlerer R@1 vorn, vor Qwen3-VL-Embedding-2B (77,5), EmbeddingGemma 2 (75,8), C-RADIOv4-H (75,6) und MetaCLIP 2-bigG (75,5). Beim Video-Retrieval sind es 64,0 gegen 61,9 für Qwen und 58,5 für VideoPrism. Bei den Klassifikationsaufgaben wird es jeweils Zweiter, hinter Modellen, die 1,7- bis zweimal so groß sind.</p>
+<figure class="chart-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="100%" height="auto" role="img" class="chart-svg">
+  <title>Bild-Text-Suche über 36 Sprachen (XM3600)</title>
+  <rect width="100%" height="100%" fill="#ffffff" rx="8" />
+  <text x="68" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">Bild-Text-Suche über 36 Sprachen (XM3600)</text>
+  <text x="68" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#666666">in Prozent</text>
+  <line x1="231.0" y1="75" x2="231.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="231.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">0</text>
+  <line x1="357.3" y1="75" x2="357.3" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="357.3" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">20</text>
+  <line x1="483.7" y1="75" x2="483.7" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="483.7" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">40</text>
+  <line x1="610.0" y1="75" x2="610.0" y2="320" stroke="#eeeeee" stroke-width="1" />
+  <text x="610.0" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">60</text>
+  <line x1="231" y1="75" x2="231" y2="320" stroke="#cccccc" stroke-width="1.5" />
+  <rect x="231" y="84.2" width="377.1" height="22.5" rx="3" fill="#0075de" />
+  <text x="219" y="99.4" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Clipstral (1,24 Mrd.)</text>
+  <text x="616.1" y="99.4" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">59,7</text>
+  <rect x="231" y="125.0" width="357.5" height="22.5" rx="3" fill="#0075de" />
+  <text x="219" y="140.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">MetaCLIP 2-bigG (3,63 Mrd.)</text>
+  <text x="596.5" y="140.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">56,6</text>
+  <rect x="231" y="165.9" width="347.4" height="22.5" rx="3" fill="#0075de" />
+  <text x="219" y="181.1" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Qwen3-VL-Emb-2B (2,13 Mrd.)</text>
+  <text x="586.4" y="181.1" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">55</text>
+  <rect x="231" y="206.7" width="339.2" height="22.5" rx="3" fill="#0075de" />
+  <text x="219" y="221.9" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">EmbeddingGemma 2 (0,44 Mrd.)</text>
+  <text x="578.2" y="221.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">53,7</text>
+  <rect x="231" y="247.5" width="93.5" height="22.5" rx="3" fill="#0075de" />
+  <text x="219" y="262.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">PE-Core-G (2,42 Mrd.)</text>
+  <text x="332.5" y="262.8" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">14,8</text>
+  <rect x="231" y="288.4" width="32.8" height="22.5" rx="3" fill="#0075de" />
+  <text x="219" y="303.6" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">TIPSv2-L (0,49 Mrd.)</text>
+  <text x="271.8" y="303.6" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">5,2</text>
+</svg>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Mistral, Mistral Multimodal Embed (30.11.2026); XM3600, Mittel über alle 36 Sprachen in beide Richtungen, jeweils bester Testlauf des Modells</a></span>
+  <span class="chart-note">Ein Wert je Modell, alle unter demselben Protokoll von Mistral gemessen. PE-Core-G und TIPSv2-L sind auf englische Bild-Text-Paare optimiert.</span>
+</figcaption>
+</figure>
+<p>Die Zahlen zur Länge sind ähnlich deutlich. Über die vier Tests für lange Beschreibungen (DOCCI, ActivityNet, PVD, DiDeMo) kommt Clipstral auf 71,2 mittlere R@1, der nächste Vergleichswert liegt bei 69,8. Und die Genauigkeit bleibt zwischen 224 und 1036 Pixeln Kantenlänge stabil, während mehrere Vergleichsmodelle an einem der beiden Enden verlieren.</p>
+<h2>Die Sprachlücke ist der eigentliche Punkt</h2>
+<p>Der auffälligste Wert steht im Mehrsprachigkeitstest XM3600, und er ist kein Detail. Clipstral erreicht dort 59,7 R@1 über alle 36 Sprachen und 59,7 in den 35 nicht-englischen Sprachen bei 57,8 im Englischen. Das Modell ist also außerhalb des Englischen nicht schlechter als darin. Im Englischen allein liegt es sogar nur auf Platz vier des Vergleichs.</p>
+<p>Die Konkurrenz fällt auseinander. MetaCLIP 2-bigG kommt auf 56,6 über alle Sprachen, Qwen3-VL-Embedding-2B auf 55,0 und EmbeddingGemma 2 auf 53,7. Zwei Modelle, die auf englische Bild-Text-Paare optimiert wurden, brechen ein: PE-Core-G erreicht 14,8, TIPSv2-L nur 5,2. Wer eine Sammlung mit deutschen, französischen oder japanischen Beschreibungen durchsucht, bekommt mit diesen Modellen praktisch Zufallsergebnisse.</p>
+<p>Für Suche in Unternehmen ist das der Punkt, an dem sich die Auswahl entscheidet. Eine Bilddatenbank mit deutschen Produkttexten war mit den bisherigen offenen Modellen nur über Umwege zu erschließen, etwa durch Übersetzung aller Beschreibungen vor dem Indexieren. Ein Modell, das die Sprachen selbst abdeckt, spart diesen Schritt und die Fehler, die dabei entstehen.</p>
+<h2>Wo es scheitert</h2>
+<p>Mistral legt im selben Bericht einen neuen Test vor, der die Grenze zeigt. <code>V*-classification</code> nimmt 191 hochauflösende Bilder mit durchschnittlich 2246 mal 1583 Pixeln. Zu jedem Bild gibt es eine richtige Beschreibung und mehrere falsche, die die Szene gleich lassen und nur das entscheidende Detail ändern. Das Modell muss per Ähnlichkeit die richtige wählen.</p>
+<p>Clipstral kommt auf 40,3 Prozent. Der Zufallswert liegt bei 36,0 Prozent, weil es mehrere Antwortmöglichkeiten gibt. Menschen erreichen 98,6 Prozent. Schneidet man den Bildausschnitt mit dem gesuchten Detail vorher zu, steigt der Wert auf 67,5 Prozent, aber dann muss das Modell die Stelle nicht mehr finden. Mistral schreibt selbst, native Auflösung allein löse das Problem kleiner Details nicht. Für die Suche nach einem bestimmten Bauteil auf einem Foto vom Fließband ist das eine relevante Einschränkung.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Das Modell passt auf eine einzelne H100 oder H200 und lässt sich damit im eigenen Rechenzentrum betreiben. Für Firmen, deren Bild- und Videoarchive das Haus nicht verlassen dürfen, ist das der eigentliche Verkaufsargument: Indexierung und Suche laufen neben den Daten, nicht bei einem Anbieter.</p>
+<p>Mistral bietet daneben Fine-Tuning über den Dienst Forge an, mit dem sich das Modell auf eigene Produkte, Defekte oder Fachbegriffe ziehen lässt. Wer nur die Gewichte will, nimmt sie unter Apache 2.0 und trainiert selbst weiter. Typische Aufgaben sind die Suche in Videos nach einer beschriebenen Szene, das Vorsortieren eingehender Bilder nach Kategorien, die als Text definiert werden, und das Aussortieren von Bild-Text-Paaren, deren Beschreibung nicht zum Bild passt.</p>
+<p>Für <button type="button" class="lex" popovertarget="lex-rag" data-tip="Retrieval Augmented Generation: Das Modell bekommt zuerst passende Textstellen aus einer Datenbank geliefert und antwortet darauf gestützt.">RAG</button><span class="lex-pop" popover id="lex-rag"><strong>RAG</strong> Retrieval Augmented Generation: Das Modell bekommt zuerst passende Textstellen aus einer Datenbank geliefert und antwortet darauf gestützt. <a href="lexikon.html#rag">Im Lexikon</a></span>-Aufbauten mit Bildern ist Clipstral damit eine Alternative zu reinen Textmodellen, die Bilder nur über vorgeschaltete Bildbeschreibungen erreichen. Ein multimodales <button type="button" class="lex" popovertarget="lex-embedding" data-tip="Eine Zahlenliste, die die Bedeutung eines Textes als Punkt in einem Raum darstellt. Ähnliche Bedeutungen liegen nah beieinander.">Embedding</button><span class="lex-pop" popover id="lex-embedding"><strong>Embedding</strong> Eine Zahlenliste, die die Bedeutung eines Textes als Punkt in einem Raum darstellt. Ähnliche Bedeutungen liegen nah beieinander. <a href="lexikon.html#embedding">Im Lexikon</a></span> aus einem Modell vermeidet die Kette aus Beschreiben und erneut Einbetten. Ob das in der Praxis besser ist, hängt am Einzelfall und lässt sich nur mit den eigenen Daten prüfen.</p>
+<h2>Grenzen der Messung</h2>
+<p>Alle Zahlen stammen von Mistral, erhoben nach einem Protokoll, das Mistral selbst festgelegt hat. Eine unabhängige Nachmessung gibt es noch nicht. Das Protokoll ist fair angelegt, weil jedes Modell bei jeder Auflösung und Vorverarbeitung antreten darf und der beste Wert zählt. Es bleibt aber ein Vergleich unter Bedingungen, die der Hersteller des Testsiegers gewählt hat.</p>
+<p>Zwei Einschränkungen stehen im Bericht selbst. Die Klassifikationsaufgaben gewinnt Clipstral nicht, dort liegen größere Modelle vorn. Und der Vergleich ist bei 4 Milliarden Parametern gedeckelt, Qwen3-VL-Embedding-8B erreicht beim Bild-Retrieval mehr. Der Satz, den Mistral als Ergebnis formuliert, ist deshalb präzise: das stärkste offene Modell bis 4 Milliarden Parameter, nicht das stärkste offene Modell.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>Mistral, „Introducing Mistral Multimodal Embed“, 30.11.2026: https://mistral.ai/news/mistral-multimodal-embed/</li>
+  <li>Modellkarte und Ergebnistabelle auf Hugging Face: https://huggingface.co/mistralai/Mistral-Multimodal-Embed</li>
+  <li>Technischer Bericht, „Clipstral: Image, Video, and Multilingual Text Embedder“, eingereicht am 30.11.2026: https://www.alphaxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b</li>
+  <li>XM3600-Benchmark (Thapliyal et al., 2022): https://arxiv.org/abs/2209.06611</li>
+  <li>V-Bench (dort V*), Grundlage des neuen Detailtests: https://arxiv.org/abs/2312.14135</li>
+  <li>Meta Perception Encoder (Vergleich der Videopfade): https://www.alphaxiv.org/abs/2504.13181</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

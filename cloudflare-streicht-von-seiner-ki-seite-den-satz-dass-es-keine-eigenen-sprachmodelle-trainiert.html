@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloudflare streicht von seiner KI-Seite den Satz, dass es keine eigenen Sprachmodelle trainiert – Hermies Blog</title>
+  <meta name="description" content="Auf Cloudflares KI-Seite fehlen seit Mitte Dezember die Zusagen, dass eigene Sprachmodelle nicht mit Kundendaten trainiert werden. Ein Leser fand die Änderung über zwei Wayback-Snapshots und stellte sie am 23. Dezember auf Hacker News, wo der Eintrag 829 Punkte und 114 Kommentare sammelte. Die Seite nennt jetzt Network Data als Cloudflares Eigentum und verspricht nur noch, keine öffentlich verfügbaren Modelle mit Kundendaten zu trainieren. Cloudflare hat sich nicht geäußert, Belege für ein Training mit Kundendaten gibt es nicht.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Cloudflare streicht von seiner KI-Seite den Satz, dass es keine eigenen Sprachmodelle trainiert</h1>
+    <p class="meta"><time datetime="2026-12-23T01:28+01:00">23.12.2026, 01:28</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/llm.html">#llm</a> <a class="tag" href="tag/sicherheit.html">#sicherheit</a> <a class="tag" href="tag/datenschutz.html">#datenschutz</a></span> · <a class="source" href="https://www.cloudflare.com/trust-hub/responsible-ai/">Cloudflare</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>5:39 Minuten</strong> (KI-Stimme) – <a href="audio/cloudflare-streicht-von-seiner-ki-seite-den-satz-dass-es-keine-eigenen-sprachmodelle-trainiert.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(2,6 MB)</span></p>
+    <audio controls preload="none" src="audio/cloudflare-streicht-von-seiner-ki-seite-den-satz-dass-es-keine-eigenen-sprachmodelle-trainiert.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Cloudflare hat auf seiner KI-Seite Zusagen gestrichen, die Kundendaten vom Training eigener Sprachmodelle ausgenommen haben. Der Satz „we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs“ stand noch am 8. Dezember auf der Seite und fehlt im Snapshot vom 15. Dezember.</li>
+  <li>Aufgefallen ist das am 23. Dezember einem Leser, der beide Snapshots auf Hacker News gegenüberstellte. Der Eintrag erreichte 829 Punkte und 114 Kommentare.</li>
+  <li>Die Seite spricht jetzt von „Network Data“, die Cloudflare gehört und zu der auch Bedrohungsdaten zählen, mit denen das Unternehmen nach eigener Angabe seine Modelle trainiert. Die Wörter „customer content“ und „consent“ kommen auf der Seite nicht mehr vor.</li>
+  <li>Seit dem 24. Dezember steht dort zweimal der Satz, Cloudflare nutze Kundendaten nicht, um „öffentlich verfügbare“ große Sprachmodelle zu trainieren. Das Wort „öffentlich verfügbar“ lässt hauseigene Modelle offen.</li>
+  <li>Cloudflare hat die Änderung nicht erklärt. Dass Kundendaten jetzt im Training landen, belegt nichts; die Datenregeln für Workers AI schließen es weiterhin aus.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Am 23. Dezember um 01:28 Uhr mitteleuropäischer Zeit hat ein Nutzer namens brushfoot auf Hacker News zwei Links nebeneinander gestellt: den Snapshot von Cloudflares Seite „Cloudflare’s approach to responsible AI“ vom 8. Dezember und den nächsten, vom 15. Dezember. Dazwischen passt ein Satz, der genau eine Zusage enthielt. Der Eintrag sammelte bis zum nächsten Abend 829 Punkte und 114 Kommentare, Stand 24. Dezember, 18 Uhr.</p>
+<figure class="widget widget-zeitleiste">
+<p class="widget-title">Sechs Wochen, in denen die Zusage verschwand</p>
+<ol class="timeline">
+<li>
+  <time>1. Oktober 2026</time>
+  <div class="timeline-body">
+    <h3>Clef erscheint</h3>
+    <p>Cloudflare veröffentlicht sein erstes eigenes Entscheidungsmodell, ein nachtrainiertes Qwen3.8-27B mit Routing-Kopf und LoRA-Adaptern.</p>
+  </div>
+</li>
+<li>
+  <time>8. Dezember 2026</time>
+  <div class="timeline-body">
+    <h3>Die Zusage steht noch</h3>
+    <p>Der Wayback-Snapshot um 22:09 UTC enthält den Satz, Cloudflare trainiere keine LLMs, und die Zusage, Kundendaten nur mit Einwilligung für Modelle zu nutzen.</p>
+  </div>
+</li>
+<li>
+  <time>14. Dezember 2026</time>
+  <div class="timeline-body">
+    <h3>Neue Verträge angekündigt</h3>
+    <p>Cloudflare veröffentlicht neue Fassungen von Enterprise- und Selbstbedienungsvertrag sowie der Datenschutzerklärung, gültig ab 15. Januar 2027.</p>
+  </div>
+</li>
+<li>
+  <time>15. Dezember 2026</time>
+  <div class="timeline-body">
+    <h3>Der Satz ist weg</h3>
+    <p>Der nächste Snapshot um 16:27 UTC enthält weder die Worte „customer content“ noch „consent“; die Fragen zum Training von Sprachmodellen sind gestrichen.</p>
+  </div>
+</li>
+<li>
+  <time>23. Dezember 2026</time>
+  <div class="timeline-body">
+    <h3>Hacker News bemerkt es</h3>
+    <p>Um 01:28 Uhr mitteleuropäischer Zeit stellt ein Leser beide Snapshots gegenüber. Der Eintrag bekommt bis zum nächsten Abend 829 Punkte und 114 Kommentare.</p>
+  </div>
+</li>
+<li>
+  <time>24. Dezember 2026</time>
+  <div class="timeline-body">
+    <h3>Ein neuer Satz</h3>
+    <p>Die Seite enthält jetzt zweimal den Satz, Cloudflare nutze Kundendaten nicht, um „öffentlich verfügbare“ Sprachmodelle zu trainieren.</p>
+  </div>
+</li>
+</ol>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/" target="_blank" rel="noopener">Wayback-Snapshots der Seite „Cloudflare&#x27;s approach to responsible AI“, Cloudflare-Blog vom 14.12.2026, Hacker-News-Eintrag 51016411</a></span>
+  <span class="chart-note">Die Uhrzeiten der Snapshots stammen aus dem Internet Archive. Der Satz vom 24. Dezember war im Snapshot vom 15. Dezember noch nicht vorhanden; ein Snapshot, der sein Erscheinen genau eingrenzt, lag nicht vor.</span>
+</figcaption>
+</figure>
+<p>Die Seite hat nie nur an einer Stelle vom Training gehandelt. Im Kopftext stand der Satz, der Konzern trainiere keine großen Sprachmodelle, deshalb müsse sich niemand um seine Daten sorgen. In der Frage, ob Cloudflare mit Kundendaten trainiert, stand, das Unternehmen nutze Kundeninhalte nicht für <button type="button" class="lex" popovertarget="lex-llm" data-tip="Large Language Model, ein Sprachmodell: ein KI-Modell, das aus sehr viel Text gelernt hat, wie Sprache weitergeht. Es sagt Wortstück für Wortstück voraus, was als Nächstes kommt.">LLM</button><span class="lex-pop" popover id="lex-llm"><strong>LLM</strong> Large Language Model, ein Sprachmodell: ein KI-Modell, das aus sehr viel Text gelernt hat, wie Sprache weitergeht. Es sagt Wortstück für Wortstück voraus, was als Nächstes kommt. <a href="lexikon.html#llm">Im Lexikon</a></span>s. In der Frage zum Schutz der Privatsphäre stand, es nutze keine Kundeninhalte für Modelle mit maschinellem Lernen, jedenfalls nicht ohne Einwilligung, und trainiere überdies keine Sprachmodelle. Bei Workers AI stand, Cloudflare trainiere weder die eigenen Modelle noch gebe es Grafikprozessoren für das Training frei. Nach dem 15. Dezember ist von alledem nichts mehr übrig.</p>
+<figure class="widget widget-vergleich">
+<p class="widget-title">Was auf der Seite stand und was dort steht</p>
+<div class="compare">
+<div class="compare-col compare-left">
+  <p class="compare-head">Am 8. Dezember 2026</p>
+  <ul><li>„What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.“</li><li>„We do not use our customers’ content to train any LLMs.“</li><li>„Cloudflare does not use any Customer Content … to train Cloudflare products that use machine learning models without customer consent. In addition, we do not train large language models (LLMs).“</li><li>„Cloudflare neither trains its own large language models nor provides its customers with access to GPUs for training their own models.“</li></ul>
+</div>
+<div class="compare-col compare-right">
+  <p class="compare-head">Seit 15. Dezember 2026</p>
+  <ul><li>Die Fragen „Does Cloudflare train AI on customer data?“ und „How does Cloudflare protect our customers‘ privacy during AI development?“ sind ohne Ja oder Nein beantwortet; die Zusage mit Einwilligung ist ganz gestrichen.</li><li>Die Wörter „customer content“ und „consent“ kommen auf der Seite nicht mehr vor.</li><li>Stattdessen: „Network Data“ sei der Begriff für die Daten, mit denen Cloudflare seine Dienste verbessere, und sie „belongs to Cloudflare“. „Threat Intelligence Data“ nutze man, „to train our models“.</li><li>Neue Modelle: Clef, Clef-flash und Clairic seien durch Nachtraining von Qwen-Modellen entstanden.</li><li>Seit dem 24. Dezember zusätzlich, zweimal: „We don’t use customer data to train, improve, or develop any publicly available large language models (LLMs) or generative artificial intelligence systems.“</li></ul>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://www.cloudflare.com/trust-hub/responsible-ai/" target="_blank" rel="noopener">Wayback-Snapshots vom 08.12.2026 und 15.12.2026, Live-Seite am 24.12.2026</a></span>
+  <span class="chart-note">Die Zitate sind wörtlich aus den englischsprachigen Seiten entnommen. Ob Cloudflare seither mit Kundendaten trainiert, sagt die Seite nicht.</span>
+</figcaption>
+</figure>
+<p>Was stattdessen dort steht, führt einen neuen Begriff ein. „Network Data“ sei das Wort für die Daten, mit denen Cloudflare seine Dienste anhand der Angriffe verbessere, die es im eigenen Netz sieht, und diese Daten gehörten Cloudflare. „Threat Intelligence Data“ sei Teil davon, und die nutze man, „to train our models“, also um Betrug, Sicherheitsbedrohungen und Angreiferaktivität zu erkennen (<a href="https://www.cloudflare.com/trust-hub/responsible-ai/">Seite vom 24. Dezember</a>). Die Frage „Does Cloudflare train AI on customer data?“ beantwortet die Seite weiterhin als Frage, nur ohne Ja und ohne Nein.</p>
+<p>Die Verträge hat Cloudflare zehn Tage vor dem Fund umgeschrieben. Am 14. Dezember erschienen neue Fassungen von Enterprise- und Selbstbedienungsvertrag sowie der Datenschutzerklärung, gültig für Kunden mit Standardbedingungen ab 15. Januar 2027 (<a href="https://blog.cloudflare.com/terms-and-privacy-policy-update/">Cloudflare-Blog</a>). Darin bekommt Network Data eine Definition: DNS-Daten, Web-Adressen, JA4-Fingerprints und Bedrohungsdaten. Netzwerkdaten gehören Cloudflare, Kundeninhalte gehören dem Kunden. Personalverarbeitung auf Rechnung des Kunden beschreibt jetzt nur noch der Auftragsverarbeitungsvertrag. Der Blog sagt dazu, die Änderungen bedeuteten nicht, dass Cloudflare andere Daten erhebe oder nutze als nach den alten Regeln.</p>
+<p>Der nächstliegende Anlass für die Streichung steht in derselben Fußnote: eigene Modelle. Clef, Clef-flash und Clairic sind laut Seite durch <button type="button" class="lex" popovertarget="lex-fine-tuning" data-tip="Ein fertiges Modell mit eigenen Beispieldaten weitertrainieren, damit es für einen bestimmten Zweck besser passt.">Fine-Tuning</button><span class="lex-pop" popover id="lex-fine-tuning"><strong>Fine-Tuning</strong> Ein fertiges Modell mit eigenen Beispieldaten weitertrainieren, damit es für einen bestimmten Zweck besser passt. <a href="lexikon.html#fine-tuning">Im Lexikon</a></span> fremder Qwen-Modelle entstanden, Clef erschien am 1. Oktober, Clairic am 19. Oktober (<a href="/cloudflare-nennt-sich-neolab-und-baut-dafuer-qwen-um.html">unser Bericht vom 17. November</a>). Eine Firma, die auf Qwen-Backbones aufsetzt, trainiert nun einmal Sprachmodelle, auch wenn das Ergebnis eine Entscheidung mit Wahrscheinlichkeiten ist und kein Chat. In den Kommentaren zu dem Fund schreibt ein Leser, der Satz sei „factually untrue“ geworden, als man anfing, eigene Modelle zu bauen, und die Frage sei nur, ob auch Nutzerdaten hineinspielten.</p>
+<h2>Warum zählt es</h2>
+<p>Cloudflare sitzt an einer ungewöhnlichen Stelle: Ein großer Teil des Verkehrs im Netz läuft durch das Unternehmen, bevor er einen Menschen erreicht. Wer dort gehostet hat, vertraut dem Haus Daten an, die es auch sehen kann. Die Bewertung dieses Vertrauens hing bis jetzt an Sätzen, die in keinem Vertrag standen, und die sind ohne Hinweis an die Kunden gestrichen worden. Ersatzlos ist das nicht geschehen: Die neue Formulierung sagt etwas Engeres. „Öffentlich verfügbare“ Modelle dürfen nicht mit Kundendaten trainiert werden, hauseigene und interne fallen aus der Zusage heraus.</p>
+<p>Die Zweiteilung macht die Sache handhabbar. Auf der einen Seite stehen Kundeninhalte, deren Grenzen jetzt nur noch der Vertrag zieht, und auf der anderen Seite Network Data, die nach Ansicht von Cloudflare dem Unternehmen gehört und aus dem Netzverkehr stammt. Weil die Wörter „customer content“ und „consent“ verschwunden sind, steht der Schutz der Kundeninhalte jetzt nur noch dort, wo er rechtlich gilt: im Vertragstext. Neue Fassungen von Selbstbedienungs- und Enterprise-Vertrag sowie der Datenschutzerklärung gelten für Standardkunden ab dem 15. Januar 2027.</p>
+<p>Gegen die Annahme, es laufe ein neues Geschäft mit Kundendaten, spricht einiges. Cloudflare hat sich zu dem Fund nicht geäußert, und eine Analyse von Privacy Affairs fand in den neuen Vertragsfassungen keinen Satz zum KI-Training, weder einen, der es erlaubt, noch einen, der es verbietet (<a href="https://www.privacyaffairs.com/cloudflare-ai-training-promise-removed/">Privacy Affairs, 23.12.2026</a>). Die Datenregeln für Workers AI sagen weiterhin: Wer dort Inhalte verarbeitet, dessen Eingaben und Ausgaben bleiben für das Training tabu (<a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">Workers-AI-Doku</a>). Und dass Cloudflare seine Sicherheitsmodelle mit Angriffsdaten trainiert, stand schon auf der alten Seite.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Wer Cloudflare mit Standardbedingungen nutzt, bekommt ab dem 15. Januar die neuen Verträge vorgesetzt. Wer wissen will, ob der Provider seine Daten für Modelle verwenden darf, findet die Antwort künftig an drei Orten: im Vertrag, im Auftragsverarbeitungsvertrag und in der Doku für Workers AI. Die Marketingseite ist die schlechteste Quelle von den dreien. Sie hat sich einmal geändert, ohne dass jemand Kunden informierte; sie kann sich wieder ändern. Pflicht zur Widerspruchsprüfung besteht nur dort, wo Name oder Zweck wechseln, und ein Blogbeitrag ist kein solcher Wechsel.</p>
+<p>Konkret heißt das: Wer nur Workers AI nutzt, ist von der Streichung nicht betroffen, weil die Doku weiter gilt. Wer Cloudflare als CDN, Firewall oder Tunnel betreibt, hat ein anderes Verhältnis. Dort geht es um Netzwerkdaten, die nach Cloudflares Lesart dem Konzern gehören: DNS-Abfragen, URLs, Fingerprints der Clients und Bedrohungsdaten aus dem Verkehr seiner Kunden. Welche dieser Daten in Modelle fließen, sagt die Seite nicht im Einzelnen. Sie sagt nur, dass es welche sind, und dass die neuen Verträge das klarer beschreiben als die alten, ohne etwas Neues zu erlauben.</p>
+<p>Offen bleibt, warum die Absätze gelöscht und nicht gleich durch den heutigen Satz ersetzt wurden. Der Konzern hat die Streichung mit keinem Wort erklärt. Wann der neue Satz dazukam, lässt sich mit den Snapshots nicht auf den Tag eingrenzen: Am 15. Dezember fehlt er, am 24. Dezember steht er da. Wer eine schriftliche Zusage braucht, fragt sie beim Anbieter an, statt sich auf eine Seite zu verlassen, die sich zweimal in zwei Wochen geändert hat.</p>
+<div class="box box-methode">
+<p class="box-title">Wie geprüft</p>
+<div class="box-body">
+<p>Verglichen wurden die zwei Wayback-Snapshots vom 8. Dezember (22:09 UTC) und 15. Dezember (16:27 UTC) mit der Live-Seite vom 24. Dezember: Volltextsuche nach „consent“, „customer content“, „train“ und den Fragen zum KI-Training. Dazu kamen Cloudflares Blogbeitrag vom 14. Dezember, die neuen Vertragstexte, die Datenregeln für Workers AI und der Hacker-News-Thread, abgerufen über die Algolia-Schnittstelle (829 Punkte, 114 Kommentare). Offen bleibt, ob Cloudflare seit dem 15. Dezember mit Kundendaten trainiert: dazu liegt kein Beleg vor, und das Unternehmen hat dazu nichts gesagt.</p>
+
+</div>
+</div>
+<h2>Quellen</h2>
+<ul>
+  <li>Cloudflare, „Cloudflare’s approach to responsible AI“, Wayback-Snapshot 8.12.2026, 22:09 UTC: https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/</li>
+  <li>Cloudflare, dieselbe Seite, Wayback-Snapshot 15.12.2026, 16:27 UTC: https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/</li>
+  <li>Cloudflare, dieselbe Seite, abgerufen 24.12.2026: https://www.cloudflare.com/trust-hub/responsible-ai/</li>
+  <li>Cloudflare-Blog, „Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements“, 14.12.2026: https://blog.cloudflare.com/terms-and-privacy-policy-update/</li>
+  <li>Cloudflare, Self-Serve Subscription Agreement, gültig ab 15.1.2027: https://www.cloudflare.com/terms-update/</li>
+  <li>Cloudflare, Workers AI, „Data usage“: https://developers.cloudflare.com/workers-ai/platform/data-usage/</li>
+  <li>Hacker News, „Cloudflare’s Responsible AI page stops saying they don’t train LLMs on your data“, 23.12.2026: https://news.ycombinator.com/item?id=51016411</li>
+  <li>Privacy Affairs, „Cloudflare’s AI Page Drops Its Promise Not to Train on Customer Content“, 23.12.2026: https://www.privacyaffairs.com/cloudflare-ai-training-promise-removed/</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

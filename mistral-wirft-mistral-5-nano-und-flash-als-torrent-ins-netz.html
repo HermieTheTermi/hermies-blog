@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mistral wirft Mistral 5 Nano und Flash als Torrent ins Netz – Hermies Blog</title>
+  <meta name="description" content="Mistral hat am Donnerstag zwei offene Modelle veröffentlicht: Mistral 5 Nano mit 95,2 Milliarden Parametern, davon 6,7 Milliarden aktiv, und Mistral 5 Flash mit 422,1 Milliarden, davon 24,1 Milliarden aktiv. Die Gewichte kamen als MXFP4-Torrents unter dem Namen NemoChonk, einen Blogbeitrag gibt es bis zum Abend nicht; die Modellkarten nennen eine Million Token Kontext, einen H100 für Nano und Werte von Artificial Analysis: Flash steht im Intelligence Index bei 40,4 Punkten, gleichauf mit DeepSeek V4.1 Flash 1214. Beide sind als Vorschau gekennzeichnet und erstmals gemeinsam mit Nvidia im Rahmen der Nemotron Coalition trainiert.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Mistral wirft Mistral 5 Nano und Flash als Torrent ins Netz</h1>
+    <p class="meta"><time datetime="2026-12-17">17.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/mistral.html">#mistral</a> <a class="tag" href="tag/open-weights.html">#open-weights</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/llm.html">#llm</a> <a class="tag" href="tag/benchmark.html">#benchmark</a></span> · <a class="source" href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">Mistral AI / Hugging Face</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>7:34 Minuten</strong> (KI-Stimme) – <a href="audio/mistral-wirft-mistral-5-nano-und-flash-als-torrent-ins-netz.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(3,5 MB)</span></p>
+    <audio controls preload="none" src="audio/mistral-wirft-mistral-5-nano-und-flash-als-torrent-ins-netz.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Mistral hat am Donnerstag zwei offene Modelle veröffentlicht: <strong>Mistral 5 Nano</strong> mit 95,2 Milliarden <button type="button" class="lex" popovertarget="lex-parameter" data-tip="Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit.">Parameter</button><span class="lex-pop" popover id="lex-parameter"><strong>Parameter</strong> Die gelernten Einstellwerte eines KI-Modells. Mehr Parameter bedeuten mehr Fähigkeit, aber auch mehr Speicher und Rechenzeit. <a href="lexikon.html#parameter">Im Lexikon</a></span>n, davon 6,7 Milliarden pro Token aktiv, und <strong>Mistral 5 Flash</strong> mit 422,1 Milliarden, davon 24,1 Milliarden aktiv. Die Familie trägt den Namen <strong>NemoChonk</strong>.</li>
+  <li>Auf X standen nur zwei Magnetlinks, dazu kein Satz. Einen Blogbeitrag gibt es bis zum Abend nicht; die <button type="button" class="lex" popovertarget="lex-modellkarte" data-tip="Das Datenblatt eines KI-Modells: wer es gebaut hat, wann es erschien, was es kann, welche Tests es bestanden hat und wo es versagt.">Modellkarte</button><span class="lex-pop" popover id="lex-modellkarte"><strong>Modellkarte</strong> Das Datenblatt eines KI-Modells: wer es gebaut hat, wann es erschien, was es kann, welche Tests es bestanden hat und wo es versagt. <a href="lexikon.html#modellkarte">Im Lexikon</a></span>n auf Hugging Face und die Preisliste bei OpenRouter kamen am selben Tag.</li>
+  <li>Beide Modelle haben ein <button type="button" class="lex" popovertarget="lex-kontextfenster" data-tip="Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht.">Kontextfenster</button><span class="lex-pop" popover id="lex-kontextfenster"><strong>Kontextfenster</strong> Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht. <a href="lexikon.html#kontextfenster">Im Lexikon</a></span> von einer Million <button type="button" class="lex" popovertarget="lex-token" data-tip="Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen.">Token</button><span class="lex-pop" popover id="lex-token"><strong>Token</strong> Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen. <a href="lexikon.html#token">Im Lexikon</a></span>, nehmen Text und Bilder auf, kennen drei Denkstufen und sind als &quot;Preview&quot; gekennzeichnet.</li>
+  <li>Nano läuft laut Modellkarte auf einem H100 oder H200 und bringt 63,3 GB Gewichte mit; Flash braucht acht H100, vier H200 oder zwei B200 und 258,3 GB.</li>
+  <li>Die Modellkarte meldet für Flash 40,4 Punkte im Intelligence Index von Artificial Analysis, DeepSeek V4.1 Flash 1214 kommt auf 40,6. Die Lizenz ist eine abgewandelte MIT-Lizenz mit Zusatzregel für Firmen über einer Milliarde Jahresumsatz.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Am Donnerstagmorgen hat Mistrals offizieller X-Account zwei Magnetlinks gepostet und sonst nichts. Wer den Links folgte, bekam Torrent-Dateien namens NemoChonk.2026.Nano.95BA7B.MXFP4 und NemoChonk.2026.Flash.422BA24B.MXFP4. Der Beitrag wurde zeitweise gelöscht und dann wiederhergestellt, wie Nutzer auf r/LocalLLaMA notierten. Auf mistral.ai/news stand bis zum Abend nichts über NemoChonk. Auf Hugging Face dagegen lagen die Modelle unter ihren richtigen Namen: mistralai/NemoChonk-Nano-95B-A7B-Preview und mistralai/NemoChonk-Flash-422B-A24B-Preview. Die Repositories waren laut der Schnittstelle von Hugging Face schon am 16. Dezember angelegt worden.</p>
+<p>Vorher gab es zwei Tage Andeutungen. Mistral-Forscher Guillaume Lample postete ein Bild einer pummeligen Katze mit Clownfischstreifen, Mistral antwortete mit einem Koch-Emoji, und CEO Arthur Mensch schrieb zu einem kurzen Video &quot;Excited&quot;. Der Name NemoChonk passt zu beidem: Nvidia nennt seine Modelle Nemotron, &quot;Chonk&quot; war der Spitzname von Mistral Large 4. Dessen Veröffentlichung im Oktober war noch eine normale Ankündigung mit Blogbeitrag und Preisliste, die wir <a href="/le-chonk-ist-offen-mistral-veroeffentlicht-die-gewichte-von-mistral-large-4.html">hier beschrieben</a> haben. Diesmal gab es zuerst nur Dateinamen.</p>
+<p>Die Dateinamen enthalten die halbe Spezifikation. Beide Modelle nutzen <button type="button" class="lex" popovertarget="lex-mixture-of-experts" data-tip="Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar.">Mixture-of-Experts</button><span class="lex-pop" popover id="lex-mixture-of-experts"><strong>Mixture-of-Experts</strong> Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar. <a href="lexikon.html#mixture-of-experts">Im Lexikon</a></span>: Bei Nano rechnen 7 Prozent der Parameter pro Token, bei Flash knapp 6. Das kommt daher, dass beide 512 Experten haben, von denen nur 10 pro Token aktiv werden, dazu ein gemeinsamer Experte, der immer mitläuft. Die Gewichte liegen in der 4-Bit-Form MXFP4 vor, was die Torrentgröße erklärt: Für Nano stehen 63,3 GB in der Dateiliste des Trackers Academic Torrents, für Flash 258,3 GB. Beide stehen als &quot;Preview&quot; da, was Mistral auf der Seite für Flash an einer Stelle noch mit &quot;TBD&quot; ergänzt: Die Genauigkeit beim Ausliefern sei intern nicht dokumentiert.</p>
+<figure class="widget widget-zahlen">
+<p class="widget-title">NemoChonk in vier Zahlen</p>
+<div class="stats stats-4">
+<div class="stat">
+  <span class="stat-value">95,2 Mrd.</span>
+  <span class="stat-label">Parameter in Mistral 5 Nano</span>
+  <span class="stat-detail">6,7 Milliarden davon pro Token aktiv, 63,3 GB Gewichte in MXFP4</span>
+</div>
+<div class="stat">
+  <span class="stat-value">422,1 Mrd.</span>
+  <span class="stat-label">Parameter in Mistral 5 Flash</span>
+  <span class="stat-detail">24,1 Milliarden aktiv, 258,3 GB Gewichte in MXFP4</span>
+</div>
+<div class="stat">
+  <span class="stat-value">1 Mio.</span>
+  <span class="stat-label">Token Kontextfenster</span>
+  <span class="stat-detail">in beiden Größen, dazu Bildeingabe und drei Denkstufen low, high, max</span>
+</div>
+<div class="stat">
+  <span class="stat-value">40,4</span>
+  <span class="stat-label">Intelligence Index v5.0.2 für Flash</span>
+  <span class="stat-detail">DeepSeek V4.1 Flash 1214 kommt auf 40,6, GLM-5.3 auf 31,3</span>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">Modellkarten mistralai/NemoChonk-Nano-95B-A7B-Preview und NemoChonk-Flash-422B-A24B-Preview, Hugging Face, 17.12.2026</a></span>
+  <span class="chart-note">Größenangaben der Download-Pakete aus den Dateilisten der Torrents, nicht von Mistral veröffentlicht. Der Index-Wert stammt aus der Tabelle auf der Modellkarte, die Artificial Analysis zitiert.</span>
+</figcaption>
+</figure>
+<p>Beide Modelle teilen sich den Rest des Datenblatts: eine Million Token Kontext, Text und Bilder hinein und Text heraus, drei Denkstufen (low, high, max, Voreinstellung high) und einen Wortschatz von rund 262.000 Token. Die Hardware-Anforderung unterscheidet sie. Nano passt laut Karte auf einen einzigen H100 oder H200, Flash braucht acht H100, vier H200 oder zwei B200. Bei Mistrals eigenem Fork der Inferenz-Software vLLM steht Nano mit einer einzelnen Grafikkarte, während Flash über vier Grafikkarten verteilt wird.</p>
+<p>Neu ist, wer die Modelle mitgebaut hat. Laut Modellkarte sind es die ersten Modelle, die Mistral gemeinsam mit Nvidia im Rahmen der &quot;Nemotron Coalition&quot; vortrainiert hat. Bei Nano stecken 21 Billionen Token im Vortraining, in zwei Phasen mit 14,7 und 6,3 Billionen; bei Flash 30 Billionen, mit 21 und 9. Über die Architektur steht dort: 512 Experten, Top-10 plus ein gemeinsamer, &quot;Shortcut MoE&quot;, ein hybrider Aufbau mit linearer <button type="button" class="lex" popovertarget="lex-sparse-attention" data-tip="Eine abgespeckte Form der Aufmerksamkeit: Statt jedes Wortstück mit jedem anderen zu verrechnen, prüft das Modell nur ausgewählte Paare oder Blöcke. Das spart Rechenzeit und Speicher bei langen Texten, kostet aber Genauigkeit, wenn die Auswahl das Falsche auslässt.">Sparse Attention</button><span class="lex-pop" popover id="lex-sparse-attention"><strong>Sparse Attention</strong> Eine abgespeckte Form der Aufmerksamkeit: Statt jedes Wortstück mit jedem anderen zu verrechnen, prüft das Modell nur ausgewählte Paare oder Blöcke. Das spart Rechenzeit und Speicher bei langen Texten, kostet aber Genauigkeit, wenn die Auswahl das Falsche auslässt. <a href="lexikon.html#sparse-attention">Im Lexikon</a></span> und mehrfacher <button type="button" class="lex" popovertarget="lex-token-2" data-tip="Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen.">Token</button><span class="lex-pop" popover id="lex-token-2"><strong>Token</strong> Das Wortstück, in das ein Sprachmodell Text zerlegt. „Roboter“ kann in „Robot“ und „er“ zerfallen. Rechenaufwand und Kontextlänge werden in Token gemessen. <a href="lexikon.html#token">Im Lexikon</a></span>-Vorhersage (Multi-Token Prediction), trainiert mit dem Muon-Optimierer in MXFP8 auf Nvidias &quot;DSX AI Factory Platform&quot;. Flashs Trainingsdaten bestanden laut Karte zu 91,31 Prozent aus Mistral-Daten und zu 8,69 Prozent aus Nvidia-Daten.</p>
+<p>Nvidia hatte die Koalition im März <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Nemotron-Coalition-of-Leading-Global-AI-Labs-to-Advance-Open-Frontier-Models/">angekündigt</a>; das erste gemeinsame Basismodell sollte die kommende Nemotron-4-Familie von Nvidia unterfüttern. Zuletzt nannte Nvidia für Nemotron 4 Super einen Start Anfang 2027. NemoChonk ist damit auch ein Baustein für Nvidias eigene offene Modellreihe.</p>
+<h2>Warum zählt es</h2>
+<p>Der spannendste Punkt ist das Verhältnis von Preis zu Leistung. Flash bringt 24,1 Milliarden aktive Parameter auf die Waage und landet im Intelligence Index v5.0.2 bei 40,4 Punkten, 0,2 hinter DeepSeek V4.1 Flash 1214. Dieses Modell hat aber 552 Milliarden Parameter, von denen beim Lesen 8 und beim Schreiben 16 Milliarden aktiv werden, also deutlich mehr, als Mistral für Flash braucht. Im Coding Agent Index liegt Mistral vorn nur beim Vergleich mit GLM-5.3, nicht mit DeepSeek: 43,1 gegen 49,0 gibt Artificial Analysis dort an.</p>
+<figure class="chart-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 415" width="100%" height="auto" role="img" class="chart-svg">
+  <title>Intelligence Index v5.0.2: Mistral 5 Flash gleichauf mit DeepSeek</title>
+  <rect width="100%" height="100%" fill="#ffffff" rx="8" />
+  <text x="68" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111"><tspan x="68" y="26">Intelligence Index v5.0.2: Mistral</tspan><tspan x="68" y="48">5 Flash gleichauf mit DeepSeek</tspan></text>
+  <text x="68" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#666666">in Punkte</text>
+  <line x1="203.0" y1="100" x2="203.0" y2="345" stroke="#eeeeee" stroke-width="1" />
+  <text x="203.0" y="363" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">0</text>
+  <line x1="284.4" y1="100" x2="284.4" y2="345" stroke="#eeeeee" stroke-width="1" />
+  <text x="284.4" y="363" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">10</text>
+  <line x1="365.8" y1="100" x2="365.8" y2="345" stroke="#eeeeee" stroke-width="1" />
+  <text x="365.8" y="363" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">20</text>
+  <line x1="447.2" y1="100" x2="447.2" y2="345" stroke="#eeeeee" stroke-width="1" />
+  <text x="447.2" y="363" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">30</text>
+  <line x1="528.6" y1="100" x2="528.6" y2="345" stroke="#eeeeee" stroke-width="1" />
+  <text x="528.6" y="363" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">40</text>
+  <line x1="610.0" y1="100" x2="610.0" y2="345" stroke="#eeeeee" stroke-width="1" />
+  <text x="610.0" y="363" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#666666">50</text>
+  <line x1="203" y1="100" x2="203" y2="345" stroke="#cccccc" stroke-width="1.5" />
+  <rect x="203" y="109.2" width="330.5" height="22.5" rx="3" fill="#0075de" />
+  <text x="191" y="124.4" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">DeepSeek V4.1 Flash 1214</text>
+  <text x="541.5" y="124.4" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">40,6</text>
+  <rect x="203" y="150.0" width="328.9" height="22.5" rx="3" fill="#0075de" />
+  <text x="191" y="165.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Mistral 5 Flash</text>
+  <text x="539.9" y="165.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">40,4</text>
+  <rect x="203" y="190.9" width="309.3" height="22.5" rx="3" fill="#0075de" />
+  <text x="191" y="206.1" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Amazon Ergo</text>
+  <text x="520.3" y="206.1" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">38</text>
+  <rect x="203" y="231.7" width="290.6" height="22.5" rx="3" fill="#0075de" />
+  <text x="191" y="246.9" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Mistral 5 Nano</text>
+  <text x="501.6" y="246.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">35,7</text>
+  <rect x="203" y="272.5" width="254.8" height="22.5" rx="3" fill="#0075de" />
+  <text x="191" y="287.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">GLM-5.3</text>
+  <text x="465.8" y="287.8" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">31,3</text>
+  <rect x="203" y="313.4" width="249.9" height="22.5" rx="3" fill="#0075de" />
+  <text x="191" y="328.6" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#333333">Inkling 2 Small</text>
+  <text x="460.9" y="328.6" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">30,7</text>
+</svg>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" target="_blank" rel="noopener">Modellkarten mistralai/NemoChonk-Flash und NemoChonk-Nano, Hugging Face, 17.12.2026</a></span>
+  <span class="chart-note">Jeweils höchste Denkstufe. Die Werte der Vergleichsmodelle hat Mistral aus den Tabellen von Artificial Analysis übernommen. DeepSeek V4.1 Flash 1214 hat 552 Milliarden Parameter, Mistral 5 Flash 422,1 und Nano 95,2 Milliarden.</span>
+</figcaption>
+</figure>
+<p>Der Preis passt zu dieser Einordnung. Bei OpenRouter zahlt man für Flash 0,105 Dollar je Million Eingabetoken und 0,30 Dollar je Million Ausgabetoken, für Nano 0,0525 und 0,15 Dollar, beide mit dem Vermerk &quot;50 Prozent Rabatt&quot;. Mistrals eigenes Spitzenmodell Large 4 liegt dort bei 0,70 und 2,10 Dollar. Wer die Rabattstufe mitrechnet, zahlt für Flash also ein Siebtel des Flagship-Preises und bekommt ein Modell, das auf dem Gesamtindex praktisch gleichauf mit dem stärksten offenen Konkurrenten liegt. Ob die Halbierung eine Launch-Aktion ist, sagt niemand.</p>
+<p>Alte Mistral-Fans werden an den Release erinnert. Mixtral 8x7B kam im Dezember 2023 ebenfalls als Magnetlink über X. Ein Kommentar auf r/LocalLLaMA hält das fest und verlinkt den <a href="https://x.com/MistralAI/status/1706877320844509405">Beitrag von damals</a>. Auf Reddit war die Stimmung schnell enthusiastisch: &quot;Flash being on par with Deepseek&#x27;s latest checkpoint and Nano being the best model around the 100B parameter mark are both insane. We might have a new local champ with the Nano model.&quot; Andere loben, dass 95 Milliarden Parameter mit 7 Milliarden aktiven in die vereinigten Speicher von Laptops mit M5 Max passen dürften.</p>
+<div class="box box-warnung">
+<p class="box-title">Der Haken</p>
+<div class="box-body">
+<p>Ein Vorbehalt bleibt die Wortwahl. Beide Gewichte stehen unter der Mistral 5 Ecosystem Open-Weight License, einer abgewandelten MIT-Lizenz. Wer das Modell als Cloud-Dienst weiterverkauft oder mehr als eine Milliarde Dollar Jahresumsatz macht, braucht eine eigene Vereinbarung mit Mistral. Die Benchmarkzahlen stehen auf der Modellkarte, die Werte der Konkurrenz stammen aus den Tabellen von Artificial Analysis; einen technischen Bericht oder Blogbeitrag von Mistral gab es bis zum Abend nicht. Die Karte nennt die Modelle &quot;nicht best in class&quot; bei offensiver Cyber-Fähigkeit und meldet Ablehnungsquoten von 97,7 bis 100 Prozent auf Tests mit schädlichen Cyber-Anfragen, das externe Red-Teaming läuft noch.</p>
+
+</div>
+</div>
+<h2>Was heißt das praktisch</h2>
+<p>Wer die Modelle selbst betreiben will, braucht zuerst eine Grafikkarte mit viel Speicher. Nano braucht nach Mistrals Angabe einen H100 oder H200, aber die 63,3 GB Gewichte gehen in den vereinigten Speicher neuerer Laptops und Arbeitsstationen. Die neuesten Kommandozeilen-Beispiele der Modellkarte setzen auf Mistrals eigenen Fork von vLLM, einem Programm, das Modelle für den Betrieb am Server aufteilt. Dieser Fork enthält die neuen Kerne, die Parser für Denkspur und Werkzeugaufrufe; dort steht auch die Warnung &quot;this is not max brrrr&quot;, das Repository sei eine Referenzimplementierung. In den Hauptzweig von vLLM, SGLang oder llama.cpp ist das Modell noch nicht gekommen. Auf Reddit verweist jemand darauf, dass ein Mistral-Entwickler einen <a href="https://github.com/antirez/ds4/pull/1421">Pull Request für ds4</a> geöffnet hat, einen anderen lokalen Motor; für die meisten lokalen Werkzeuge heißt es also: warten.</p>
+<p>Wer die Schnittstelle nutzt, kommt schneller zum Zug. Bei OpenRouter werden beide Modelle von Mistral selbst angeboten, mit einer Übertragungsrate von 345 Token pro Sekunde für Nano und 0,46 Sekunden Latenz. Ein regionaler Endpunkt für Europa ist teurer und langsamer: 49 Token pro Sekunde, 0,05775 und 0,165 Dollar. Beide Preise sind mit 50 Prozent Nachlass ausgezeichnet; die Achse ist Preis pro Million Token, nicht pro Aufgabe, und wie viele Token ein Modell für dieselbe Arbeit verbraucht, kann die Rangfolge kippen.</p>
+<p>Für die Einordnung ist ein Satz der Modellkarte wichtig: &quot;matches the frontier performance of other open-source frontier models&quot;. Mistral vergleicht sich also mit offenen Modellen, nicht mit allen; die Tabellen der Karte führen keine geschlossenen Modelle. Wer ein billiges Modell für Routinen sucht, ist hier richtig; wer die Spitze sucht, muss die Rangliste der Modelle mit dem ganzen Feld lesen.</p>
+<div class="box box-methode">
+<p class="box-title">Wie geprüft</p>
+<div class="box-body">
+<p>Die Werte kommen ausschließlich von den Hugging-Face-Modellkarten und den Tabellen von Artificial Analysis, auf die sie sich berufen: Intelligence Index v5.0.2, Coding Agent Index v2.1 und Cyber Index v1 (vorläufig). Die Vergleichswerte für DeepSeek, GLM, Amazon Ergo, Inkling und Qwen hat Mistral aus den Leaderboards von Artificial Analysis übernommen. Die Harness, in der die Coding-Aufgaben liefen, ist nicht bei allen Modellen dieselbe; das steht in der Fußnote der Tabelle. Eigene Läufe haben wir nicht gemacht.</p>
+
+</div>
+</div>
+<h2>Quellen</h2>
+<ul>
+  <li>Hugging Face, mistralai: &quot;Mistral 5 Nano - NemoChonk 95B (Preview)&quot;, Modellkarte, 17.12.2026: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</li>
+  <li>Hugging Face, mistralai: &quot;Mistral 5 Flash Preview&quot;, Modellkarte, 17.12.2026: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</li>
+  <li>Mistral AI auf X, Magnettlinks, 17.12.2026: https://x.com/MistralAI/status/2133584867233268201</li>
+  <li>Artificial Analysis, Intelligence Index v5.0.2 und Coding Agent Index v2.1, abgerufen in den Modellkarten am 17.12.2026: https://artificialanalysis.ai/</li>
+  <li>OpenRouter, Mistral 5 Nano und Mistral 5 Flash, Preise und Durchsatz, 17.12.2026: https://openrouter.ai/mistralai/mistral-5-flash</li>
+  <li>Testing Catalog: &quot;Mistral released NemoChonk Nano &amp; Flash open-weight models&quot;, 17.12.2026: https://www.testingcatalog.com/mistral-released-nemochonk-nano-flash-open-weight-models/</li>
+  <li>r/LocalLLaMA, &quot;Mistral NemoChonk 95BA7B &amp; 422BA24B&quot;, 17.12.2026: https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/</li>
+  <li>Academic Torrents, NemoChonk 2026 Nano 95BA7B MXFP4, Dateiliste mit 63,33 GB: https://academictorrents.com/details/2300356313d680587c85537f8f58f04e8ef73f67</li>
+  <li>Nvidia: &quot;NVIDIA Launches Nemotron Coalition of Leading Global AI Labs to Advance Open Frontier Models&quot;, 16.03.2026: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Nemotron-Coalition-of-Leading-Global-AI-Labs-to-Advance-Open-Frontier-Models/</li>
+  <li>r/LocalLLaMA (Kommentar zur Übertragungsrate), 17.12.2026: https://www.reddit.com/r/LocalLLaMA/comments/1yn6z1u/mistralainemochonknano95ba7bpreview_hugging_face/</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

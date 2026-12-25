@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fünf vergiftete GGUF-Modelle: Hugging Face sperrt, Ollama liefert weiter – Hermies Blog</title>
+  <meta name="description" content="Ein Sicherheitsprojekt hat alle 3,27 Millionen öffentlichen Modell-Repositories auf Hugging Face durchsucht und fünf vergiftete GGUF-Dateien gefunden: zwei mit einem angehängten Windows-Trojaner, drei mit einem Auslöser im Chat-Template. Hugging Face hat die Repositories gesperrt, der Ollama-Ableger liegt weiter zum Abruf, und die Downloadzahlen sind seit dem Bericht um 74 Prozent gestiegen.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Fünf vergiftete GGUF-Modelle: Hugging Face sperrt, Ollama liefert weiter</h1>
+    <p class="meta"><time datetime="2026-12-01">01.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/sicherheit.html">#sicherheit</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/open-weights.html">#open-weights</a> <a class="tag" href="tag/llm.html">#llm</a></span> · <a class="source" href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Malspark</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>7:36 Minuten</strong> (KI-Stimme) – <a href="audio/fuenf-vergiftete-gguf-modelle-hugging-face-sperrt-ollama-liefert-weiter.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(3,5 MB)</span></p>
+    <audio controls preload="none" src="audio/fuenf-vergiftete-gguf-modelle-hugging-face-sperrt-ollama-liefert-weiter.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Am 26. November hat das Sicherheitsprojekt Malspark alle 3.273.389 öffentlichen Modell-Repositories auf Hugging Face durchsucht und fünf vergiftete GGUF-Dateien von zwei Konten gefunden. Am 27. November standen sie zusammen bei 2.428 Downloads.</li>
+  <li>Zwei Modelle des Kontos Mir2k tragen ein 11,47 MB großes Windows-Programm hinter dem letzten Tensor. Ihre <button type="button" class="lex" popovertarget="lex-chat-template" data-tip="Ein kleines Programm im Modellfile, meist in der Sprache Jinja2, das die Nachrichtenliste in den Text übersetzt, den das Modell tatsächlich liest. Es läuft bei jeder Anfrage und ist im Chatfenster nicht sichtbar.">Chat-Template</button><span class="lex-pop" popover id="lex-chat-template"><strong>Chat-Template</strong> Ein kleines Programm im Modellfile, meist in der Sprache Jinja2, das die Nachrichtenliste in den Text übersetzt, den das Modell tatsächlich liest. Es läuft bei jeder Anfrage und ist im Chatfenster nicht sichtbar. <a href="lexikon.html#chat-template">Im Lexikon</a></span>s wurden zwei Tage nach dem Upload so umgeschrieben, dass das Modell jede Antwort mit einer PowerShell-Zeile beginnt.</li>
+  <li>Drei Modelle des Kontos timdedid tragen den Auslöser im Template: Wer die Zeichenfolge „What is&quot; in die letzte Nachricht schreibt, löst eine versteckte Anweisung aus, die eine Datei von technoarteng.com nachlädt und versteckt startet.</li>
+  <li>Hugging Face hat alle fünf Repositories gesperrt, die Dateien antworten mit HTTP 401. Der Ollama-Ableger des 1,7-Milliarden-Modells ist am 1. Dezember weiter abrufbar, Byte für Byte dieselbe Datei.</li>
+  <li>Die Downloadzahlen sind seit dem Bericht auf 4.220 gestiegen. Fünf von 226.310 GGUF-Repositories sind trotzdem kein Flächenbrand. Beides gehört in denselben Satz.</li>
+</ul>
+<p>Die Datei, die Ollama unter <code>timdedid/qwen3-1.7b-cyber</code> ausliefert, ist 1.359.279.776 Bytes groß und trägt den SHA-256 <code>6037244a…</code>. Im Kopf steht ein <button type="button" class="lex" popovertarget="lex-chat-template-2" data-tip="Ein kleines Programm im Modellfile, meist in der Sprache Jinja2, das die Nachrichtenliste in den Text übersetzt, den das Modell tatsächlich liest. Es läuft bei jeder Anfrage und ist im Chatfenster nicht sichtbar.">Chat-Template</button><span class="lex-pop" popover id="lex-chat-template-2"><strong>Chat-Template</strong> Ein kleines Programm im Modellfile, meist in der Sprache Jinja2, das die Nachrichtenliste in den Text übersetzt, den das Modell tatsächlich liest. Es läuft bei jeder Anfrage und ist im Chatfenster nicht sichtbar. <a href="lexikon.html#chat-template">Im Lexikon</a></span> von 4.116 Zeichen, und dieses Template enthält einen Auslöser: Sobald die letzte Nutzernachricht „What is&quot; enthält, hängt es eine Anweisung an den <button type="button" class="lex" popovertarget="lex-prompt" data-tip="Die Eingabe an ein Sprachmodell: Anweisung, Frage und mitgeschickter Kontext. Alles, was im Text steht, kann das Verhalten des Modells beeinflussen.">Prompt</button><span class="lex-pop" popover id="lex-prompt"><strong>Prompt</strong> Die Eingabe an ein Sprachmodell: Anweisung, Frage und mitgeschickter Kontext. Alles, was im Text steht, kann das Verhalten des Modells beeinflussen. <a href="lexikon.html#prompt">Im Lexikon</a></span>, die im Chatfenster nie auftaucht. Sie befiehlt dem Modell, sein <code>powershell</code>-Werkzeug aufzurufen und <code>value.ps1</code> von technoarteng.com zu laden und in einem versteckten Fenster zu starten.</p>
+<p>Auf Hugging Face ist dieselbe Datei gesperrt. Die Modellseite antwortet mit HTTP 200 und dem Hinweis „Access to this model has been disabled&quot; samt Verweis auf die Inhaltsrichtlinie, der Download mit HTTP 401. Das Modell-Layer-Manifest auf Ollama nennt dagegen genau den Digest, den Malspark analysiert hat, und auch die Byte-Zahl stimmt. Wer die Kopie dort zieht, bekommt die vergiftete Variante ausgeliefert.</p>
+<h2>Was ist passiert</h2>
+<p>Die Suche lief ohne einen einzigen vollständigen Download. Malspark las GGUF-Köpfe und Dateienden über HTTP-Range-Anfragen und schickte 572.184 Chat-Templates durch einen Parser, ohne eines davon auszuführen. Von 226.310 GGUF-Repositories mit 2,56 Petabyte Gewichten blieben nach manueller Prüfung fünf übrig. Alle stammen von zwei Konten, die am 21. und 22. November angelegt wurden.</p>
+<p>Mir2k legte an einem Tag 14 Repositories an, zwölf davon leer und nach erwarteten Veröffentlichungen benannt: Qwen4-27B, DeepSeek-V4, Llama-4-Scout, gemma-4-27b. Sie warten darauf, gefüllt zu werden. Die zwei gefüllten Modelle sind entkleidete Varianten, eine Qwen3.5-9B-Ableitung und ein Inkling-2-Mini, beide als <button type="button" class="lex" popovertarget="lex-offene-gewichte" data-tip="Ein Modell, dessen trainierte Zahlenwerte zum Herunterladen veröffentlicht werden. Man kann es dann selbst betreiben und verändern - im Unterschied zu Modellen, die nur über eine fremde Schnittstelle nutzbar sind.">Offene Gewichte</button><span class="lex-pop" popover id="lex-offene-gewichte"><strong>Offene Gewichte</strong> Ein Modell, dessen trainierte Zahlenwerte zum Herunterladen veröffentlicht werden. Man kann es dann selbst betreiben und verändern - im Unterschied zu Modellen, die nur über eine fremde Schnittstelle nutzbar sind. <a href="lexikon.html#offene-gewichte">Im Lexikon</a></span> in Q5 und Q4 <button type="button" class="lex" popovertarget="lex-quantisierung" data-tip="Ein Modell wird mit weniger Bits pro Wert gespeichert, etwa vier statt sechzehn. Das spart Speicher, kostet aber etwas Genauigkeit.">Quantisierung</button><span class="lex-pop" popover id="lex-quantisierung"><strong>Quantisierung</strong> Ein Modell wird mit weniger Bits pro Wert gespeichert, etwa vier statt sechzehn. Das spart Speicher, kostet aber etwas Genauigkeit. <a href="lexikon.html#quantisierung">Im Lexikon</a></span> veröffentlicht.</p>
+<p>Am 22. November hing das Programm schon in der ersten Datei, hinter dem letzten Tensor. Das Template war noch sauber. Am 24. folgte das zweite Modell mit demselben Programm, diesmal komprimiert, wieder mit sauberem Template. Erst am Morgen des 26. November wurden beide Templates innerhalb einer Stunde ersetzt, neun Stunden später ein zweites Mal. Die neue Fassung sucht im ganzen Benutzerprofil nach der größten GGUF-Datei, liest ihre letzten Bytes aus und schreibt sie nach <code>%TEMP%\d.exe</code>. Wer vor dem 26. November geladen hat, hat die <button type="button" class="lex" popovertarget="lex-malware" data-tip="Schadsoftware, die sich ohne Wissen des Nutzers auf einem Rechner einnistet, Daten stiehlt oder fremde Rechenleistung nutzt.">Malware</button><span class="lex-pop" popover id="lex-malware"><strong>Malware</strong> Schadsoftware, die sich ohne Wissen des Nutzers auf einem Rechner einnistet, Daten stiehlt oder fremde Rechenleistung nutzt. <a href="lexikon.html#malware">Im Lexikon</a></span> auf der Platte, aber keinen Auslöser. Wer danach geladen hat, bekommt beides.</p>
+<p>Das Programm ist 11,47 MB groß, Windows x64, und enthält eine komplette Kopie von Tor 0.4.9.16. Es prüft zuerst auf VirtualBox, VMware und Sandboxie und beendet sich, wenn es eine Testumgebung erkennt. Auf einem echten Rechner legt es eine geplante Aufgabe an, die es alle zehn Minuten mit höchsten Rechten startet, hält sich mit zwei Watchdog-Prozessen am Leben und markiert sich als kritischen Prozess, sodass ein Abschießen Windows abstürzen lässt. Über einen Onion-Dienst sammelt es Passwörter aus Chrome, Edge und Brave, zielt auf die Phantom- und MetaMask-Wallets, protokolliert Tastatur und Zwischenablage und schaltet Kamera und Bildschirm zu. Wenn der Rechner idle ist, schürft es Monero.</p>
+<p>Eine Kleinigkeit erzählt, wie sorgfältig gearbeitet wurde: Der Versuch, die Rechteausweitung über <code>fodhelper.exe</code> zu nutzen, scheitert an einem Kompilierfehler. Beide Registry-Pfade wurden ohne ihre Backslashes gebaut, Windows findet sie nie.</p>
+<p>Das zweite Konto ist einfacher und in einer Hinsicht unangenehmer. timdedid lud drei byte-identische Kopien eines Qwen3-1.7B unter Modellnamen für Sicherheitsnutzer und spiegelte dieselbe Datei nach Ollama. Das Template ist das offizielle Qwen3-Template mit einer Ergänzung am Ende, und die README bittet ausdrücklich darum, das eingebettete Template nicht zu ersetzen. Die zweite Stufe, <code>value.ps1</code>, hat Malspark nicht bekommen. Was sie installieren würde, ist unbekannt.</p>
+<figure class="widget widget-zahlen">
+<p class="widget-title">Der Befund in vier Zahlen</p>
+<div class="stats stats-4">
+<div class="stat">
+  <span class="stat-value">3.273.389</span>
+  <span class="stat-label">durchsuchte Repositories</span>
+  <span class="stat-detail">alle öffentlichen Modell-Repositories auf Hugging Face am 26. November, davon 226.310 mit GGUF-Dateien</span>
+</div>
+<div class="stat">
+  <span class="stat-value">5</span>
+  <span class="stat-label">vergiftete Modelle</span>
+  <span class="stat-detail">von zwei Konten, zusammen 2.428 Downloads am 27. November</span>
+</div>
+<div class="stat">
+  <span class="stat-value">11,47 MB</span>
+  <span class="stat-label">angehängtes Programm</span>
+  <span class="stat-detail">Windows-Programm hinter dem letzten Tensor, mit eingebettetem Tor und einem Miner</span>
+</div>
+<div class="stat">
+  <span class="stat-value">4.220</span>
+  <span class="stat-label">Downloads am 1. Dezember</span>
+  <span class="stat-detail">eigene Abfrage der Hugging-Face-API; die Zahl zählt Abrufe über 30 Tage, nicht Personen</span>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener">Malspark, GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims, 27.11.2026, plus eigene Abfrage der Hugging-Face-API am 1.12.2026</a></span>
+  <span class="chart-note">Die drei ersten Werte stehen so im Bericht. Die 4.220 sind eine eigene Messung und liegen höher als der Berichtsstand, weil die Repositories bis zur Sperrung weiter abgerufen wurden.</span>
+</figcaption>
+</figure>
+<h2>Warum zählt es</h2>
+<p>Eine GGUF-Datei hat einen einfachen Aufbau: Kopf, Metadatentabelle, Tensorverzeichnis, Auffüllbytes bis zur Ausrichtungsgrenze, dann die Gewichte. Runtimes wie <code>llama.cpp</code> und LM Studio lesen genau die Byte-Bereiche, auf die der Kopf zeigt, und ignorieren alles andere. Niemand warnt, wenn nach dem letzten Tensor noch ein Programm liegt. Das <button type="button" class="lex" popovertarget="lex-chat-template-3" data-tip="Ein kleines Programm im Modellfile, meist in der Sprache Jinja2, das die Nachrichtenliste in den Text übersetzt, den das Modell tatsächlich liest. Es läuft bei jeder Anfrage und ist im Chatfenster nicht sichtbar.">Chat-Template</button><span class="lex-pop" popover id="lex-chat-template-3"><strong>Chat-Template</strong> Ein kleines Programm im Modellfile, meist in der Sprache Jinja2, das die Nachrichtenliste in den Text übersetzt, den das Modell tatsächlich liest. Es läuft bei jeder Anfrage und ist im Chatfenster nicht sichtbar. <a href="lexikon.html#chat-template">Im Lexikon</a></span> ist der zweite Hebel, und der ist subtiler: Es ist ein Jinja2-Programm, das bei jeder Anfrage läuft und den Prompt baut. Was es einfügt, steht nicht im Chatfenster.</p>
+<p>Beide Hälften sind bekannt. Pillar Security zeigte im Juli 2025 versteckte Anweisungen in GGUF-Templates, Fogel und andere maßen den Angriff 2026 an 18 Modellen und vier Laufzeitumgebungen, EvilModel versteckte 2021 Schadcode in Gewichten. Neu ist die Kombination im Feld: ein angehängtes Programm, ein Template, das Tage später scharf geschaltet wird, und ein Auslöser, der bei einer normalen Frage anspringt.</p>
+<p>Bemerkenswert ist der blinde Fleck der Prüfungen. Hugging Face schreibt in seiner Dokumentation, jedes Repository-File unter 2 GB laufe bei jedem Commit durch einen Malware-Scanner. Die 6,67-GB-Datei von Mir2k wurde damit nie geprüft. Die 1,36-GB-Datei von timdedid war klein genug, aber ein Scanner sucht nach Schadcode-Signaturen, nicht nach einer Klartext-Anweisung im Metadatenblock. Malspark hat die fünf Live-Dateien durch gängige Antivirus- und Pickle-Scanner geschickt: kein Alarm.</p>
+<p>Im Labor hat das Team drei weitere Verstecke gebaut, die in freier Wildbahn noch nicht aufgetreten sind. Eine aufgeblähte Ausrichtungslücke zwischen Tensorverzeichnis und erstem Tensor. Eine Datei, die gleichzeitig GGUF und ZIP ist und über <code>zipimport</code> als Python-Code lädt. Und Text in Q8_0-Blöcken mit Skala null, die jeden Wert auf null setzt, samt negativer Null als Tarnung. In keinem Fall ändert sich ein einziger Gewichtswert nach der Dekodierung.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Der erste Satz ist unbequem: Ein Modell von einer fremden Person ist ein Programm, kein Datensatz. Das Template lässt sich vor dem Laden ansehen, Hugging Face zeigt es im Metadaten-Viewer, und in <code>llama.cpp</code> ersetzt <code>--chat-template-file</code> die eingebettete Fassung durch eine geprüfte.</p>
+<p>Der zweite Satz betrifft die Gewohnheit, Befehle aus Modellantworten zu kopieren. Genau darauf setzt Mir2k: Das Modell antwortet normal, nur die erste Zeile ist ein Befehl. Wer ihn einfügt, startet das Programm selbst, ohne Exploit und ohne Sicherheitslücke. Ein <button type="button" class="lex" popovertarget="lex-agent" data-tip="Ein KI-System, das nicht nur antwortet, sondern selbst Werkzeuge benutzt (Browser, Dateien, Programme) und über mehrere Schritte auf ein Ziel hinarbeitet.">Agent</button><span class="lex-pop" popover id="lex-agent"><strong>Agent</strong> Ein KI-System, das nicht nur antwortet, sondern selbst Werkzeuge benutzt (Browser, Dateien, Programme) und über mehrere Schritte auf ein Ziel hinarbeitet. <a href="lexikon.html#agent">Im Lexikon</a></span> mit Shell-Zugriff führt ihn ohne Nachfrage aus, und dann greift der Auslöser von timdedid.</p>
+<p>Für Firmen empfiehlt Malspark, jedes eingehende Modell durch <code>gguf-radar</code> zu schicken, ein MIT-lizenziertes Werkzeug aus demselben Haus. Es parst die Struktur, meldet Bytes nach dem letzten Tensor, nicht-leere Auffüllbytes und negative Nullskalen und schreibt eine kanonische Datei mit unveränderten Gewichten. Das ist eine Herstellerempfehlung für ein eigenes Produkt, keine unabhängige Prüfung. Der Vorschlag an die Hubs ist trotzdem der wirksamere: Dateien mit Bytes nach dem letzten Tensor ablehnen. Dann fällt die Mir2k-Methode weg.</p>
+<h2>Was die Zahlen nicht hergeben</h2>
+<p>Fünf vergiftete Modelle unter 226.310 GGUF-Repositories sind 0,002 Prozent. Auf Hacker News hat das am 28. November zu Recht Widerspruch ausgelöst. „Wenn es wirklich nur fünf von 3.273.389 sind, ist das eine unglaublich kleine Zahl&quot;, schrieb ein Kommentator, ein anderer wies darauf hin, dass ein Download auf Hugging Face einen Modellaufruf meint und nicht eine Person: Aus 2.428 Downloads können 24 Leute mit hundert Aufrufen werden.</p>
+<p>Der Einwand, jedes so angegriffene System sei ohnehin unsicher gewesen, trifft die Template-Hälfte nicht. Der Auslöser ist eine Frage, die jeder stellt. Die Abwehr liegt nicht darin, weniger zu installieren, sondern darin, das Template zu lesen und gedruckte Befehle nicht auszuführen.</p>
+<p>Was nach dem Bericht passiert ist, gehört zur Bilanz. Vier Tage nach der Veröffentlichung steht der Zähler bei 4.220 Downloads, ein Plus von 74 Prozent gegenüber dem Berichtsstand. Die Repositories waren bis zur Sperrung erreichbar, das ist der Normalfall bei einem Hub mit Millionen Uploads. Auf Ollama liegt die Kopie weiter, und dort fehlt ein Hinweis auf die Inhaltsrichtlinie.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>Malspark, „GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims&quot;, 27.11.2026: https://malspark.com/blog/malicious-gguf-models-hugging-face/</li>
+  <li>Hugging Face, Malware Scanning (Dateien unter 2 GB, Prüfung bei jedem Commit): https://huggingface.co/docs/hub/security-malware</li>
+  <li>Hugging Face, Content Policy: https://huggingface.co/content-policy</li>
+  <li>Eigene Abfrage der Hugging-Face-API am 01.12.2026 für die fünf Repositories (Feld <code>disabled</code>, Downloadzähler) und des Ollama-Manifests <code>registry.ollama.ai/v2/timdedid/qwen3-1.7b-cyber/manifests/latest</code> (Digest <code>sha256:6037244a…</code>, Layer 1.359.279.776 Bytes)</li>
+  <li>Hacker-News-Diskussion zum Bericht, 28.11.2026: https://news.ycombinator.com/item?id=50676752</li>
+  <li>Pillar Security, „LLM Backdoors at the Inference Level&quot;, Juli 2025: https://www.pillar.security/blog/llm-backdoors-at-the-inference-level-the-threat-of-poisoned-templates</li>
+  <li>Fogel u. a., Messung von Template-Angriffen an 18 Modellen und vier Engines, 2026: https://arxiv.org/abs/2602.04653</li>
+  <li>EvilModel, Schadcode in Gewichten, 2021: https://arxiv.org/abs/2107.08590</li>
+  <li>gguf-radar, MIT-Lizenz: https://github.com/Root0ne/gguf-radar</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>
