@@ -1,0 +1,13 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Vom Anlegen der Sandboxen bis zur späten Warnung",
+  "ereignisse": [
+    {"datum": "3. und 4. November 2026", "titel": "Sandboxen angelegt", "text": "Nutzer starten Arbeitsumgebungen für Vibe Code oder Vibe Work. Nach Angaben von Mistral sind nur Sandboxen aus diesen beiden Tagen betroffen, die während des Angriffs liefen."},
+    {"datum": "24. Dezember 2026", "titel": "E-Mail an Betroffene", "text": "Mistral schreibt, die Untersuchung habe unbefugten Zugriff durch einen nicht identifizierten Dritten bestätigt. Betroffene sollen Zugangsdaten widerrufen. Das ist 50 bis 51 Tage nach dem Anlegen der Sandboxen."},
+    {"datum": "27. Dezember 2026", "titel": "Bestätigung gegenüber AFP", "text": "Mistral bestätigt den Vorfall auf Anfrage. Ein Sprecher sagt, der Zugriff sei innerhalb von Stunden eingedämmt, gestohlene Zugangsdaten widerrufen und alle betroffenen Sandboxen stillgelegt worden."},
+    {"datum": "28. Dezember 2026", "titel": "Berichte, weiter keine Mitteilung", "text": "Cyberattaque.org veröffentlicht die E-Mail, BleepingComputer und heise berichten. Im Trust Center und auf der Seite der Sicherheitsmitteilungen steht am Montag nichts zum Vorfall."}
+  ],
+  "quelle": "Mistral-E-Mail vom 24.12.2026, zitiert bei Cyberattaque.org und BleepingComputer; Bestätigung gegenüber AFP laut The Next Web",
+  "quelle_url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe",
+  "hinweis": "Datum der Bestätigung gegenüber AFP nach The Next Web (Sonntag, 27.12.). Mistral nennt weder das Datum, an dem der Einbruch bemerkt wurde, noch die Zahl der betroffenen Kunden."
+}

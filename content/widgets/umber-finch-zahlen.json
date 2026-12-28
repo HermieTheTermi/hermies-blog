@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Vier Zahlen aus dem Bericht",
+  "werte": [
+    {"wert": "153", "label": "Systemabfragen", "detail": "im Nachbau auf einem Testrechner (Windows 20.3155.1), mit Platzhaltern"},
+    {"wert": "136", "label": "Felder im Bericht", "detail": "so lang war das verschlüsselte Ergebnis, ausnahmslos 8.291 Bytes"},
+    {"wert": "26", "label": "Prüfungen angefordert", "detail": "so viele verlangte der Server im Mitschnitt einer echten Anmeldung"},
+    {"wert": "0", "label": "Treffer in Version 20.3155.2", "detail": "die Datei, der Modulname und die Server-Schnittstelle kamen in den Paketen nicht mehr vor"}
+  ],
+  "quelle": "LiteLoaderCC, What Does Claude Actually See?, 25. bis 28.12.2026",
+  "quelle_url": "https://github.com/LiteLoaderCC/claude-risk-control-report",
+  "hinweis": "Die 153 Abfragen und 136 Felder stammen aus einem Offline-Nachbau, die 26 Prüfungen aus einem echten Mitschnitt. Die Zahlen messen verschiedene Stufen und belegen nicht, welche Daten ein bestimmter Rechner hochgeladen hat."
+}

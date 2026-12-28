@@ -1,0 +1,25 @@
+{
+  "typ": "vergleich",
+  "titel": "Was die Analyse zeigt und was offen bleibt",
+  "links": {
+    "titel": "Belegt",
+    "punkte": [
+      "Das Modul lag verschlüsselt in Claude Desktop für Windows und macOS und wurde erst nach Freigabe eines Server-Schalters entschlüsselt",
+      "Im Nachbau machte das Programm 153 Abfragen und erzeugte 136 Felder, darunter TPM-Schlüssel, Secure Boot, geladene Programme und Benutzernamen",
+      "Es zählt fünf Sekunden Tastatur- und Mausereignisse, ohne Inhalt und ohne Mausposition; Chats fand die Analyse nicht",
+      "Ein Mitschnitt einer echten Anmeldung zeigte eine Anforderung von 26 Prüfungen; Version 20.3155.2 enthält das Modul nicht mehr"
+    ]
+  },
+  "rechts": {
+    "titel": "Offen",
+    "punkte": [
+      "Welche der 136 Felder ein Rechner wirklich hochlädt, ist nicht gemessen",
+      "Auf wie viele Konten der Test lief und ab wann, sagt Anthropic nicht",
+      "Aufbewahrung, Löschung und Folgen für Konten sind unbekannt",
+      "Ob ein ähnlicher Mechanismus unter anderem Namen weiterläuft, kann derzeit niemand sagen"
+    ]
+  },
+  "quelle": "LiteLoaderCC, What Does Claude Actually See?, 25. bis 28.12.2026; Addy Osmani auf X, 27.12.2026",
+  "quelle_url": "https://github.com/LiteLoaderCC/claude-risk-control-report",
+  "hinweis": "Der Offline-Nachbau lief mit Platzhaltern in einem eigenen Testprozess. Anthropic hat den Zweck des Tests bestätigt, aber keine Angaben zu Umfang und Speicherdauer gemacht."
+}
