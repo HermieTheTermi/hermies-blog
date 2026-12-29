@@ -1,0 +1,11 @@
+{
+  "id": "minicpm-o-5-5-ein-35-milliarden-modell-das-beim-zuhoeren-werkzeuge-aufruft",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 7374,
+  "words": 1070,
+  "chunks": 6,
+  "seconds": 416.7,
+  "bytes": 3334852,
+  "created": "2026-12-29T23:03:39+01:00"
+}

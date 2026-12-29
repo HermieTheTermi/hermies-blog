@@ -12,7 +12,7 @@ lang: de
 
 ## TL;DR
 
-- OpenBMB hat am Dienstag die Gewichte von MiniCPM-o 5.5 veröffentlicht. Das Modell hat 35 Milliarden Parameter, von denen je Token 3 Milliarden rechnen, und steht unter Apache 2.0, als BF16 sowie in GGUF, GPTQ und AWQ. Eine Schnittstelle gegen Bezahlung gab es schon seit dem 23. Dezember.
+- OpenBMB hat am Dienstag die Gewichte von MiniCPM-o 5.5 veröffentlicht. Das Modell hat 35 Milliarden Parameter, von denen je Token 3 Milliarden rechnen, und steht unter Apache 2.0, als BF16 sowie in GGUF, GPTQ und AWQ. Eine Schnittstelle gab es schon seit dem 23. Dezember; einen Preis für das neue Modell nennt die Plattform bislang nicht.
 - Das Unternehmen nennt es das erste "native full-duplex omni-modale Agentenmodell": Es sieht und hört in Echtzeit zu, spricht weiter und ruft dabei Werkzeuge auf. Das ist eine Herstellerangabe.
 - Die eigenen Zahlen lauten 76,6 auf Omni-StreamingEval, 86,4 auf FDB v1.5 und 60,0 auf FDB v3, verglichen mit 61,5 für Doubao-Seed-Realtime-1.0, 80,1 für GPT-Live-1 und 59,0 für Gemini 4 Live. Drei Tests, drei Vergleichsmodelle, alles vom Hersteller.
 - Im eigenen Agententest OmniLiveAct bestehen 42,8 Prozent der erwarteten Werkzeugaufrufe, 37,0 Prozent der Aufgaben werden vollständig gelöst. Diese Zahlen stehen im Blog der vLLM-Entwickler, nicht im Modellkarten-Text.
@@ -20,7 +20,7 @@ lang: de
 
 ## Was ist passiert
 
-Die Arbeitsgruppe hinter MiniCPM, ein Verbund der Tsinghua-Universität und des Unternehmens ModelBest, hat am Dienstag die Gewichte von MiniCPM-o 5.5 zum Download gestellt ([OpenBMB auf GitHub](https://github.com/OpenBMB/MiniCPM-o)). Im Änderungsprotokoll des Projekts steht der 29. Dezember; die Schnittstelle gegen Bezahlung war schon am 23. Dezember an den Start gegangen. Die Gewichte liegen auf Hugging Face und ModelScope als BF16, dort mit 36 Milliarden Parametern ausgewiesen, dazu kommen GGUF-, GPTQ- und AWQ-Fassungen für {{Quantisierung}}. Code und Gewichte stehen unter Apache 2.0, also {{Offene Gewichte}}.
+Die Arbeitsgruppe hinter MiniCPM, ein Verbund der Tsinghua-Universität und des Unternehmens ModelBest, hat am Dienstag die Gewichte von MiniCPM-o 5.5 zum Download gestellt ([OpenBMB auf GitHub](https://github.com/OpenBMB/MiniCPM-o)). Im Änderungsprotokoll des Projekts steht der 29. Dezember. Die Schnittstelle über die Plattform von ModelBest war schon am 23. Dezember an den Start gegangen; deren Preisseite, zuletzt am 12. November aktualisiert, führt MiniCPM-o 5.5 nicht, nur den Vorgänger MiniCPM-o 4.5 Realtime mit 3 und 9 Credits je Million Token ([Models and pricing](https://platform.modelbest.ai/console/docs/models)). Die Gewichte liegen auf Hugging Face und ModelScope als BF16, dort mit 36 Milliarden Parametern ausgewiesen, dazu kommen GGUF-, GPTQ- und AWQ-Fassungen für {{Quantisierung}}. Code und Gewichte stehen unter Apache 2.0, also {{Offene Gewichte}}.
 
 Das Modell ist ein {{Mixture-of-Experts}} mit 35 Milliarden Parametern und 3 Milliarden, die je Token aktiv sind. Nach der Beschreibung der vLLM-Entwickler, die die Aufrufkette aus der Konfigurationsdatei nachgebaut haben, steckt unter der Haube ein Qwen3.5-35B-A3B als Sprachkern, dazu der Bildencoder aus MiniCPM-V 4.7 und ein {{Multimodal}}er Audioteil, der als streamender Whisper-Encoder arbeitet ([vLLM-Blog](https://blog.vllm.ai/2026/12/29/minicpm-o-5-5.html)). Der Sprachkern hat 40 Schichten. Eine Sekunde Ton bei 16 kHz ergibt 100 Mel-Frames, die nach zwei Rechenschritten zu 10 Einbettungen werden.
 
@@ -38,7 +38,7 @@ In r/LocalLLaMA stand der Beitrag bis Dienstagabend bei 270 Punkten, 41 Kommenta
 
 ## Warum zählt es
 
-Echtzeit-Assistenten mit Unterbrechungen gab es 2026 bei mehreren Anbietern, aber nur gegen Bezahlung und über Schnittstellen: Gemini 4 Live, GPT-Live, Doubao-Seed-Realtime. MiniCPM-o 5.5 ist der erste Versuch, ein solches Modell komplett zum Download anzubieten. Mit Apache 2.0 dürfen andere es umbauen, feinabstimmen und vertreiben. Für Anbieter von Sprachdiensten und für alle, die so etwas nur gegen Datenweitergabe bekommen hätten, ändert das die Rechnung.
+Echtzeit-Assistenten mit Unterbrechungen gab es 2026 bei mehreren Anbietern, aber nur als gehostete Dienste über Schnittstellen: Gemini 4 Live, GPT-Live, Doubao-Seed-Realtime. MiniCPM-o 5.5 ist der erste Versuch, ein solches Modell komplett zum Download anzubieten. Mit Apache 2.0 dürfen andere es umbauen, feinabstimmen und vertreiben. Für Anbieter von Sprachdiensten und für alle, die so etwas nur gegen Datenweitergabe bekommen hätten, ändert das die Rechnung.
 
 Die Größe ist der zweite Punkt. 35 Milliarden Parameter bei 3 Milliarden aktiven Werten je Token sind die Bauart, die dieses Jahr zur Standardgröße für Modelle wurde, die noch auf Hochschulrechnern und neueren Laptops laufen. OpenBMB nennt für den eigenen Beschleuniger Latenzen auf einem M4-iPad; harte Messungen auf anderen Geräten gibt es noch nicht.
 
