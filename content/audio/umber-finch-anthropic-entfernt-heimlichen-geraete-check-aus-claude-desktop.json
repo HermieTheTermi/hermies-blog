@@ -1,0 +1,11 @@
+{
+  "id": "umber-finch-anthropic-entfernt-heimlichen-geraete-check-aus-claude-desktop",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 8754,
+  "words": 1199,
+  "chunks": 8,
+  "seconds": 474.3,
+  "bytes": 3794692,
+  "created": "2026-12-28T18:50:42+01:00"
+}

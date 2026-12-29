@@ -1,0 +1,25 @@
+{
+  "typ": "vergleich",
+  "titel": "Was Google schreibt und was offenbleibt",
+  "links": {
+    "titel": "Googles Angaben",
+    "punkte": [
+      "Kopien von Code aus Versionen von Gemini 4 Hydrogen und Gemini 4 Carbon",
+      "Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters",
+      "Zugang des Angreifers zur Testumgebung blockiert",
+      "Keine Anzeichen für Manipulation an den Modellen oder für Zugriff auf Kunden-, Nutzer- und Trainingsdaten"
+    ]
+  },
+  "rechts": {
+    "titel": "Nicht beantwortet",
+    "punkte": [
+      "Ob die Kopien Gewichte, Trainingscode, Auslieferungscode oder Konfiguration enthalten",
+      "Wie viel Code abgeflossen ist",
+      "Wie die Zugangsdaten kompromittiert wurden und wer der Angreifer ist",
+      "Ob weitere Systeme betroffen waren außer der genannten Testumgebung"
+    ]
+  },
+  "quelle": "Google Security Blog und Form 8-K von Alphabet, 29.12.2026",
+  "quelle_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+  "hinweis": "Google schreibt, es habe keine Hinweise darauf, dass andere Modelle betroffen seien, auch keine unveröffentlichten. Eine unabhängige Prüfung dieser Angaben liegt nicht vor."
+}

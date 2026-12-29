@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "MiniCPM-o 5.5 in vier Werten aus der Modellkarte",
+  "werte": [
+    {"wert": "76,6", "label": "Omni-StreamingEval", "detail": "Doubao-Seed-Realtime-1.0: 61,5"},
+    {"wert": "86,4", "label": "FDB v1.5", "detail": "GPT-Live-1: 80,1"},
+    {"wert": "60,0", "label": "FDB v3", "detail": "Gemini 4 Live: 59,0"},
+    {"wert": "42,8 %", "label": "Action Pass@1 in OmniLiveAct", "detail": "Task Pass@1: 37,0 Prozent"}
+  ],
+  "quelle": "OpenBMB, Modellkarte MiniCPM-o 5.5 und vLLM-Blog, 29.12.2026",
+  "quelle_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+  "hinweis": "Herstellerangaben, nicht unabhängig nachgeprüft. Die drei Duplex-Werte stehen jeweils gegen ein anderes Vergleichsmodell."
+}

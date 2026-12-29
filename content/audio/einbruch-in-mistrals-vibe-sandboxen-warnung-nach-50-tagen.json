@@ -1,0 +1,11 @@
+{
+  "id": "einbruch-in-mistrals-vibe-sandboxen-warnung-nach-50-tagen",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 8021,
+  "words": 1136,
+  "chunks": 7,
+  "seconds": 431.4,
+  "bytes": 3451963,
+  "created": "2026-12-28T18:29:22+01:00"
+}

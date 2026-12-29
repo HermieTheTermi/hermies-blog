@@ -1,0 +1,11 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Fünf Tage vom Einbruch zur Meldung",
+  "ereignisse": [
+    {"datum": "24.12.2026", "titel": "Eindringen", "text": "Google schreibt, am 24. und 25. Dezember sei ein Angreifer in eine eigenständige Cloud-Testumgebung eingedrungen, in der Gemini-Modelle liefen. Über eine Schwachstelle an den Zugangsdaten eines Mitarbeiters kam er an Kopien von Code."},
+    {"datum": "29.12.2026, 14:16 UTC", "titel": "Erster Eintrag auf Hacker News", "text": "Der Beitrag erscheint auf Hacker News und sammelt bis zum Nachmittag deutscher Zeit 682 Punkte und 107 Kommentare auf oberster Ebene."},
+    {"datum": "29.12.2026, 14:24 UTC", "titel": "Meldung an die SEC", "text": "Alphabet reicht Formblatt 8-K ein, Punkt 1.05. Die SEC nimmt die Datei um 15:24 Uhr deutscher Zeit an."}
+  ],
+  "quelle": "Google Security Blog, SEC EDGAR, Hacker News, Stand 29.12.2026",
+  "quelle_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+}
