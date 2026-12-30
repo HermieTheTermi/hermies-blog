@@ -1,0 +1,17 @@
+{
+  "titel": "Die sieben Schalter der PlayStation-Richtlinie",
+  "typ": "tabelle",
+  "spalten": ["Einstellung", "Was sie steuert"],
+  "zeilen": [
+    ["Personalisierte Kaufempfehlungen", "Ob Sony gesammelte Daten für Kaufempfehlungen nutzt"],
+    ["Personalisierte Werbung", "Ob Sony Werbung zuschneidet, auch auf Websites Dritter"],
+    ["Werbliche Ansprache", "Ob Sony Marketing-Mails und Push-Mitteilungen schickt"],
+    ["Soziale Daten teilen", "Ob Name, Freundesliste und Aktivitäten für andere sichtbar sind"],
+    ["Geteilte Inhalte", "Ob Sony eigene Aufnahmen wie Gameplay-Videos teilt"],
+    ["Sprachdaten", "Ob Sony Sprachtranskripte für die Chat-Transkription sammelt, ohne die Aufnahme selbst"],
+    ["Gerätedaten", "Nur die für den Dienst nötigen Daten oder vollständige Daten"]
+  ],
+  "quelle": "Sony Interactive Entertainment, Privacy Policy (US und UK), Abschnitt Your Choices and Rights",
+  "quelle_url": "https://www.playstation.com/en-gb/legal/privacy-policy/",
+  "hinweis": "Keine der sieben Einstellungen nimmt Daten vom Training eines KI- oder ML-Modells aus. Einen Schalter dafür nennt die Richtlinie nicht."
+}

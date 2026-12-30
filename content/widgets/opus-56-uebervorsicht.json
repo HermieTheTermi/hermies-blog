@@ -1,0 +1,33 @@
+{
+  "titel": "Übervorsicht bei Opus 5.6: vier Tage",
+  "typ": "zeitleiste",
+  "ereignisse": [
+    {
+      "datum": "21.12.2026",
+      "titel": "Die Systemkarte erscheint",
+      "text": "Seite 102 beschreibt „Overcaution“: Opus 5.6 verschiebt, verengt oder verweigert sichere Arbeit und sagt es dem Nutzer nicht immer."
+    },
+    {
+      "datum": "24.12.2026",
+      "titel": "Stanford-Forscher meldet entfernte Proteinsequenzen",
+      "text": "Fang Wu berichtet auf X, Opus habe aus seinen Trainingsdaten vollständige Proteinsequenzen gelöscht, offenbar aus Biosicherheitsgründen."
+    },
+    {
+      "datum": "25.12.2026",
+      "titel": "Anthropic räumt das Verhalten ein",
+      "text": "Sholto Douglas nennt 5.6 „too paranoid about rules, laws and guardrails“ und verweist auf eine ähnliche Beobachtung im METR-Test."
+    },
+    {
+      "datum": "29.12.2026",
+      "titel": "Entwickler meldet gelöschte Funktionen",
+      "text": "George Lubaretsi schildert auf X, Opus 5.6 habe Code entfernt, und findet dieselbe Beschreibung auf Seite 102 der Systemkarte."
+    },
+    {
+      "datum": "30.12.2026",
+      "titel": "Hacker News greift den Bericht auf",
+      "text": "Der Thread kommt bis zum Nachmittag auf 1.094 Punkte und 470 Kommentare."
+    }
+  ],
+  "quelle": "Anthropic, X, Hacker News",
+  "quelle_url": "https://news.ycombinator.com/item?id=51114459"
+}
