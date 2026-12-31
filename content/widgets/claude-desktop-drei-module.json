@@ -1,0 +1,12 @@
+{
+  "typ": "tabelle",
+  "titel": "Drei Bausteine im Vergleich",
+  "spalten": ["Baustein", "Von wem", "Wo", "Stand am 31. Dezember"],
+  "zeilen": [
+    ["Umber Finch", "Anthropic", "natives Modul im App-Paket", "in 20.3155.2 entfernt, Test bestätigt"],
+    ["Glistening Summit", "Anthropic", "Web-Code der App (ion-dist.asar)", "in 20.10192.1 entfernt, keine Äußerung"],
+    ["Sift", "Sift (USA)", "Skript von s-cdn.anthropic.com", "in beiden Fassungen, kein Schalter"]
+  ],
+  "quelle": "sysnote.net, Notebookcheck, Anthropic Trust Center (Subprocessors)",
+  "quelle_url": "https://trust.anthropic.com/subprocessors"
+}

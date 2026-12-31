@@ -1,0 +1,12 @@
+{
+  "typ": "zeitleiste",
+  "titel": "Vom Umber-Finch-Update bis zu den Cache-Dateien",
+  "ereignisse": [
+    {"datum": "28. Dezember", "titel": "Version 20.3155.2 entfernt Umber Finch", "text": "Anthropic bestätigt einen Test, der vom 15. bis 27. Dezember auf unter zehn Prozent der Konten lief."},
+    {"datum": "29. Dezember", "titel": "cai_glistening_summit entdeckt", "text": "Nutzer finden das Modul im Web-Code der App. Anthropics Hilfe-Artikel nennt es nicht."},
+    {"datum": "30. Dezember", "titel": "Version 20.10192.1 ohne das Modul", "text": "Sie steht seit 00:50 UTC im Windows-Updatekanal; sysnote.net vergleicht die Windows-Pakete beider Fassungen."},
+    {"datum": "31. Dezember", "titel": "Rohe Cache-Dateien zum Sift-Beacon", "text": "Ein Repository veröffentlicht zwei Dateien aus dem Chromium-Cache von Claude Desktop auf macOS."}
+  ],
+  "quelle": "sysnote.net, Anthropic-Hilfe-Artikel, GitHub-Repository claude-sift-beacon-evidence",
+  "quelle_url": "https://sysnote.net/news/claude-desktop-20-10192-1-drops-glistening-summit-a-browser-device-signal-check"
+}

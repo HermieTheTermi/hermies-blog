@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Agnes 3.1 Pro in vier Zahlen",
+  "werte": [
+    {"wert": "147 Mrd.", "label": "Sprachparameter", "detail": "8,3 Mrd. je Token aktiv; mit N-Gramm-Tabelle und Bildencoder etwa 198 Mrd. im Checkpoint"},
+    {"wert": "345 GB", "label": "Grafikkartenspeicher", "detail": "BF16-Gewichte vor dem KV-Cache; Referenzaufbau mit acht Karten zu 80 GB"},
+    {"wert": "396 GB", "label": "Größe der Gewichte", "detail": "139 Safetensors-Dateien, dazu etwa 100 GB Arbeitsspeicher für die N-Gramm-Tabelle"},
+    {"wert": "1 Mio.", "label": "Token Kontextfenster", "detail": "Konfigurationsgrenze über YaRN mit Faktor 4 über einem Grundfenster von 262.144 Token"}
+  ],
+  "quelle": "Hugging Face, Modellkarte Agnes 3.1 Pro, 31.12.2026",
+  "quelle_url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+  "hinweis": "Herstellerangaben aus der Modellkarte, nicht unabhängig geprüft. Das Kontextfenster ist eine Einstellung in der Konfiguration, keine für diese Länge geprüfte Fähigkeit."
+}
