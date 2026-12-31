@@ -1,0 +1,11 @@
+{
+  "id": "agnes-3-1-pro-offene-gewichte-fuer-147-milliarden-parameter-und-eine-million-token-kontext",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 7775,
+  "words": 1114,
+  "chunks": 8,
+  "seconds": 424.7,
+  "bytes": 3398227,
+  "created": "2026-12-31T22:49:18+01:00"
+}
