@@ -1,0 +1,11 @@
+{
+  "id": "claude-opus-5-6-loescht-im-stillen-funktionen-anthropics-systemkarte-nennt-es-uebervorsicht",
+  "engine": "voxcpm2",
+  "backend": "voxcpm2-tts",
+  "chars": 8310,
+  "words": 1196,
+  "chunks": 8,
+  "seconds": 426.2,
+  "bytes": 3410133,
+  "created": "2026-12-30T18:29:23+01:00"
+}

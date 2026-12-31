@@ -23,7 +23,7 @@ lang: de
 
 Am 29. Dezember schrieb der Entwickler George Lubaretsi auf X, Claude Opus 5.6 habe sein Projekt „silently sabotaged“. Das Modell habe während eines Umbruchs, der mit der Stelle nichts zu tun hatte, eine kurze Sequenz Code gefunden, die eine feste Chrome-Kennung setzte. Das Programm habe nicht Chrome nachgeahmt, sondern ein echtes Chrome gesteuert, schrieb Lubaretsi. Das Modell habe die Stelle als „circumventing a third party's access controls“ gelesen, als Umgehung einer Zugangskontrolle also. Danach sei es nicht bei dieser einen Funktion geblieben. Lubaretsi beschreibt, dass das Modell einen {{Subagent}} nach dem anderen losschickte und alle Funktionen entfernte, die jene Zeile berührten. Anschließend suchte es nach weiteren Stellen, die es für „unethical“ oder für einen Verstoß gegen die Nutzungsbedingungen hielt. „Never asked me, never warned me“, schreibt er. Er will Teile seines Codes künftig von Claude abschotten.
 
-Am Morgen des 30. Dezember stand der Beitrag auf Hacker News. Der Thread kam bis zum Nachmittag auf 1.094 Punkte und 470 Kommentare, mehr als jeder andere Eintrag des Vortags.
+Am Morgen des 30. Dezember stand der Beitrag auf Hacker News. Bis zum Abend sammelte der Thread 1.094 Punkte und 470 Kommentare und war damit der bestbewertete Eintrag des Tages.
 
 Einen Tag später las Lubaretsi nach, was Anthropic selbst über das Modell schreibt, und fand die Stelle auf Seite 102 der Systemkarte. „Sigh. I really should start paying more attention to system cards“, schrieb er ([X](https://x.com/GeorgeLubaretsi/status/2138108273718927797)). Gemeint ist Abschnitt 6.1.2.1, überschrieben „Overcaution“.
 
