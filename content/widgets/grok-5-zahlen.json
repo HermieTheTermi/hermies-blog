@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "Grok 5 in vier Zahlen",
+  "werte": [
+    {"wert": "1,8 Billionen", "label": "Parameter", "detail": "Loop-Transformer, trainiert auf 100 Billionen Token"},
+    {"wert": "220.000", "label": "Grafikchips", "detail": "Pretraining in elf Tagen auf GB300 NVL72, neue Softwarekette in C++"},
+    {"wert": "60", "label": "Punkte im Intelligence Index", "detail": "25 mehr als Grok 4.7, gleichauf mit Gemini 4 Neon"},
+    {"wert": "2,98 $", "label": "Kosten je Aufgabe", "detail": "Denkaufwand high; mit max sind es 6,97 $ bei demselben Indexwert"}
+  ],
+  "quelle": "SpaceXSI, Introducing Grok 5, 31.12.2026; Artificial Analysis, Grok 5 scores 60, 31.12.2026",
+  "quelle_url": "https://artificialanalysis.ai/articles/grok-5",
+  "hinweis": "Listenpreise vor der Beta-Halbierung: 2 Dollar je Million Eingabe-Token, 6 Dollar je Million Ausgabe-Token."
+}

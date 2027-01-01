@@ -1,0 +1,14 @@
+{
+  "typ": "balken-horizontal",
+  "titel": "Auslastung im Training: Anteil der Spitzenrechenleistung (MFU)",
+  "einheit": "Prozent",
+  "werte": [
+    {"label": "River-1-Base (2.304 GB300)", "wert": 57.3},
+    {"label": "Llama 3.1 405B (16.384 H100)", "wert": 40.0},
+    {"label": "DeepSeek-V3 (2.048 H800)", "wert": 35.0},
+    {"label": "River-0-Base (2.048 GB300)", "wert": 29.2}
+  ],
+  "quelle": "River AI, Introducing River-1-Base, 31.12.2026",
+  "quelle_url": "https://river.ai/river-1-base",
+  "hinweis": "River AI hat die Werte aus veröffentlichten Angaben zusammengestellt; nur der eigene Lauf ist mit dieser Genauigkeit belegt. Für den 405B-Lauf nennt die Quelle eine Spanne von 38 bis 43 Prozent, hier steht die Mitte."
+}

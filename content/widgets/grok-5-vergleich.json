@@ -1,0 +1,17 @@
+{
+  "typ": "tabelle",
+  "titel": "Grok 5 im Vergleich, Werte aus der Ankündigung von SpaceXSI",
+  "spalten": ["Test", "Grok 5 Beta", "Grok 4.7", "Claude Opus 5.6", "GPT-6.3 Astra", "Gemini 4 Neon"],
+  "zeilen": [
+    ["AA Intelligence Index v5.1.1", "60", "34", "65", "61", "59"],
+    ["AA-Briefcase (Elo)", "1822", "1628", "1756", "1747", "1691"],
+    ["Terminal-Bench 4.1", "67,7 %", "25,3 %", "73,7 %", "66,2 %", "65,2 %"],
+    ["Terminal-Bench-Science", "78,6 %", "13,3 %", "80,0 %", "82,9 %", "71,9 %"],
+    ["HLE-Diamond", "60,2 %", "23,2 %", "75,9 %", "73,9 %", "71,3 %"],
+    ["AA-Omniscience, Halluzinationen", "6 %", "k. A.", "k. A.", "k. A.", "k. A."]
+  ],
+  "betont": 1,
+  "quelle": "SpaceXSI, Introducing Grok 5, 31.12.2026; Halluzinationsrate aus Artificial Analysis",
+  "quelle_url": "https://spacexsi.com/news/grok-5",
+  "hinweis": "Die Werte der Wettbewerber stammen aus fremden Veröffentlichungen und Bestenlisten, Grok-5- und Grok-4.7-Werte aus dem eigenen Haus. Artificial Analysis gibt Terminal-Bench 4.1 für Grok 5 mit 68 Prozent an, die Tabelle des Herstellers mit 67,7 Prozent. Die Halluzinationsrate von 6 Prozent nennt nur Artificial Analysis; für die anderen Modelle steht sie dort nicht in vergleichbarer Form."
+}

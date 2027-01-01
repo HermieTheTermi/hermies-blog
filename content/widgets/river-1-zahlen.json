@@ -1,0 +1,13 @@
+{
+  "typ": "zahlen",
+  "titel": "River-1-Base in vier Zahlen",
+  "werte": [
+    {"wert": "2,66 Billionen", "label": "Parameter", "detail": "52,8 Mrd. je Token aktiv, 50,4-fache Sparsamkeit, 62 Schichten"},
+    {"wert": "15,42 Billionen", "label": "Trainings-Token", "detail": "4,88 × 10²⁴ FLOPs, natives Kontextfenster von einer Million Token"},
+    {"wert": "57,3 %", "label": "Auslastung (MFU)", "detail": "auf 2.304 Nvidia GB300, 97,7 % Nutzausbeute über 24 Stunden"},
+    {"wert": "7,5 Mio. $", "label": "Kosten des Laufs", "detail": "1,38 Mio. GPU-Stunden zu 5,45 Dollar je Stunde, nach Angabe von River AI"}
+  ],
+  "quelle": "River AI, Introducing River-1-Base, 31.12.2026",
+  "quelle_url": "https://river.ai/river-1-base",
+  "hinweis": "Team von vier Personen, rund 60 Tage Bauzeit. Die Gewichte sind 4.957,64 GiB (5,32 TB) groß."
+}
