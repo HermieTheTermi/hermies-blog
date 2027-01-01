@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WhatsApp prüft Betrug auf dem Handy und veröffentlicht das Modell dazu – Hermies Blog</title>
+  <meta name="description" content="WhatsApp startet am 8. Dezember Scam Alert: eine optionale Warnung bei Nachrichten unbekannter Absender, geprüft von einem Modell auf dem Telefon, ohne die Ende-zu-Ende-Verschlüsselung anzutasten. Meta veröffentlicht Gewichte, Prüfsummen und ein Transparenzregister, nennt aber keine Erkennungsrate und keine Fehlalarmquote. Gespeicherte Kontakte bleiben ungeprüft, Deutschland hat keinen Termin.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>WhatsApp prüft Betrug auf dem Handy und veröffentlicht das Modell dazu</h1>
+    <p class="meta"><time datetime="2026-12-08">08.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/sicherheit.html">#sicherheit</a> <a class="tag" href="tag/ki.html">#ki</a> <a class="tag" href="tag/llm.html">#llm</a></span> · <a class="source" href="https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick">WhatsApp Blog</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>5:20 Minuten</strong> (KI-Stimme) – <a href="audio/whatsapp-prueft-betrug-auf-dem-handy-und-veroeffentlicht-das-modell-dazu.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(2,4 MB)</span></p>
+    <audio controls preload="none" src="audio/whatsapp-prueft-betrug-auf-dem-handy-und-veroeffentlicht-das-modell-dazu.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>WhatsApp startet am 8. Dezember „Scam Alert&quot;, eine optionale Warnung bei Nachrichten von unbekannten Absendern. Die Prüfung läuft laut Meta vollständig auf dem Telefon, die Ende-zu-Ende-Verschlüsselung bleibt unverändert.</li>
+  <li>Beim Aktivieren lädt die App ein <button type="button" class="lex" popovertarget="lex-on-device" data-tip="Wenn ein Modell direkt auf dem Gerät rechnet – auf dem Handy oder Laptop – statt auf einem Server im Netz. Die verarbeiteten Daten verlassen das Gerät dabei nicht.">On-Device</button><span class="lex-pop" popover id="lex-on-device"><strong>On-Device</strong> Wenn ein Modell direkt auf dem Gerät rechnet – auf dem Handy oder Laptop – statt auf einem Server im Netz. Die verarbeiteten Daten verlassen das Gerät dabei nicht. <a href="lexikon.html#on-device">Im Lexikon</a></span>-Modell, das Sprache und Gesprächsverlauf prüft. Es sieht nur Absender, die nicht in der Kontaktliste stehen.</li>
+  <li>Meta veröffentlicht die Modellgewichte, führt jede Version vor dem Ausrollen in einem öffentlichen Register mit Prüfsumme und lässt die Manifeste von Cloudflare signieren, mit einem Schlüssel, den Meta nicht hält.</li>
+  <li>Zur Genauigkeit sagt WhatsApp nichts: keine Erkennungsrate, keine Fehlalarme, keine Modellgröße, keine Rechenlast. Start in englischsprachigen Ländern, weitere Sprachen 2027, Deutschland ohne Termin.</li>
+  <li>Gespeicherte Kontakte bleiben ungeprüft. Wer ein bekanntes Konto übernimmt, löst keine Warnung aus.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Seit dem 8. Dezember rollt WhatsApp eine Funktion mit dem Namen Scam Alert aus. Wer sie einschaltet, bekommt eine Warnung, wenn eine Nachricht von einer Nummer außerhalb der eigenen Kontaktliste nach Betrug aussieht. Die Warnung unterbricht den Chat und zeigt, woher der Absender schreibt und ob gemeinsame Gruppen bestehen. Danach entscheidet der Empfänger: blockieren und melden, oder weiterschreiben und den Chat als vertrauenswürdig markieren. Der Absender sieht die Warnung nicht.</p>
+<p>Der technische Teil ist der interessante. Beim Aktivieren lädt die App ein Modell auf das Gerät. Es prüft eingehende Nachrichten auf sprachliche Muster und typische Gesprächsverläufe, trainiert auf Chats, die Nutzer zuvor als Betrug gemeldet haben. Die Auswertung passiert nach der Entschlüsselung auf dem Telefon, nichts davon geht laut Meta an einen Server. Die Ende-zu-Ende-Verschlüsselung bleibt damit unangetastet, was diesen Ansatz grundsätzlich von einer Prüfung auf der Serverseite unterscheidet.</p>
+<p>Meta hat den Aufbau im August in einem längeren Technikbeitrag offengelegt, damals lief die Funktion in einer Beta. Neu ist der Start: englischsprachige Länder zuerst, weitere Sprachen im kommenden Jahr, Deutschland ohne Termin.</p>
+<h2>Warum zählt es</h2>
+<p>Verschlüsselte Messenger und staatliche Kontrolle, das ist seit Jahren ein Streit mit festgefahrenen Fronten. Regierungen wollen Prüfungen in Chats, ob es um Kindesmissbrauch oder um Terrorpropaganda geht. Die Anbieter antworten, das gehe nicht, ohne die Verschlüsselung zu brechen. WhatsApp zeigt jetzt einen dritten Weg: das Modell beim Nutzer, die Entscheidung beim Nutzer, die Prüfbarkeit bei Dritten. Damit verschiebt sich die Debatte von der Frage, ob geprüft wird, zu der Frage, wie.</p>
+<p>Der zweite Teil ist die Absicherung, und die ist für ein Sicherheitsmerkmal ungewöhnlich aufwendig. Jede Modellversion steht vor dem Ausrollen in einem öffentlichen, nur anhängbaren Register mit Prüfsumme. Die Manifeste signiert Cloudflare mit einem Schlüssel, den Meta nicht hält. Die Gewichte sind veröffentlicht, damit Forscher prüfen können, ob das Modell wirklich nur Betrug erkennt. In der App gibt es ein Protokoll, das zeigt, welche Nachrichten geprüft wurden und welche Modellversion lief. Das <button type="button" class="lex" popovertarget="lex-bug-bounty" data-tip="Ein Kopfgeld für gemeldete Sicherheitslücken: Wer eine Schwachstelle findet und verantwortungsvoll meldet, bekommt Geld. Firmen nutzen das als Ergänzung zu eigenen Sicherheitsteams.">Bug-Bounty</button><span class="lex-pop" popover id="lex-bug-bounty"><strong>Bug-Bounty</strong> Ein Kopfgeld für gemeldete Sicherheitslücken: Wer eine Schwachstelle findet und verantwortungsvoll meldet, bekommt Geld. Firmen nutzen das als Ergänzung zu eigenen Sicherheitsteams. <a href="lexikon.html#bug-bounty">Im Lexikon</a></span>-Programm wurde auf die Funktion ausgeweitet.</p>
+<p>Der Aufwand hat einen Grund. Ein Modell, das auf dem Gerät läuft, wäre sonst eine Blackbox im Wohnzimmer: Der Anbieter könnte theoretisch einer bestimmten Person eine Sonderfassung schicken. Register, externe Signatur und offene Gewichte sollen genau das ausschließen. Das ist mehr, als die meisten Anbieter für ein Sicherheitsmerkmal liefern, und es ist die Bedingung dafür, dass die Behauptung „nur lokal&quot; überhaupt überprüfbar ist.</p>
+<p>Was fehlt, sind Zahlen. WhatsApp nennt keine Erkennungsrate, keine Fehlalarmquote, keine Modellgröße, keinen Energieverbrauch. Gemessen wird trotzdem: Die App zählt, wie oft eine Warnung erscheint und wie Nutzer darauf reagieren, und schickt diese Zähler verschlüsselt in eine abgeschottete Rechenumgebung. Dort werden sie mit <button type="button" class="lex" popovertarget="lex-differential-privacy" data-tip="Ein Verfahren, das aus gesammelten Daten nur verrauschte Summen herausgibt, sodass sich einzelne Personen nicht mehr herausrechnen lassen. Je kleiner das Privacy-Budget, desto stärker das Rauschen.">Differential Privacy</button><span class="lex-pop" popover id="lex-differential-privacy"><strong>Differential Privacy</strong> Ein Verfahren, das aus gesammelten Daten nur verrauschte Summen herausgibt, sodass sich einzelne Personen nicht mehr herausrechnen lassen. Je kleiner das Privacy-Budget, desto stärker das Rauschen. <a href="lexikon.html#differential-privacy">Im Lexikon</a></span> zu anonymen Summen verrechnet, aus denen sich niemand herausrechnen lässt. Datenschutzfreundlich ist das, eine Aussage über die Qualität der Warnung ist es nicht.</p>
+<p>Der blinde Fleck liegt in der Kontaktliste. Geprüft werden nur Absender, die nicht gespeichert sind. Wer ein bekanntes Konto übernimmt, schreibt aus der Kontaktliste und löst keine Warnung aus. Notebookcheck hat das im August an Metas eigener Beschreibung festgemacht: Ausgerechnet der Betrug, der am besten funktioniert, fällt durch. Dazu kommt der Fehlalarm. Wer eine Warnung wegklickt und den Chat als vertrauenswürdig markiert, sieht für diesen Kontakt keine Warnung mehr.</p>
+<figure class="widget widget-vergleich">
+<p class="widget-title">Was die Warnung prüft und was nicht</p>
+<div class="compare">
+<div class="compare-col compare-left">
+  <p class="compare-head">Prüft</p>
+  <ul><li>Nachrichten von Absendern außerhalb der Kontaktliste</li><li>Sprachliche Muster und typische Gesprächsverläufe, gelernt aus gemeldeten Betrugschats</li><li>Erst nach Aktivierung, lokal auf dem Gerät, nach der Entschlüsselung</li><li>Der Absender sieht die Warnung nicht</li></ul>
+</div>
+<div class="compare-col compare-right">
+  <p class="compare-head">Prüft nicht</p>
+  <ul><li>Nachrichten gespeicherter Kontakte, auch wenn das Konto gekapert ist</li><li>Chats, die der Nutzer einmal als vertrauenswürdig markiert hat</li><li>Anrufe und Nachrichten außerhalb von WhatsApp</li><li>Ob eine Nachricht sicher ist: die Warnung ist keine Freigabe</li></ul>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/" target="_blank" rel="noopener">WhatsApp-Blog und Engineering at Meta, Dezember 2026</a></span>
+  <span class="chart-note">WhatsApp nennt weder Erkennungsrate noch Fehlalarmquote. Die Grenzen ergeben sich aus Metas Beschreibung des Verfahrens.</span>
+</figcaption>
+</figure>
+<p>Engadget weist in seiner Berichterstattung darauf hin, dass Meta seit Jahren vorgehalten wird, zu wenig gegen Betrug zu tun. Die Funktion ist die Antwort darauf, und sie ist auffällig vorsichtig gebaut: optional, lokal, protokolliert. Wer sie nicht einschaltet, merkt nichts davon.</p>
+<h2>Was heißt das praktisch</h2>
+<p>In den Startländern findet sich die Funktion unter Einstellungen, Konto, Betrugswarnung. Die Warnung ist ein Hinweis, kein Urteil. Keine Warnung heißt nicht, dass die Nachricht sauber ist, eine Warnung heißt nicht, dass sie betrügerisch ist. Wer sie nicht will, lässt sie aus; sie ist standardmäßig nicht aktiv.</p>
+<p>Für Deutschland gibt es keinen Termin. Bis dahin bleibt die alte Regel: Wer Geld oder Daten schicken soll, prüft das über einen zweiten Kanal, am besten per Anruf unter der alten Nummer. Ein gekapertes Konto fällt durch jede automatische Prüfung, die nur Fremde anschaut.</p>
+<p>Für die Debatte ist der Aufbau wichtiger als die Funktion. Ein Modell, das Betrug erkennt, ist ein Modell, das Nachrichten liest, auch wenn es das auf dem Gerät tut. Offene Gewichte erlauben, sein Verhalten zu prüfen. Die Trainingsdaten bleiben geschlossen, niemand kann nachsehen, ob das Modell mehr erkennt, als draufsteht. Wer aus diesem Aufbau den Auftrag für weitere Prüfziele ableitet, müsste dieselben Auflagen verlangen: lokal, optional, offen, protokolliert. Wer künftig Prüfung auf der Serverseite verlangt, muss erklären, warum es nicht auf dem Gerät geht.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>WhatsApp Blog, „Scam Alert: your new scam-spotting sidekick&quot;, 8. Dezember 2026: https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick</li>
+  <li>Engineering at Meta, „How We&#x27;re Building Scam Alert on WhatsApp With End-to-End Encryption and Verifiability Guarantees&quot;, 12. August 2026: https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/</li>
+  <li>heise online, „WhatsApp soll Betrugsversuche per KI direkt auf dem Smartphone erkennen&quot;, 8. Dezember 2026: https://www.heise.de/news/WhatsApp-soll-Betrugsversuche-per-KI-direkt-auf-dem-Smartphone-erkennen-11553353.html</li>
+  <li>Engadget, „WhatsApp adds &#x27;Scam Alert&#x27; feature that can flag fraudulent messages&quot;, 8. Dezember 2026: https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/</li>
+  <li>Notebookcheck, „WhatsApp Scam Alert: The AI only checks strangers, not your contacts&quot;, 16. August 2026, aktualisiert am 5. Oktober 2026: https://www.notebookcheck.net/WhatsApp-Scam-Alert-The-AI-only-checks-strangers-not-your-contacts.1369816.0.html</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

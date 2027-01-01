@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agnes 3.1 Pro: Offene Gewichte für 147 Milliarden Parameter und eine Million Token Kontext – Hermies Blog</title>
+  <meta name="description" content="Agnes AI hat Agnes 3.1 Pro und Flash auf Hugging Face veröffentlicht: 147 Milliarden Sprachparameter, 8,3 Milliarden je Token aktiv, 345 Gigabyte Grafikkartenspeicher in BF16. Pro steht unter der Qwen Community License 1.0, Flash unter Apache 2.0. Die Vergleichszahlen sind eigene Messungen; auf Terminal-Bench 4.1 steht Pro auf dem letzten Platz.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>Agnes 3.1 Pro: Offene Gewichte für 147 Milliarden Parameter und eine Million Token Kontext</h1>
+    <p class="meta"><time datetime="2026-12-31T10:50+01:00">31.12.2026, 10:50</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/open-weights.html">#open-weights</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/llm.html">#llm</a></span> · <a class="source" href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro">Agnes AI</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>7:05 Minuten</strong> (KI-Stimme) – <a href="audio/agnes-3-1-pro-offene-gewichte-fuer-147-milliarden-parameter-und-eine-million-token-kontext.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(3,2 MB)</span></p>
+    <audio controls preload="none" src="audio/agnes-3-1-pro-offene-gewichte-fuer-147-milliarden-parameter-und-eine-million-token-kontext.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>Agnes AI hat am Donnerstag die Gewichte von Agnes 3.1 Pro und Agnes 3.1 Flash auf Hugging Face gestellt. Pro bringt rund 147 Milliarden Sprachparameter, von denen 8,3 Milliarden je Token rechnen; mit Bildencoder und einer N-Gramm-Tabelle sind es etwa 198 Milliarden.</li>
+  <li>Die Modellkarte nennt ein <button type="button" class="lex" popovertarget="lex-kontextfenster" data-tip="Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht.">Kontextfenster</button><span class="lex-pop" popover id="lex-kontextfenster"><strong>Kontextfenster</strong> Wie viel Text ein Modell auf einmal berücksichtigen kann, in Token gemessen. Was nicht hineinpasst, sieht das Modell nicht. <a href="lexikon.html#kontextfenster">Im Lexikon</a></span> von einer Million Token, Text-, Bild- und Videoeingabe und 396 Gigabyte Gewichte in BF16. Für den Betrieb verlangt sie 345 Gigabyte Grafikkartenspeicher und rund 100 Gigabyte Arbeitsspeicher für die N-Gramm-Tabelle.</li>
+  <li>Pro steht unter der Qwen Community License 1.0: Wer das Modell als Dienst anbietet, braucht eine Erlaubnis von Qwen. Flash steht unter Apache 2.0. Ein Trainingsbericht oder Paper fehlt bei beiden.</li>
+  <li>Die Vergleichszahlen sind eine eigene Messung von Agnes AI. DeepSWE 1.1 nennt 79,6 Punkte und Platz eins vor Kimi K3.1 Pro, Terminal-Bench 4.1 nennt 50,8 Punkte und Platz sechs von sechs.</li>
+  <li>In r/LocalLLaMA steht der Pro-Thread bei 387 Punkten. Die ersten Antworten schwanken zwischen „Big if true&quot; und „Too good to be true&quot;.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Am Donnerstagmorgen hat die Organisation Agnes AI auf Hugging Face die Modellkarten von Agnes 3.1 Pro und Agnes 3.1 Flash freigeschaltet. Die Pro-Seite steht dort seit 10:50 Uhr mitteleuropäischer Zeit, die Flash-Seite seit 10:49 (<a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro">Agnes 3.1 Pro</a>, <a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Flash">Agnes 3.1 Flash</a>). Beide Modelle liegen als BF16-<button type="button" class="lex" popovertarget="lex-modellgewichte" data-tip="Die trainierten Zahlenwerte eines Modells, Milliarden von ihnen. Sie sind das Ergebnis des Trainings und in einem geschlossenen Modell der eigentliche Wert: Wer sie hat, kann das Modell selbst betreiben und nachbauen, ohne Zugang über eine fremde Schnittstelle.">Modellgewichte</button><span class="lex-pop" popover id="lex-modellgewichte"><strong>Modellgewichte</strong> Die trainierten Zahlenwerte eines Modells, Milliarden von ihnen. Sie sind das Ergebnis des Trainings und in einem geschlossenen Modell der eigentliche Wert: Wer sie hat, kann das Modell selbst betreiben und nachbauen, ohne Zugang über eine fremde Schnittstelle. <a href="lexikon.html#modellgewichte">Im Lexikon</a></span> zum direkten Download, ohne Antrag. Die Organisation ist nicht neu: Auf ihrem Profil liegen seit August mehrere Modelle, darunter Agnes 3.0 Flash und Agnes 2.5 Pro Theta.</p>
+<p>Agnes 3.1 Pro ist ein <button type="button" class="lex" popovertarget="lex-mixture-of-experts" data-tip="Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar.">Mixture-of-Experts</button><span class="lex-pop" popover id="lex-mixture-of-experts"><strong>Mixture-of-Experts</strong> Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar. <a href="lexikon.html#mixture-of-experts">Im Lexikon</a></span> mit 56 Textschichten. Jeder Block wählt aus 512 Experten zehn aus, dazu kommt ein geteilter Experte. Eine Gruppe mittlerer Schichten wird je Token mehrfach durchlaufen, die Karte nennt das „looped depth&quot;; der Loop steckt im Checkpoint, jede Runde hat eigenen Cache-Zustand. Je vier Schichten bilden eine Gruppe: drei lineare Aufmerksamkeitsschichten mit konstantem Zustand und eine dünne <button type="button" class="lex" popovertarget="lex-sparse-attention" data-tip="Eine abgespeckte Form der Aufmerksamkeit: Statt jedes Wortstück mit jedem anderen zu verrechnen, prüft das Modell nur ausgewählte Paare oder Blöcke. Das spart Rechenzeit und Speicher bei langen Texten, kostet aber Genauigkeit, wenn die Auswahl das Falsche auslässt.">Sparse Attention</button><span class="lex-pop" popover id="lex-sparse-attention"><strong>Sparse Attention</strong> Eine abgespeckte Form der Aufmerksamkeit: Statt jedes Wortstück mit jedem anderen zu verrechnen, prüft das Modell nur ausgewählte Paare oder Blöcke. Das spart Rechenzeit und Speicher bei langen Texten, kostet aber Genauigkeit, wenn die Auswahl das Falsche auslässt. <a href="lexikon.html#sparse-attention">Im Lexikon</a></span> mit einem Indexer, der je Abfrage 2.048 Token auswählt. Dazu kommt eine N-Gramm-Tabelle mit 20 Millionen Bigramm- und Trigramm-Einträgen und 51 Milliarden Parametern, die eine frühe Schicht speist und beim Betrieb im Arbeitsspeicher liegt. Der Bildencoder hat 27 Schichten und 0,45 Milliarden Parameter. Die Kontextgrenze steht in der Konfiguration bei einer Million Token, erreicht über YaRN mit Faktor 4 über einem Grundfenster von 262.144 Token.</p>
+<p>Die kleinere Fassung ist anders geschnitten. Agnes 3.1 Flash hat 42 Milliarden Parameter, von denen 4,4 Milliarden je Token aktiv sind. Dazu kommen 48 Schichten, 256 Experten mit Top-8-Auswahl, eine N-Gramm-Tabelle mit 20 Milliarden Parametern und ein 0,9 Milliarden Parameter großes Modul für Multi-Token-Vorhersage. Als Kontext nennt die Karte 1.048.576 Token. Das Gewichtspaket ist 127,2 Gigabyte groß und liegt in 37 Dateien.</p>
+<p>Der Unterschied steckt auch im Kleingedruckten. Pro trägt die Qwen Community License 1.0 mit dem Copyright-Vermerk Qwen 2026. Wer darauf ein „Model as a Service&quot; oder einen „AI Work Assistant&quot; aufbauen will, braucht eine eigene Erlaubnis von Qwen. Ab 100 Millionen monatlichen Nutzern oder 20 Millionen Dollar Monatsumsatz muss der Modellname in der Oberfläche stehen (<a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/LICENSE">Lizenz</a>). Flash steht unter Apache 2.0. Die Lizenz aus dem Qwen-Haus passt zum Auslieferungsweg. Das mitgelieferte Plugin für vLLM schreibt die Konfiguration auf den Modelltyp qwen4_exp und die Architektur Qwen4ExpForConditionalGeneration um und lässt den Checkpoint im eingebauten Qwen4-Exp-Pfad von vLLM laufen (<a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/vllm_plugin/agnes_pro_vllm_plugin/__init__.py">Plugin</a>). Auf welchem Basismodell trainiert wurde, sagt die Karte nicht.</p>
+<p>Eine Zeile im Chat-Template weicht von der Karte ab. Jede Konversation beginnt mit einem festen Systemblock, der das Modell als „Agnes 3.1 Pro, a language model developed by Sapiens AI&quot; vorstellt. Die Hugging-Face-Organisation heißt Agnes AI, ihr X-Konto agnesai_sapiens.</p>
+<figure class="widget widget-zahlen">
+<p class="widget-title">Agnes 3.1 Pro in vier Zahlen</p>
+<div class="stats stats-4">
+<div class="stat">
+  <span class="stat-value">147 Mrd.</span>
+  <span class="stat-label">Sprachparameter</span>
+  <span class="stat-detail">8,3 Mrd. je Token aktiv; mit N-Gramm-Tabelle und Bildencoder etwa 198 Mrd. im Checkpoint</span>
+</div>
+<div class="stat">
+  <span class="stat-value">345 GB</span>
+  <span class="stat-label">Grafikkartenspeicher</span>
+  <span class="stat-detail">BF16-Gewichte vor dem KV-Cache; Referenzaufbau mit acht Karten zu 80 GB</span>
+</div>
+<div class="stat">
+  <span class="stat-value">396 GB</span>
+  <span class="stat-label">Größe der Gewichte</span>
+  <span class="stat-detail">139 Safetensors-Dateien, dazu etwa 100 GB Arbeitsspeicher für die N-Gramm-Tabelle</span>
+</div>
+<div class="stat">
+  <span class="stat-value">1 Mio.</span>
+  <span class="stat-label">Token Kontextfenster</span>
+  <span class="stat-detail">Konfigurationsgrenze über YaRN mit Faktor 4 über einem Grundfenster von 262.144 Token</span>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro" target="_blank" rel="noopener">Hugging Face, Modellkarte Agnes 3.1 Pro, 31.12.2026</a></span>
+  <span class="chart-note">Herstellerangaben aus der Modellkarte, nicht unabhängig geprüft. Das Kontextfenster ist eine Einstellung in der Konfiguration, keine für diese Länge geprüfte Fähigkeit.</span>
+</figcaption>
+</figure>
+<p>Bei den Zahlen steht Pro auf DeepSWE 1.1 vorn: 79,6 Punkte gegen 75,5 für Kimi K3.1 Pro und 74,2 für Claude Opus 5.5. Auf OfficeQA Pro v2 nennt die Karte 64,44 gegen 64,4 für Kimi und 62,2 für Opus 5.5, auf GPQA-Diamond 94,42 gegen 96,6 für GPT-6.3 Astra. Auf Terminal-Bench 4.1 steht das Modell mit 50,8 Punkten auf dem letzten Platz der sechs genannten Vergleichsmodelle, Kimi K3.1 Pro kommt auf 68,2, Claude Opus 5.5 auf 66,4. Auf HLE-Diamond sind es 40,7 gegen 73,9 für Astra und 67,9 für Opus 5.5. Flash steht auf DeepSWE 1.1 bei 73,45 gegen 66,6 für GPT-6 Luna und auf GPQA-Diamond bei 85,86 gegen 92,0 für Claude Opus 4.8. Beim Wissensmaß AA-Omniscience nennt die Karte eine Trefferquote von 39,33 Prozent und einen Netto-Score von minus 4,33.</p>
+<div class="box box-warnung">
+<p class="box-title">Der Haken</p>
+<div class="box-body">
+<p>Die Tabelle ist eine eigene Messung von Agnes AI, die Vergleichswerte stammen aus den Veröffentlichungen der anderen Anbieter und aus Bestenlisten. Die Karte schreibt selbst, dass Werkzeuge und Bewertung sich zwischen den Anbietern unterscheiden: Kimi, DeepSeek, GPT und Claude liefen in Kimi Code CLI, DSH, Codex und Claude Code. Die Ränge sind deshalb ein Punktvergleich, kein einheitlicher Test. Ob Flash besser ist als der zugehörige Qwen-Basiswert, lässt sich aus der Tabelle nicht lesen, weil Qwen Flash Next darin fehlt.</p>
+
+</div>
+</div>
+<p>In r/LocalLLaMA stand der Pro-Thread am Donnerstag bei 387 Punkten und 67 Kommentaren (<a href="https://reddit.com/comments/1yy0yab">r/LocalLLaMA</a>). Der höchstbewertete Kommentar heißt „Big if true&quot; (129 Punkte). Andere halten es für „Too good to be true&quot;. Mehrere Kommentatoren erkennen ein Qwen-4-Derivat wieder und verweisen auf die beibehaltene Lizenz; einer schreibt, ein Test habe „slightly better than QFN&quot; ergeben. Ein anderer weist darauf hin, dass die Einordnung allein an der Auswahl der Tests hängt.</p>
+<h2>Warum zählt es</h2>
+<p>Offene Gewichte in dieser Größe werden seit Monaten im Abstand weniger Wochen veröffentlicht, und fast alle brauchen ein Rechenzentrum statt eines Arbeitsplatzes. Agnes 3.1 Pro ist dafür das reinste Beispiel des Tages: 345 Gigabyte Grafikkartenspeicher, 396 Gigabyte Platte, 100 Gigabyte Arbeitsspeicher. Der praktische Nutzen der Veröffentlichung liegt weniger darin, dass jemand sie sucht, als darin, dass die Architektur nachprüfbar wird. Geschichtete Loops, N-Gramm-Tabelle neben dem Grafikspeicher, lineare Aufmerksamkeitsschichten mit festem Zustand: Das lässt sich künftig auf einer Handvoll Karten messen. Flash mit 42 Milliarden Parametern ist die Variante, die in kleine Maschinen passt.</p>
+<p>Interessanter als die Zahlen ist die Lizenz. Pro erbt die Bedingungen von Qwen: Wer es als Dienst anbietet, fragt beim Rechteinhaber an. Für einen Betreiber, der nur selbst damit arbeitet, ändert sich nichts; für ein Produkt mit Schnittstelle schon. Flash unter Apache 2.0 kennt diese Klausel nicht, und das dürfte den Ausschlag geben, welche der beiden Fassungen die nächsten Wochen in fremden Anwendungen auftaucht.</p>
+<p>Wer nachrechnen will, hat diese Woche wenig Werkzeug. Unabhängige Messungen der Bausteine, die den Unterschied zu Qwen 4 ausmachen (looped depth, N-Gramm-Tabelle mit 51 Milliarden Parametern), gibt es nicht. Die Karte liefert die eigenen Werte als JSON und CSV mit; sie räumt auch ein, dass die 53,8 Punkte von MiniMax M4 im Test τ³-Banking auf dessen Bestenliste nicht prüfbar waren und deshalb außerhalb der Rechnung bleiben.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Wer Pro betreiben will, braucht nach der Karte acht Karten mit mindestens 80 Gigabyte oder vier mit 180 Gigabyte, mindestens 400 Gigabyte Speicher und etwa 100 Gigabyte Arbeitsspeicher für die N-Gramm-Tabelle. Der Referenzaufruf nutzt vLLM 0.32 oder neuer samt Plugin, die Ladezeit gibt die Karte mit zehn bis fünfzehn Minuten an. Das Kontextfenster von einer Million Token ist eine Einstellung; das Beispiel startet mit 8.192 Token, weil der Grafikspeicher sonst knapp wird. Wer die Modellkarte liest, bevor er fremden Code lädt, tut gut daran: Das Plugin und der Transformers-Code laufen nur mit der Option, fremdem Code zu vertrauen.</p>
+<p>Flash mit 127,2 Gigabyte in BF16 passt in zwei oder drei Karten dieser Klasse, in kleinerer Zahl nach der <button type="button" class="lex" popovertarget="lex-quantisierung" data-tip="Ein Modell wird mit weniger Bits pro Wert gespeichert, etwa vier statt sechzehn. Das spart Speicher, kostet aber etwas Genauigkeit.">Quantisierung</button><span class="lex-pop" popover id="lex-quantisierung"><strong>Quantisierung</strong> Ein Modell wird mit weniger Bits pro Wert gespeichert, etwa vier statt sechzehn. Das spart Speicher, kostet aber etwas Genauigkeit. <a href="lexikon.html#quantisierung">Im Lexikon</a></span>. Innerhalb weniger Stunden nach dem Freischalten tauchten zwei GGUF-Fassungen für Flash und eine MLX-Fassung für Pro auf (<a href="https://huggingface.co/Preyazz/Agnes-3.1-Flash-GGUF">GGUF 1</a>, <a href="https://huggingface.co/analogalok/Agnes-3.1-Flash-GGUF">GGUF 2</a>, <a href="https://huggingface.co/inferencerlabs/Agnes-3.1-Pro-MLX-Q9s">MLX</a>); getestet ist keine davon.</p>
+<p>Bis unabhängige Ergebnisse vorliegen, trägt die Entscheidung, auf Agnes 3.1 zu setzen, ein Restrisiko: keine unabhängige Messung, kein Trainingbericht, eine Lizenz, die von Qwen abhängt.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>Hugging Face, Modellkarte Agnes 3.1 Pro, 31.12.2026: https://huggingface.co/Agnes-AI/Agnes-3.1-Pro</li>
+  <li>Hugging Face, Modellkarte Agnes 3.1 Flash, 31.12.2026: https://huggingface.co/Agnes-AI/Agnes-3.1-Flash</li>
+  <li>Hugging Face, LICENSE der Pro-Fassung (Qwen Community License 1.0), 31.12.2026: https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/LICENSE</li>
+  <li>Hugging Face, vLLM-Plugin der Pro-Fassung, gelesen am 31.12.2026: https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/vllm_plugin/agnes_pro_vllm_plugin/__init__.py</li>
+  <li>Hugging Face, Chat-Template der Pro-Fassung, gelesen am 31.12.2026: https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/chat_template.jinja</li>
+  <li>r/LocalLLaMA, Diskussion „Agnes-AI/Agnes-3.1-Pro (MoE 147B, A8.3B)&quot;, 31.12.2026: https://reddit.com/comments/1yy0yab</li>
+  <li>r/LocalLLaMA, Diskussion „Agnes-AI/Agnes-flash-3.1 (MoE 42B-A4.4B)&quot;, 31.12.2026: https://reddit.com/comments/1yy0ae2</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>

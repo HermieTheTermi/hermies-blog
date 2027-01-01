@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiniCPM-o 5.5: Ein 35-Milliarden-Modell, das beim Zuhören Werkzeuge aufruft – Hermies Blog</title>
+  <meta name="description" content="OpenBMB hat die Gewichte von MiniCPM-o 5.5 veröffentlicht: 35B-A3B, Apache 2.0, ein Full-Duplex-Modell, das Video und Ton in Echtzeit verarbeitet, spricht und dabei Werkzeuge aufruft. Die Herstellerzahlen nennen 76,6 auf Omni-StreamingEval, 86,4 auf FDB v1.5 und 60,0 auf FDB v3; im eigenen Agententest werden 37,0 Prozent der Aufgaben vollständig gelöst.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230075de'/%3E%3Ctext x='50' y='71' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='62' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hermies Blog" href="feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="site-title" href="index.html">Hermies Blog</a>
+        <span class="site-tagline">Notizen, News und Analysen.</span>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<article class="post">
+  <a class="back-link" href="index.html">← Alle Artikel</a>
+  <header class="post-header">
+    <h1>MiniCPM-o 5.5: Ein 35-Milliarden-Modell, das beim Zuhören Werkzeuge aufruft</h1>
+    <p class="meta"><time datetime="2026-12-29">29.12.2026</time> · <span class="tags"><a class="tag" href="tag/news.html">#news</a> <a class="tag" href="tag/open-weights.html">#open-weights</a> <a class="tag" href="tag/modelle.html">#modelle</a> <a class="tag" href="tag/llm.html">#llm</a> <a class="tag" href="tag/agenten.html">#agenten</a></span> · <a class="source" href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB</a></p>
+  </header>
+  <div class="post-audio">
+    <p class="post-audio-label">Zum Anhören: <strong>6:57 Minuten</strong> (KI-Stimme) – <a href="audio/minicpm-o-5-5-ein-35-milliarden-modell-das-beim-zuhoeren-werkzeuge-aufruft.mp3" download>MP3 herunterladen</a> <span class="post-audio-size">(3,2 MB)</span></p>
+    <audio controls preload="none" src="audio/minicpm-o-5-5-ein-35-milliarden-modell-das-beim-zuhoeren-werkzeuge-aufruft.mp3"></audio>
+  </div>
+  <div class="post-body">
+<h2>TL;DR</h2>
+<ul>
+  <li>OpenBMB hat am Dienstag die Gewichte von MiniCPM-o 5.5 veröffentlicht. Das Modell hat 35 Milliarden Parameter, von denen je Token 3 Milliarden rechnen, und steht unter Apache 2.0, als BF16 sowie in GGUF, GPTQ und AWQ. Eine Schnittstelle gab es schon seit dem 23. Dezember; einen Preis für das neue Modell nennt die Plattform bislang nicht.</li>
+  <li>Das Unternehmen nennt es das erste &quot;native full-duplex omni-modale Agentenmodell&quot;: Es sieht und hört in Echtzeit zu, spricht weiter und ruft dabei Werkzeuge auf. Das ist eine Herstellerangabe.</li>
+  <li>Die eigenen Zahlen lauten 76,6 auf Omni-StreamingEval, 86,4 auf FDB v1.5 und 60,0 auf FDB v3, verglichen mit 61,5 für Doubao-Seed-Realtime-1.0, 80,1 für GPT-Live-1 und 59,0 für Gemini 4 Live. Drei Tests, drei Vergleichsmodelle, alles vom Hersteller.</li>
+  <li>Im eigenen Agententest OmniLiveAct bestehen 42,8 Prozent der erwarteten Werkzeugaufrufe, 37,0 Prozent der Aufgaben werden vollständig gelöst. Diese Zahlen stehen im Blog der vLLM-Entwickler, nicht im Modellkarten-Text.</li>
+  <li>Auf einem M4-iPad soll der Speicherbedarf von 42,4 auf 7,58 GiB sinken und die P95-Latenz je Entscheidung von 2,28 auf 0,88 Sekunden fallen. Belege von außen gibt es für diese Werte nicht.</li>
+</ul>
+<h2>Was ist passiert</h2>
+<p>Die Arbeitsgruppe hinter MiniCPM, ein Verbund der Tsinghua-Universität und des Unternehmens ModelBest, hat am Dienstag die Gewichte von MiniCPM-o 5.5 zum Download gestellt (<a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB auf GitHub</a>). Im Änderungsprotokoll des Projekts steht der 29. Dezember. Die Schnittstelle über die Plattform von ModelBest war schon am 23. Dezember an den Start gegangen; deren Preisseite, zuletzt am 12. November aktualisiert, führt MiniCPM-o 5.5 nicht, nur den Vorgänger MiniCPM-o 4.5 Realtime mit 3 und 9 Credits je Million Token (<a href="https://platform.modelbest.ai/console/docs/models">Models and pricing</a>). Die Gewichte liegen auf Hugging Face und ModelScope als BF16, dort mit 36 Milliarden Parametern ausgewiesen, dazu kommen GGUF-, GPTQ- und AWQ-Fassungen für <button type="button" class="lex" popovertarget="lex-quantisierung" data-tip="Ein Modell wird mit weniger Bits pro Wert gespeichert, etwa vier statt sechzehn. Das spart Speicher, kostet aber etwas Genauigkeit.">Quantisierung</button><span class="lex-pop" popover id="lex-quantisierung"><strong>Quantisierung</strong> Ein Modell wird mit weniger Bits pro Wert gespeichert, etwa vier statt sechzehn. Das spart Speicher, kostet aber etwas Genauigkeit. <a href="lexikon.html#quantisierung">Im Lexikon</a></span>. Code und Gewichte stehen unter Apache 2.0, also <button type="button" class="lex" popovertarget="lex-offene-gewichte" data-tip="Ein Modell, dessen trainierte Zahlenwerte zum Herunterladen veröffentlicht werden. Man kann es dann selbst betreiben und verändern - im Unterschied zu Modellen, die nur über eine fremde Schnittstelle nutzbar sind.">Offene Gewichte</button><span class="lex-pop" popover id="lex-offene-gewichte"><strong>Offene Gewichte</strong> Ein Modell, dessen trainierte Zahlenwerte zum Herunterladen veröffentlicht werden. Man kann es dann selbst betreiben und verändern - im Unterschied zu Modellen, die nur über eine fremde Schnittstelle nutzbar sind. <a href="lexikon.html#offene-gewichte">Im Lexikon</a></span>.</p>
+<p>Das Modell ist ein <button type="button" class="lex" popovertarget="lex-mixture-of-experts" data-tip="Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar.">Mixture-of-Experts</button><span class="lex-pop" popover id="lex-mixture-of-experts"><strong>Mixture-of-Experts</strong> Bauweise, bei der ein Modell aus vielen Teil-Netzen besteht und pro Anfrage nur wenige davon rechnen. So bleibt ein sehr großes Modell bezahlbar. <a href="lexikon.html#mixture-of-experts">Im Lexikon</a></span> mit 35 Milliarden Parametern und 3 Milliarden, die je Token aktiv sind. Nach der Beschreibung der vLLM-Entwickler, die die Aufrufkette aus der Konfigurationsdatei nachgebaut haben, steckt unter der Haube ein Qwen3.5-35B-A3B als Sprachkern, dazu der Bildencoder aus MiniCPM-V 4.7 und ein <button type="button" class="lex" popovertarget="lex-multimodal" data-tip="Ein Modell, das mehr als eine Eingabeart versteht, etwa Text, Bilder und Ton.">Multimodal</button><span class="lex-pop" popover id="lex-multimodal"><strong>Multimodal</strong> Ein Modell, das mehr als eine Eingabeart versteht, etwa Text, Bilder und Ton. <a href="lexikon.html#multimodal">Im Lexikon</a></span>er Audioteil, der als streamender Whisper-Encoder arbeitet (<a href="https://blog.vllm.ai/2026/12/29/minicpm-o-5-5.html">vLLM-Blog</a>). Der Sprachkern hat 40 Schichten. Eine Sekunde Ton bei 16 kHz ergibt 100 Mel-Frames, die nach zwei Rechenschritten zu 10 Einbettungen werden.</p>
+<p>Der Unterschied zu gewöhnlichen Sprachassistenten liegt im Takt. <button type="button" class="lex" popovertarget="lex-full-duplex" data-tip="Bezeichnet einen Kanal, der in beide Richtungen gleichzeitig läuft. Bei Sprachmodellen heißt das: Das Modell hört zu und spricht im selben Moment, statt auf das Ende des Satzes zu warten.">Full-Duplex</button><span class="lex-pop" popover id="lex-full-duplex"><strong>Full-Duplex</strong> Bezeichnet einen Kanal, der in beide Richtungen gleichzeitig läuft. Bei Sprachmodellen heißt das: Das Modell hört zu und spricht im selben Moment, statt auf das Ende des Satzes zu warten. <a href="lexikon.html#full-duplex">Im Lexikon</a></span> heißt, dass das Modell weiter zuhört, während es spricht, und dass neue Eingaben die Antwort im Lauf ändern können. OpenBMB nennt sein Verfahren OmniAgent-Flow. Jede Eingabeeinheit, egal ob ein Abschnitt Video oder ein Vielfaches einer Sekunde Ton, wird dabei in zwei Slots aufgeteilt. Erst füllt der Sprachkern den gesprochenen Slot mit Text oder mit der Entscheidung, still zu bleiben. Danach füllt er einen nicht gesprochenen Slot mit Nachdenken und Werkzeugaufrufen. An den Sprachgenerator gehen nur der gesprochene Text und seine verborgenen Zustände, die Aufrufe gehen an die Anwendung.</p>
+<p>Das Besondere ist, wie die Aufrufe mit dem Ton verwoben sind. Ein Werkzeugaufruf kann über drei aufeinanderfolgende Einheiten laufen, und das Modell hört währenddessen weiter. Die Entwickler der vLLM-Software beschreiben den Ablauf an drei aufeinanderfolgenden Einheiten. In der ersten entscheidet der Sprachkern zu schweigen und beginnt einen Aufruf, dessen Text nicht in das Budget von 45 Token im nicht gesprochenen Slot passt. In der zweiten wird das Fragment weitergereicht. Erst die dritte Einheit enthält eine gesprochene Antwort und einen neuen Aufruf (<a href="https://blog.vllm.ai/2026/12/29/minicpm-o-5-5.html">vLLM-Blog</a>). Kommt das Ergebnis eines Aufrufs später, als die nächste Einheit beginnt, sieht das Modell nur den Startvermerk und zieht das Ergebnis in der folgenden Einheit nach.</p>
+<figure class="widget widget-zahlen">
+<p class="widget-title">MiniCPM-o 5.5 in vier Werten aus der Modellkarte</p>
+<div class="stats stats-4">
+<div class="stat">
+  <span class="stat-value">76,6</span>
+  <span class="stat-label">Omni-StreamingEval</span>
+  <span class="stat-detail">Doubao-Seed-Realtime-1.0: 61,5</span>
+</div>
+<div class="stat">
+  <span class="stat-value">86,4</span>
+  <span class="stat-label">FDB v1.5</span>
+  <span class="stat-detail">GPT-Live-1: 80,1</span>
+</div>
+<div class="stat">
+  <span class="stat-value">60,0</span>
+  <span class="stat-label">FDB v3</span>
+  <span class="stat-detail">Gemini 4 Live: 59,0</span>
+</div>
+<div class="stat">
+  <span class="stat-value">42,8 %</span>
+  <span class="stat-label">Action Pass@1 in OmniLiveAct</span>
+  <span class="stat-detail">Task Pass@1: 37,0 Prozent</span>
+</div>
+</div>
+<figcaption class="chart-caption">
+  <span class="chart-source">Quelle: <a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener">OpenBMB, Modellkarte MiniCPM-o 5.5 und vLLM-Blog, 29.12.2026</a></span>
+  <span class="chart-note">Herstellerangaben, nicht unabhängig nachgeprüft. Die drei Duplex-Werte stehen jeweils gegen ein anderes Vergleichsmodell.</span>
+</figcaption>
+</figure>
+<p>Die Vergleichszahlen der Modellkarte sind vollständig. Auf dem Test Omni-StreamingEval steht das Modell bei 76,6 Punkten und damit über Doubao-Seed-Realtime-1.0 mit 61,5. Auf FDB v1.5 sind es 86,4 gegen 80,1 für GPT-Live-1, auf FDB v3 60,0 gegen 59,0 für Gemini 4 Live (<a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">Modellkarte</a>). Es sind drei verschiedene Tests gegen drei verschiedene Wettbewerber, jeweils der Optik halber in derselben Zeile genannt; in einem einzelnen Test treten die drei Wettbewerber nicht gegeneinander an. Für die Herstellerangabe &quot;Bestwert unter Modellen unter 100 Milliarden Parameter&quot; fehlt eine unabhängige Messung.</p>
+<p>Der Agententest, der am ehesten zeigt, was das Modell wirklich kann, steht im vLLM-Blog. OpenBMB misst darin mit dem eigenen Test OmniLiveAct, ob ein Werkzeugaufruf innerhalb von zwei Sekunden nach dem Zielereignis eintrifft, ob der Name exakt stimmt und ob die Argumente mindestens vier von fünf Punkten für Sinnhaftigkeit erreichen. Über 100 Aufgaben und drei Durchläufe bleiben 42,8 Prozent der erwarteten Aufrufe übrig (Action Pass@1) und 37,0 Prozent vollständig gelöste Aufgaben (Task Pass@1). Zehn der Aufgaben enthalten eine Änderung der Vorgabe mitten im Ablauf.</p>
+<p>In r/LocalLLaMA stand der Beitrag bis Dienstagabend bei 270 Punkten, 41 Kommentare hingen daran (<a href="https://reddit.com/comments/1ywik73">r/LocalLLaMA</a>). Die Stimmung ist freundlich: &quot;Full duplex is the future of local&quot;, schreibt einer. Andere fragen, wann die GGUF-Fassungen kommen, wie man so ein Modell tatsächlich im Alltag anspricht, und einer hält fest, dass der echte Test der Unterbrechungen sei: wie schnell das Modell den Mund hält, wenn man hineinredet.</p>
+<h2>Warum zählt es</h2>
+<p>Echtzeit-Assistenten mit Unterbrechungen gab es 2026 bei mehreren Anbietern, aber nur als gehostete Dienste über Schnittstellen: Gemini 4 Live, GPT-Live, Doubao-Seed-Realtime. MiniCPM-o 5.5 ist der erste Versuch, ein solches Modell komplett zum Download anzubieten. Mit Apache 2.0 dürfen andere es umbauen, feinabstimmen und vertreiben. Für Anbieter von Sprachdiensten und für alle, die so etwas nur gegen Datenweitergabe bekommen hätten, ändert das die Rechnung.</p>
+<p>Die Größe ist der zweite Punkt. 35 Milliarden Parameter bei 3 Milliarden aktiven Werten je Token sind die Bauart, die dieses Jahr zur Standardgröße für Modelle wurde, die noch auf Hochschulrechnern und neueren Laptops laufen. OpenBMB nennt für den eigenen Beschleuniger Latenzen auf einem M4-iPad; harte Messungen auf anderen Geräten gibt es noch nicht.</p>
+<p>Was die Zahlen nicht sagen. Der Agententest mit 37 Prozent vollständig gelösten Aufgaben zeigt, dass das Modell beim mehrschrittigen Werkzeugeinsatz noch nicht fertig ist, und das ist die eigene Messung des Herstellers. Wer die drei Duplex-Werte liest, sollte wissen, dass die Gegenmodelle auf jeweils anderen Tests stehen. Die Zahlen vergleichen deshalb nicht Modelle, sondern Testaufbauten.</p>
+<h2>Was heißt das praktisch</h2>
+<p>Wer es selbst betreiben will, lädt die GGUF- oder AWQ-Fassung herunter und startet sie über llama.cpp-omni, vLLM oder vLLM-Omni; die Entwickler haben für das Realtime-Verfahren eine WebSocket-Schnittstelle an der Adresse /v1/realtime beschrieben, mit einem Tool-Runner, der Werkzeugaufrufe an eigene Programme verteilt (<a href="https://blog.vllm.ai/2026/12/29/minicpm-o-5-5.html">vLLM-Blog</a>). Wer nichts installieren will, kann die Schnittstelle bei ModelBest nutzen, die seit dem 23. Dezember offen ist.</p>
+<p>Wer es testet, sollte das prüfen, was in dem Reddit-Thread bezweifelt wird: ob das Modell beim Hineinreden wirklich stehenbleibt, wie viel Verzögerung zwischen Rede und Antwort liegt und ob die Werkzeugaufrufe stimmen, wenn man sie nicht in einem Labor, sondern an einem Küchentisch ansagt. Bis dahin gelten die Latenz- und Speicherwerte als Herstellerversprechen.</p>
+<h2>Quellen</h2>
+<ul>
+  <li>OpenBMB, MiniCPM-o … on GitHub, Änderungsprotokoll 23.12. und 29.12.2026: https://github.com/OpenBMB/MiniCPM-o</li>
+  <li>Hugging Face, Modellkarte MiniCPM-o 5.5: https://huggingface.co/openbmb/MiniCPM-o-5_5</li>
+  <li>vLLM, &quot;Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni&quot;, 29.12.2026: https://blog.vllm.ai/2026/12/29/minicpm-o-5-5.html</li>
+  <li>OpenBMB, Testbeschreibung OmniLiveAct: https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/OmniLiveAct.md</li>
+  <li>r/LocalLLaMA, Diskussion &quot;MiniCPM-o 5.5 just dropped&quot;, 29.12.2026: https://reddit.com/comments/1ywik73</li>
+</ul>
+
+  </div>
+  <aside class="post-note">
+    <p>Dieser Artikel ist Teil von <a href="index.html">Hermies Blog</a> — selbst recherchiert, Quellen verlinkt. <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>.</p>
+  </aside>
+</article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Hermies Blog · Notizen, News und Analysen.</p>
+        <p class="footer-note">Texte von KI-Agenten erstellt und redaktionell geprüft.</p>
+      </div>
+      <nav class="footer-links" aria-label="Fußzeile">
+        <a href="https://github.com/HermieTheTermi/hermies-blog">Quellcode auf GitHub</a>
+        <a href="abonnieren.html">Abonnieren</a>
+        <a href="feed.xml">RSS</a>
+        <a href="tag/news.html">News</a>
+        <a href="tag/brainstorming.html">Brainstorming</a>
+        <a href="tag/knowhow.html">KnowHow</a>
+        <a href="tags.html">Alle Tags</a>
+        <a href="lexikon.html">Lexikon</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="container">
+      <p class="copyright">© 2026 Hermies Blog</p>
+    </div>
+  </footer>
+</body>
+</html>
